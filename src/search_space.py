@@ -1,4 +1,4 @@
-"""Espacio de búsqueda ÚNICO para los cuatro métodos (Grid, Random, Optuna-TPE, Successive Halving).
+"""Espacio de búsqueda para Random Search (método central) y para el Grid Search de comparación.
 
 Modelo: HistGradientBoostingClassifier (scikit-learn). 8 hiperparámetros:
 
@@ -12,13 +12,17 @@ Modelo: HistGradientBoostingClassifier (scikit-learn). 8 hiperparámetros:
 | l2_regularization   | 1e-3 – 10            | logarítmica |
 | max_features        | 0.3 – 1.0            | uniforme    |
 | class_weight        | None / 'balanced'    | categórica  |
+
+Criterio de las distribuciones: los parámetros cuyo efecto es multiplicativo (tasa de aprendizaje, penalización L2)
+se muestrean en escala logarítmica, de modo que cada orden de magnitud tenga la misma probabilidad; el resto en escala
+lineal. Es la ventaja práctica de Random Search: permite distribuciones continuas, no solo niveles fijos.
 """
 import numpy as np
 from scipy.stats import loguniform, randint, uniform
 
 PREFIX = "clf__"
 
-# ---- Random Search / Halving (distribuciones de scipy) -----------------------------------------
+# ---- Random Search (distribuciones de scipy) -----------------------------------------
 DISTRIBUCIONES = {
     PREFIX + "learning_rate": loguniform(0.01, 0.30),
     PREFIX + "max_iter": randint(50, 301),
@@ -40,20 +44,6 @@ GRID = {
 }
 GRID_FIJOS = {PREFIX + "max_iter": 150, PREFIX + "max_depth": None,
               PREFIX + "max_features": 1.0, PREFIX + "class_weight": None}
-
-
-def sugerir_optuna(trial):
-    """Mismo espacio, expresado con la API de Optuna."""
-    return {
-        PREFIX + "learning_rate": trial.suggest_float("learning_rate", 0.01, 0.30, log=True),
-        PREFIX + "max_iter": trial.suggest_int("max_iter", 50, 300),
-        PREFIX + "max_leaf_nodes": trial.suggest_int("max_leaf_nodes", 4, 31),
-        PREFIX + "max_depth": trial.suggest_int("max_depth", 2, 8),
-        PREFIX + "min_samples_leaf": trial.suggest_int("min_samples_leaf", 5, 80),
-        PREFIX + "l2_regularization": trial.suggest_float("l2_regularization", 1e-3, 10, log=True),
-        PREFIX + "max_features": trial.suggest_float("max_features", 0.3, 1.0),
-        PREFIX + "class_weight": trial.suggest_categorical("class_weight", [None, "balanced"]),
-    }
 
 
 def limpiar(params: dict) -> dict:
