@@ -1,0 +1,13 @@
+,p_pred,p_obs,n,variable
+cemento,0.373,0.246,414,piso
+madera,0.504,0.402,107,piso
+mejorado,0.046,0.0,68,piso
+otro,0.472,0.5,2,piso
+tierra,0.569,0.461,532,piso
+bosta_otro,0.558,0.441,472,cocina
+carbon_lena,0.564,0.495,107,cocina
+electr_gas,0.352,0.239,544,cocina
+calamina,0.523,0.401,780,techo
+concreto,0.232,0.142,267,techo
+madera_teja,0.428,0.364,11,techo
+otro,0.617,0.554,65,techo
