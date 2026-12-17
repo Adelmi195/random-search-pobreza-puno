@@ -1,0 +1,5 @@
+,auc_test,ic95_inf,ic95_sup
+Regresión logística,0.632,0.541,0.7135
+HGB (defecto),0.6639,0.5731,0.7459
+HGB + Random Search,0.6608,0.5726,0.7441
+HGB + Grid Search,0.6652,0.5755,0.7481

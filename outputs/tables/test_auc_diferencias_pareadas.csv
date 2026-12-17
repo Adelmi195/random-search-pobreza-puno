@@ -1,0 +1,4 @@
+modelo,vs,dif_auc_media,ic95_inf,ic95_sup,P(dif>0)
+HGB + Random Search,Regresión logística,0.0283,-0.017,0.0758,0.886
+HGB + Random Search,HGB (defecto),-0.0028,-0.0556,0.0501,0.453
+HGB + Random Search,HGB + Grid Search,-0.0047,-0.0257,0.015,0.33
