@@ -1,0 +1,1124 @@
+CONGLOME,VIVIENDA,HOGAR,UBIGEO,POBREZA,FACTOR07,pobre,provincia,area_urbana,altitud_msnm,vivienda_casa_indep,pared,piso,techo,habitaciones,dormitorios,tenencia,titulo_propiedad,agua,saneamiento,electricidad,cocina,telefono_fijo,celular,tv_cable,internet,miembros,perceptores,ratio_perceptores,personas_por_dormitorio,personas_por_habitacion,split
+019460,048,11,210101,3,335.19775390625,0,Puno,1,3856.83487093,1,noble,mejorado,concreto,3.0,2.0,alquilada,no_aplica,red_dentro,red,1,electr_gas,1,1,1,1,3,3,1.0,1.5,1.0,train
+019451,081,11,210101,3,804.157958984375,0,Puno,1,3954.77383048,1,adobe_tapia,tierra,calamina,1.0,0.0,propia,si,red_dentro,red,1,carbon_lena,0,1,0,1,2,2,1.0,2.0,2.0,train
+019451,024,11,210101,3,804.157958984375,0,Puno,1,3954.77383048,1,adobe_tapia,cemento,calamina,2.0,1.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,1,1,1.0,1.0,0.5,train
+019451,027,11,210101,3,804.157958984375,0,Puno,1,3954.77383048,1,noble,cemento,calamina,4.0,4.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,4,2,0.5,1.0,1.0,train
+019451,099,11,210101,3,804.157958984375,0,Puno,1,3954.77383048,0,noble,cemento,concreto,3.0,2.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,2,2,1.0,1.0,0.667,train
+019457,092,11,210101,3,743.897094726563,0,Puno,1,3942.7082905,0,noble,mejorado,concreto,2.0,2.0,cedida_otra,no_aplica,red_dentro,red,1,electr_gas,0,1,0,1,2,2,1.0,1.0,1.0,train
+019457,110,11,210101,2,743.897094726563,1,Puno,1,3942.7082905,0,adobe_tapia,cemento,calamina,1.0,1.0,cedida_otra,no_aplica,red_fuera,red,1,electr_gas,0,1,0,1,4,2,0.5,4.0,4.0,train
+019457,144,11,210101,2,743.897094726563,1,Puno,1,3942.7082905,0,noble,cemento,concreto,4.0,3.0,cedida_otra,no_aplica,red_dentro,red,1,electr_gas,0,1,0,1,5,4,0.8,1.667,1.25,train
+019457,023,11,210101,1,743.897094726563,1,Puno,1,3942.7082905,1,noble,tierra,concreto,1.0,0.0,cedida_otra,no_aplica,red_dentro,red,1,electr_gas,0,1,0,1,3,1,0.3333,3.0,3.0,train
+019457,057,11,210101,3,743.897094726563,0,Puno,1,3942.7082905,1,noble,cemento,concreto,2.0,1.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,1,1,1.0,1.0,0.5,train
+019459,061,11,210101,3,730.606994628906,0,Puno,1,3936.29736978,1,noble,cemento,concreto,4.0,2.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,5,3,0.6,2.5,1.25,train
+019455,002,11,210101,3,3.43246388435364,0,Puno,1,3919.30267259,1,noble,mejorado,concreto,3.0,2.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,3,2,0.6667,1.5,1.0,train
+019455,015,11,210101,2,3.43246388435364,1,Puno,1,3919.30267259,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,5,2,0.4,5.0,2.5,train
+019455,028,11,210101,3,3.43246388435364,0,Puno,1,3919.30267259,0,adobe_tapia,cemento,calamina,1.0,1.0,cedida_otra,no_aplica,red_fuera,red,1,electr_gas,0,1,0,1,3,2,0.6667,3.0,3.0,train
+019455,041,11,210101,2,3.43246388435364,1,Puno,1,3919.30267259,0,adobe_tapia,tierra,calamina,1.0,0.0,cedida_otra,no_aplica,red_fuera,sin_servicio,1,electr_gas,0,1,0,1,5,2,0.4,5.0,5.0,train
+019455,054,11,210101,2,3.43246388435364,1,Puno,1,3919.30267259,1,adobe_tapia,tierra,calamina,5.0,1.0,propia,si,red_dentro,sin_servicio,1,electr_gas,0,1,0,1,2,2,1.0,2.0,0.4,train
+019448,004,11,210101,2,974.142639160156,1,Puno,1,3840.50890925,1,noble,tierra,concreto,4.0,2.0,propia,si,sin_red,letrina_septico,1,bosta_otro,0,1,0,1,4,4,1.0,2.0,1.0,train
+019450,150,11,210101,3,343.039428710938,0,Puno,1,3864.39732333,1,noble,cemento,concreto,1.0,1.0,cedida_otra,no_aplica,red_dentro,red,1,electr_gas,0,1,0,1,1,1,1.0,1.0,1.0,test
+019450,049,11,210101,3,343.039428710938,0,Puno,1,3864.39732333,1,noble,cemento,concreto,4.0,3.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,2,2,1.0,0.667,0.5,test
+019450,069,11,210101,3,343.039428710938,0,Puno,1,3864.39732333,0,noble,cemento,concreto,3.0,2.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,2,1,0.5,1.0,0.667,test
+019438,099,11,210101,3,343.039428710938,0,Puno,1,3881.20688437,0,noble,mejorado,concreto,4.0,2.0,propia,si,red_dentro,red,1,electr_gas,0,1,1,1,2,2,1.0,1.0,0.5,train
+019439,147,11,210101,3,126.488304138184,0,Puno,1,3822.2816945,1,noble,mejorado,concreto,4.0,3.0,propia,si,red_dentro,red,1,electr_gas,0,1,1,1,4,1,0.25,1.333,1.0,train
+019447,097,11,210101,3,335.19775390625,0,Puno,1,3823.89529029,0,adobe_tapia,cemento,calamina,1.0,1.0,alquilada,no_aplica,red_fuera,red,1,electr_gas,0,1,0,1,1,1,1.0,1.0,1.0,train
+019447,106,11,210101,3,335.19775390625,0,Puno,1,3823.89529029,1,noble,cemento,concreto,6.0,5.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,4,3,0.75,0.8,0.667,train
+019447,012,11,210101,3,335.19775390625,0,Puno,1,3823.89529029,1,noble,mejorado,concreto,5.0,2.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,2,1,0.5,1.0,0.4,train
+019447,052,11,210101,3,335.19775390625,0,Puno,1,3823.89529029,1,otro,cemento,calamina,3.0,2.0,propia,no,red_dentro,red,1,electr_gas,0,1,0,1,8,4,0.5,4.0,2.667,train
+019448,016,11,210101,3,974.142639160156,0,Puno,1,3840.50890925,0,noble,mejorado,concreto,8.0,4.0,cedida_otra,no_aplica,red_dentro,sin_servicio,1,electr_gas,0,1,0,1,2,2,1.0,0.5,0.25,train
+019442,075,11,210101,2,3.43246388435364,1,Puno,1,3901.89440919,1,noble,cemento,concreto,4.0,3.0,cedida_otra,no_aplica,red_dentro,red,1,electr_gas,0,1,0,1,5,2,0.4,1.667,1.25,test
+019442,103,11,210101,2,3.43246388435364,1,Puno,1,3901.89440919,1,adobe_tapia,cemento,madera_teja,3.0,2.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,6,1,0.1667,3.0,2.0,test
+019455,067,11,210101,3,3.43246388435364,0,Puno,1,3919.30267259,0,noble,cemento,concreto,3.0,1.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,0,1,1,1.0,1.0,0.333,train
+019455,105,11,210101,2,3.43246388435364,1,Puno,1,3919.30267259,1,adobe_tapia,cemento,calamina,2.0,2.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,0,3,3,1.0,1.5,1.5,train
+019446,072,11,210101,3,313.803802490234,0,Puno,1,3836.01237303,1,noble,mejorado,concreto,9.0,5.0,propia,si,red_dentro,red,1,electr_gas,1,1,1,1,6,4,0.6667,1.2,0.667,train
+019446,085,11,210101,3,313.803802490234,0,Puno,1,3836.01237303,1,noble,cemento,concreto,1.0,0.0,propia,no,red_dentro,red,1,electr_gas,0,1,0,1,1,1,1.0,1.0,1.0,train
+019446,099,11,210101,3,313.803802490234,0,Puno,1,3836.01237303,1,noble,cemento,concreto,5.0,2.0,propia,no,red_dentro,red,1,electr_gas,0,1,0,1,4,2,0.5,2.0,0.8,train
+019446,139,11,210101,3,313.803802490234,0,Puno,1,3836.01237303,1,noble,cemento,concreto,4.0,1.0,propia,si,red_dentro,red,1,bosta_otro,0,1,0,1,1,1,1.0,1.0,0.25,train
+019449,078,11,210101,2,991.86279296875,1,Puno,1,3936.41496062,1,noble,cemento,calamina,4.0,3.0,propia,si,sin_red,letrina_septico,1,electr_gas,0,1,0,1,8,4,0.5,2.667,2.0,train
+019461,099,11,210101,3,1135.78857421875,0,Puno,1,3914.69692258,0,adobe_tapia,tierra,calamina,1.0,0.0,propia,si,sin_red,pozo_ciego,1,bosta_otro,0,1,0,0,2,2,1.0,2.0,2.0,test
+019461,116,11,210101,3,1135.78857421875,0,Puno,1,3914.69692258,1,noble,tierra,calamina,2.0,1.0,propia,no,sin_red,pozo_ciego,1,bosta_otro,0,0,0,0,2,2,1.0,2.0,1.0,test
+019461,049,11,210101,2,1135.78857421875,1,Puno,1,3914.69692258,1,adobe_tapia,cemento,calamina,2.0,2.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,5,1,0.2,2.5,2.5,test
+019438,005,11,210101,3,343.039428710938,0,Puno,1,3881.20688437,0,noble,mejorado,concreto,5.0,3.0,propia,no,red_fuera,red,1,electr_gas,0,1,1,1,4,2,0.5,1.333,0.8,train
+019438,029,11,210101,3,343.039428710938,0,Puno,1,3881.20688437,1,noble,mejorado,concreto,4.0,3.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,2,1,0.5,0.667,0.5,train
+019453,001,11,210101,3,313.803802490234,0,Puno,1,3950.71359101,1,noble,cemento,concreto,2.0,1.0,propia,si,red_dentro,red,1,carbon_lena,0,1,0,1,3,2,0.6667,3.0,1.5,train
+019453,030,11,210101,2,313.803802490234,1,Puno,1,3950.71359101,1,noble,cemento,calamina,6.0,5.0,propia,no,red_dentro,red,1,electr_gas,0,1,0,1,5,4,0.8,1.0,0.833,train
+019453,050,11,210101,2,313.803802490234,1,Puno,1,3950.71359101,1,noble,cemento,concreto,4.0,3.0,propia,no,red_dentro,red,1,carbon_lena,0,1,0,1,6,4,0.6667,2.0,1.5,train
+019453,059,11,210101,3,313.803802490234,0,Puno,1,3950.71359101,1,noble,cemento,concreto,2.0,1.0,cedida_otra,no_aplica,red_dentro,red,1,electr_gas,0,1,0,1,3,1,0.3333,3.0,1.5,train
+019453,097,11,210101,3,313.803802490234,0,Puno,1,3950.71359101,1,noble,cemento,concreto,3.0,2.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,3,2,0.6667,1.5,1.0,train
+019438,053,11,210101,3,343.039428710938,0,Puno,1,3881.20688437,1,noble,cemento,concreto,4.0,2.0,cedida_otra,no_aplica,red_dentro,red,1,electr_gas,0,1,0,1,3,1,0.3333,1.5,0.75,train
+019438,088,11,210101,3,343.039428710938,0,Puno,1,3881.20688437,0,noble,mejorado,concreto,3.0,2.0,propia,si,red_dentro,red,1,electr_gas,0,1,1,1,4,2,0.5,2.0,1.333,train
+019442,003,11,210101,3,3.43246388435364,0,Puno,1,3901.89440919,1,noble,mejorado,concreto,5.0,4.0,propia,si,red_dentro,red,1,electr_gas,1,1,1,1,5,3,0.6,1.25,1.0,test
+019442,018,11,210101,2,3.43246388435364,1,Puno,1,3901.89440919,1,noble,cemento,concreto,3.0,2.0,propia,si,red_dentro,red,1,electr_gas,0,1,1,1,3,3,1.0,1.5,1.0,test
+019442,032,11,210101,3,3.43246388435364,0,Puno,1,3901.89440919,1,adobe_tapia,cemento,madera_teja,1.0,1.0,alquilada,no_aplica,red_dentro,red,1,electr_gas,0,1,0,0,4,1,0.25,4.0,4.0,test
+019442,060,11,210101,3,3.43246388435364,0,Puno,1,3901.89440919,1,noble,tierra,concreto,3.0,2.0,cedida_otra,no_aplica,red_dentro,red,1,electr_gas,0,1,0,1,1,1,1.0,0.5,0.333,test
+019455,080,11,210101,3,3.43246388435364,0,Puno,1,3919.30267259,1,noble,cemento,concreto,3.0,1.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,2,1,0.5,2.0,0.667,train
+019448,064,11,210101,3,974.142639160156,0,Puno,1,3840.50890925,1,noble,mejorado,concreto,2.0,2.0,propia,no,sin_red,sin_servicio,1,electr_gas,0,1,0,1,6,2,0.3333,3.0,3.0,train
+019448,076,11,210101,3,974.142639160156,0,Puno,1,3840.50890925,1,adobe_tapia,cemento,calamina,3.0,2.0,propia,si,sin_red,sin_servicio,1,electr_gas,0,1,1,1,7,2,0.2857,3.5,2.333,train
+019448,101,11,210101,3,974.142639160156,0,Puno,1,3840.50890925,1,noble,mejorado,concreto,7.0,6.0,propia,si,red_dentro,sin_servicio,1,electr_gas,0,1,1,1,3,3,1.0,0.5,0.429,train
+019454,018,11,210101,3,7.50754642486572,0,Puno,1,3826.87099684,1,noble,cemento,concreto,2.0,2.0,cedida_otra,no_aplica,red_dentro,red,1,electr_gas,0,1,0,0,2,1,0.5,1.0,1.0,test
+019454,023,11,210101,3,7.50754642486572,0,Puno,1,3826.87099684,1,noble,mejorado,concreto,2.0,1.0,cedida_otra,no_aplica,red_dentro,red,1,electr_gas,0,1,0,1,1,1,1.0,1.0,0.5,test
+019454,046,11,210101,3,7.50754642486572,0,Puno,1,3826.87099684,1,noble,cemento,concreto,3.0,2.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,3,2,0.6667,1.5,1.0,test
+019454,070,11,210101,3,7.50754642486572,0,Puno,1,3826.87099684,0,noble,cemento,calamina,1.0,1.0,cedida_otra,no_aplica,red_dentro,red,1,electr_gas,0,1,0,1,1,1,1.0,1.0,1.0,test
+019458,027,11,210101,3,337.222442626953,0,Puno,1,3855.57720822,1,noble,cemento,concreto,2.0,1.0,alquilada,no_aplica,red_dentro,red,1,electr_gas,1,1,0,1,4,2,0.5,4.0,2.0,train
+019458,041,11,210101,3,337.222442626953,0,Puno,1,3855.57720822,1,adobe_tapia,cemento,calamina,2.0,2.0,cedida_otra,no_aplica,red_dentro,red,1,electr_gas,0,1,0,1,2,2,1.0,1.0,1.0,train
+019458,108,11,210101,3,337.222442626953,0,Puno,1,3855.57720822,1,noble,mejorado,concreto,2.0,2.0,propia,no,red_dentro,red,1,electr_gas,0,1,0,1,3,2,0.6667,1.5,1.5,train
+019458,120,11,210101,3,337.222442626953,0,Puno,1,3855.57720822,1,noble,mejorado,concreto,9.0,4.0,propia,si,red_dentro,red,1,electr_gas,1,1,1,1,3,3,1.0,0.75,0.333,train
+019458,131,11,210101,3,337.222442626953,0,Puno,1,3855.57720822,1,adobe_tapia,mejorado,calamina,4.0,3.0,propia,si,red_dentro,red,1,electr_gas,1,1,1,1,3,3,1.0,1.0,0.75,train
+019458,148,11,210101,3,337.222442626953,0,Puno,1,3855.57720822,1,noble,mejorado,concreto,4.0,3.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,4,2,0.5,1.333,1.0,train
+019444,027,11,210101,3,313.803802490234,0,Puno,1,3835.08971183,1,noble,cemento,concreto,5.0,3.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,4,4,1.0,1.333,0.8,train
+019444,046,11,210101,3,313.803802490234,0,Puno,1,3835.08971183,1,noble,mejorado,concreto,5.0,3.0,propia,si,red_dentro,red,1,electr_gas,0,1,1,1,4,2,0.5,1.333,0.8,train
+019444,059,11,210101,3,313.803802490234,0,Puno,1,3835.08971183,1,adobe_tapia,cemento,calamina,1.0,0.0,propia,no,red_dentro,red,1,electr_gas,0,1,0,1,2,1,0.5,2.0,2.0,train
+019444,070,11,210101,3,313.803802490234,0,Puno,1,3835.08971183,0,adobe_tapia,tierra,calamina,1.0,0.0,propia,si,red_fuera,red,1,electr_gas,0,1,1,1,2,1,0.5,2.0,2.0,train
+019444,101,11,210101,3,313.803802490234,0,Puno,1,3835.08971183,1,noble,cemento,concreto,2.0,1.0,alquilada,no_aplica,red_dentro,red,1,electr_gas,0,1,0,1,3,1,0.3333,3.0,1.5,train
+019444,113,11,210101,3,313.803802490234,0,Puno,1,3835.08971183,0,noble,cemento,concreto,3.0,1.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,2,2,1.0,2.0,0.667,train
+019459,019,11,210101,3,730.606994628906,0,Puno,1,3936.29736978,1,noble,cemento,calamina,3.0,2.0,alquilada,no_aplica,red_dentro,red,1,electr_gas,0,1,0,1,2,2,1.0,1.0,0.667,train
+019459,033,11,210101,3,730.606994628906,0,Puno,1,3936.29736978,0,noble,tierra,calamina,1.0,0.0,cedida_otra,no_aplica,red_dentro,red,1,electr_gas,0,0,0,0,1,1,1.0,1.0,1.0,train
+019452,021,11,210101,3,337.222442626953,0,Puno,1,3842.02720032,1,noble,cemento,concreto,7.0,4.0,propia,no,red_dentro,red,1,electr_gas,0,1,0,1,7,4,0.5714,1.75,1.0,train
+019452,033,11,210101,3,337.222442626953,0,Puno,1,3842.02720032,0,noble,madera,concreto,1.0,1.0,cedida_otra,no_aplica,red_fuera,red,1,electr_gas,0,1,0,1,3,2,0.6667,3.0,3.0,train
+019452,062,11,210101,3,337.222442626953,0,Puno,1,3842.02720032,0,noble,cemento,concreto,2.0,1.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,1,1,1.0,1.0,0.5,train
+019452,085,11,210101,3,337.222442626953,0,Puno,1,3842.02720032,0,noble,cemento,concreto,2.0,1.0,cedida_otra,no_aplica,red_fuera,red,1,electr_gas,0,1,0,1,2,1,0.5,2.0,1.0,train
+019452,109,11,210101,3,337.222442626953,0,Puno,1,3842.02720032,0,noble,mejorado,concreto,4.0,3.0,propia,no,red_dentro,red,1,electr_gas,0,1,0,1,3,1,0.3333,1.0,0.75,train
+019452,004,11,210101,3,337.222442626953,0,Puno,1,3842.02720032,1,noble,cemento,concreto,2.0,1.0,propia,no,red_dentro,red,1,electr_gas,0,1,1,1,1,1,1.0,1.0,0.5,train
+019447,065,11,210101,3,335.19775390625,0,Puno,1,3823.89529029,0,noble,mejorado,concreto,4.0,3.0,propia,si,red_fuera,red,1,electr_gas,0,1,0,1,3,3,1.0,1.0,0.75,train
+019439,164,11,210101,3,126.488304138184,0,Puno,1,3822.2816945,0,noble,cemento,concreto,3.0,2.0,cedida_otra,no_aplica,red_dentro,red,1,electr_gas,0,1,0,1,4,2,0.5,2.0,1.333,train
+019439,005,11,210101,3,126.488304138184,0,Puno,1,3822.2816945,1,noble,cemento,concreto,3.0,1.0,cedida_otra,no_aplica,red_dentro,red,1,electr_gas,0,0,0,0,2,1,0.5,2.0,0.667,train
+019439,065,11,210101,3,126.488304138184,0,Puno,1,3822.2816945,1,noble,mejorado,concreto,4.0,3.0,propia,si,red_dentro,red,1,electr_gas,0,1,1,1,4,3,0.75,1.333,1.0,train
+019439,126,11,210101,3,126.488304138184,0,Puno,1,3822.2816945,1,noble,mejorado,concreto,12.0,2.0,propia,si,red_dentro,red,1,electr_gas,1,1,1,1,3,2,0.6667,1.5,0.25,train
+019443,016,11,210101,3,343.039428710938,0,Puno,1,3845.57219267,0,noble,cemento,concreto,3.0,1.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,2,1,0.5,2.0,0.667,train
+019443,024,11,210101,3,343.039428710938,0,Puno,1,3845.57219267,1,noble,cemento,concreto,6.0,3.0,cedida_otra,no_aplica,red_dentro,red,1,electr_gas,0,1,0,1,4,3,0.75,1.333,0.667,train
+019443,047,11,210101,3,343.039428710938,0,Puno,1,3845.57219267,1,noble,cemento,concreto,4.0,2.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,3,1,0.3333,1.5,0.75,train
+019443,112,11,210101,3,343.039428710938,0,Puno,1,3845.57219267,1,noble,cemento,concreto,3.0,2.0,cedida_otra,no_aplica,red_dentro,red,1,electr_gas,0,1,1,1,4,2,0.5,2.0,1.333,train
+019459,076,11,210101,3,730.606994628906,0,Puno,1,3936.29736978,0,noble,cemento,calamina,2.0,2.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,3,3,1.0,1.5,1.5,train
+019449,029,11,210101,3,991.86279296875,0,Puno,1,3936.41496062,1,otro,tierra,calamina,1.0,1.0,propia,no,sin_red,letrina_septico,1,bosta_otro,0,1,0,1,4,2,0.5,4.0,4.0,train
+019449,041,11,210101,3,991.86279296875,0,Puno,1,3936.41496062,1,otro,tierra,calamina,4.0,3.0,propia,no,sin_red,letrina_septico,1,electr_gas,0,1,0,1,2,2,1.0,0.667,0.5,train
+019449,048,11,210101,3,991.86279296875,0,Puno,1,3936.41496062,1,noble,cemento,calamina,3.0,1.0,propia,no,sin_red,pozo_ciego,1,electr_gas,0,1,0,1,3,1,0.3333,3.0,1.0,train
+019438,017,11,210101,3,343.039428710938,0,Puno,1,3881.20688437,1,noble,mejorado,concreto,5.0,2.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,3,2,0.6667,1.5,0.6,train
+019439,038,11,210101,1,126.488304138184,1,Puno,1,3822.2816945,0,otro,tierra,calamina,1.0,0.0,propia,si,red_dentro,red,1,electr_gas,0,0,0,0,1,1,1.0,1.0,1.0,train
+019442,117,11,210101,3,3.43246388435364,0,Puno,1,3901.89440919,0,noble,cemento,concreto,4.0,3.0,alquilada,no_aplica,red_dentro,red,1,electr_gas,0,1,0,1,3,3,1.0,1.0,0.75,test
+019442,144,11,210101,3,3.43246388435364,0,Puno,1,3901.89440919,1,noble,mejorado,concreto,8.0,4.0,propia,si,red_dentro,red,1,electr_gas,1,1,1,1,4,3,0.75,1.0,0.5,test
+019443,001,11,210101,3,343.039428710938,0,Puno,1,3845.57219267,0,noble,cemento,concreto,5.0,1.0,propia,no,red_dentro,red,1,electr_gas,0,1,0,1,4,2,0.5,4.0,0.8,train
+019443,070,11,210101,3,343.039428710938,0,Puno,1,3845.57219267,0,adobe_tapia,tierra,calamina,1.0,1.0,cedida_otra,no_aplica,red_fuera,red,1,electr_gas,0,1,0,1,1,1,1.0,1.0,1.0,train
+019443,103,11,210101,3,343.039428710938,0,Puno,1,3845.57219267,1,noble,cemento,concreto,4.0,3.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,1,1,1.0,0.333,0.25,train
+019445,077,11,210101,3,337.222442626953,0,Puno,1,3871.67389617,0,noble,cemento,concreto,2.0,1.0,propia,si,red_fuera,red,1,electr_gas,0,1,1,1,4,2,0.5,4.0,2.0,train
+019446,004,11,210101,3,313.803802490234,0,Puno,1,3836.01237303,0,noble,cemento,concreto,2.0,1.0,alquilada,no_aplica,red_dentro,red,1,electr_gas,0,1,0,1,2,1,0.5,2.0,1.0,train
+019446,125,11,210101,3,313.803802490234,0,Puno,1,3836.01237303,1,noble,cemento,concreto,3.0,1.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,2,2,1.0,2.0,0.667,train
+019449,069,11,210101,3,991.86279296875,0,Puno,1,3936.41496062,1,noble,cemento,calamina,2.0,2.0,propia,no,sin_red,letrina_septico,1,electr_gas,0,1,0,1,4,2,0.5,2.0,2.0,train
+019450,008,11,210101,3,343.039428710938,0,Puno,1,3864.39732333,0,noble,mejorado,concreto,5.0,3.0,propia,no,red_dentro,red,1,electr_gas,0,1,1,1,4,3,0.75,1.333,0.8,test
+019450,089,11,210101,3,343.039428710938,0,Puno,1,3864.39732333,0,noble,cemento,concreto,2.0,1.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,2,1,0.5,2.0,1.0,test
+019460,173,11,210101,1,335.19775390625,1,Puno,1,3856.83487093,1,noble,cemento,calamina,3.0,1.0,propia,no,sin_red,letrina_septico,1,electr_gas,0,1,0,1,5,2,0.4,5.0,1.667,train
+019456,027,11,210101,3,125.977958679199,0,Puno,1,3825.37054205,1,noble,mejorado,concreto,5.0,5.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,4,3,0.75,0.8,0.8,test
+019451,055,11,210101,3,804.157958984375,0,Puno,1,3954.77383048,1,noble,cemento,concreto,5.0,4.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,9,5,0.5556,2.25,1.8,train
+019460,062,11,210101,3,335.19775390625,0,Puno,1,3856.83487093,1,noble,mejorado,concreto,6.0,3.0,propia,si,red_dentro,red,1,electr_gas,1,1,0,1,4,3,0.75,1.333,0.667,train
+019460,097,11,210101,3,335.19775390625,0,Puno,1,3856.83487093,1,noble,mejorado,concreto,3.0,2.0,propia,si,red_dentro,red,1,electr_gas,1,1,0,1,3,3,1.0,1.5,1.0,train
+019460,129,11,210101,1,335.19775390625,1,Puno,1,3856.83487093,1,noble,cemento,concreto,1.0,0.0,alquilada,no_aplica,red_dentro,red,1,electr_gas,0,1,0,1,3,1,0.3333,3.0,3.0,train
+019460,146,11,210101,3,335.19775390625,0,Puno,1,3856.83487093,1,noble,cemento,calamina,4.0,1.0,cedida_otra,no_aplica,red_dentro,red,1,electr_gas,0,1,0,1,1,1,1.0,1.0,0.25,train
+019456,054,11,210101,2,125.977958679199,1,Puno,1,3825.37054205,1,noble,cemento,calamina,3.0,3.0,cedida_otra,no_aplica,red_dentro,red,1,electr_gas,0,1,0,1,5,3,0.6,1.667,1.667,test
+019456,072,11,210101,3,125.977958679199,0,Puno,1,3825.37054205,1,noble,mejorado,concreto,6.0,2.0,propia,si,red_dentro,red,1,electr_gas,0,1,1,1,3,2,0.6667,1.5,0.5,test
+019456,102,11,210101,3,125.977958679199,0,Puno,1,3825.37054205,1,noble,mejorado,concreto,6.0,4.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,4,3,0.75,1.0,0.667,test
+019456,117,11,210101,3,125.977958679199,0,Puno,1,3825.37054205,1,noble,cemento,concreto,3.0,2.0,propia,si,red_dentro,red,1,electr_gas,1,1,0,1,2,1,0.5,1.0,0.667,test
+019456,133,11,210101,3,125.977958679199,0,Puno,1,3825.37054205,0,noble,mejorado,concreto,4.0,3.0,propia,si,red_fuera,red,1,electr_gas,0,1,0,1,3,3,1.0,1.0,0.75,test
+019440,033,11,210101,3,3.62064337730408,0,Puno,1,3832.46016639,0,noble,mejorado,concreto,3.0,2.0,alquilada,no_aplica,red_dentro,red,1,electr_gas,0,1,1,1,2,1,0.5,1.0,0.667,test
+019440,041,11,210101,3,3.62064337730408,0,Puno,1,3832.46016639,1,noble,cemento,concreto,5.0,1.0,propia,si,red_dentro,red,1,electr_gas,0,0,0,0,1,1,1.0,1.0,0.2,test
+019440,069,11,210101,1,3.62064337730408,1,Puno,1,3832.46016639,1,noble,cemento,concreto,4.0,1.0,propia,si,red_dentro,red,1,electr_gas,0,0,0,0,2,2,1.0,2.0,0.5,test
+019440,093,11,210101,3,3.62064337730408,0,Puno,1,3832.46016639,1,noble,mejorado,calamina,7.0,4.0,propia,si,red_dentro,red,1,electr_gas,0,1,1,1,1,1,1.0,0.25,0.143,test
+019440,109,11,210101,3,3.62064337730408,0,Puno,1,3832.46016639,0,noble,cemento,concreto,3.0,1.0,propia,si,red_fuera,red,1,electr_gas,0,1,0,1,3,1,0.3333,3.0,1.0,test
+019440,163,11,210101,3,3.62064337730408,0,Puno,1,3832.46016639,1,noble,mejorado,concreto,7.0,4.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,3,1,0.3333,0.75,0.429,test
+019440,176,11,210101,3,3.62064337730408,0,Puno,1,3832.46016639,1,noble,madera,concreto,5.0,1.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,2,2,1.0,2.0,0.4,test
+019449,020,11,210101,3,991.86279296875,0,Puno,1,3936.41496062,1,otro,tierra,calamina,4.0,1.0,propia,si,pilon,sin_servicio,1,electr_gas,0,1,0,1,3,3,1.0,3.0,0.75,train
+019460,014,11,210101,3,335.19775390625,0,Puno,1,3856.83487093,0,noble,mejorado,concreto,6.0,2.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,2,2,1.0,1.0,0.333,train
+019445,034,11,210101,3,337.222442626953,0,Puno,1,3871.67389617,1,adobe_tapia,cemento,calamina,3.0,2.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,4,2,0.5,2.0,1.333,train
+019445,039,11,210101,3,337.222442626953,0,Puno,1,3871.67389617,1,noble,mejorado,concreto,10.0,5.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,5,4,0.8,1.0,0.5,train
+019445,110,11,210101,3,337.222442626953,0,Puno,1,3871.67389617,1,noble,cemento,concreto,4.0,2.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,4,2,0.5,2.0,1.0,train
+019445,098,11,210101,3,337.222442626953,0,Puno,1,3871.67389617,1,noble,mejorado,concreto,6.0,5.0,cedida_otra,no_aplica,red_dentro,red,1,electr_gas,0,1,0,1,1,1,1.0,0.2,0.167,train
+019441,036,11,210101,3,851.841430664063,0,Puno,1,4061.0,1,noble,cemento,calamina,5.0,4.0,propia,no,red_dentro,red,1,electr_gas,0,1,0,1,3,3,1.0,0.75,0.6,train
+019441,055,11,210101,2,851.841430664063,1,Puno,1,4061.0,1,adobe_tapia,cemento,calamina,2.0,2.0,alquilada,no_aplica,red_dentro,red,1,electr_gas,0,1,0,1,4,3,0.75,2.0,2.0,train
+019441,073,11,210101,3,851.841430664063,0,Puno,1,4061.0,1,noble,cemento,calamina,3.0,1.0,propia,no,red_dentro,red,1,electr_gas,0,1,0,1,1,1,1.0,1.0,0.333,train
+019441,092,11,210101,2,851.841430664063,1,Puno,1,4061.0,1,noble,cemento,concreto,6.0,3.0,propia,no,red_dentro,red,1,electr_gas,0,1,0,1,5,2,0.4,1.667,0.833,train
+019441,111,11,210101,3,851.841430664063,0,Puno,1,4061.0,1,noble,cemento,calamina,4.0,2.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,3,2,0.6667,1.5,0.75,train
+019441,130,11,210101,2,851.841430664063,1,Puno,1,4061.0,0,adobe_tapia,tierra,calamina,1.0,1.0,propia,no,red_fuera,red,1,electr_gas,0,1,0,1,2,1,0.5,2.0,2.0,train
+019609,041,11,210101,1,339.290557861328,1,Puno,0,3855.0,0,otro,madera,otro,2.0,1.0,propia,no,sin_red,letrina_septico,0,electr_gas,0,1,0,1,7,2,0.2857,7.0,3.5,train
+019609,042,11,210101,2,339.290557861328,1,Puno,0,3855.0,0,otro,madera,otro,2.0,1.0,propia,no,sin_red,sin_servicio,0,electr_gas,0,1,0,1,3,2,0.6667,3.0,1.5,train
+019609,043,11,210101,3,339.290557861328,0,Puno,0,3855.0,0,otro,madera,otro,1.0,0.0,propia,no,sin_red,sin_servicio,0,bosta_otro,0,1,0,1,5,2,0.4,5.0,5.0,train
+019609,241,11,210101,2,339.290557861328,1,Puno,0,3855.0,0,otro,madera,otro,1.0,1.0,propia,no,sin_red,letrina_septico,0,bosta_otro,0,1,0,1,4,2,0.5,4.0,4.0,train
+019609,246,11,210101,3,339.290557861328,0,Puno,0,3856.0,0,otro,madera,otro,2.0,0.0,propia,no,sin_red,letrina_septico,0,electr_gas,0,1,0,1,1,1,1.0,1.0,0.5,train
+019609,247,11,210101,3,339.290557861328,0,Puno,0,3856.0,0,otro,madera,otro,1.0,1.0,propia,no,sin_red,pozo_ciego,0,electr_gas,0,1,0,1,2,2,1.0,2.0,2.0,train
+019609,239,11,210101,3,339.290557861328,0,Puno,0,3856.0,0,otro,madera,otro,1.0,1.0,propia,no,sin_red,letrina_septico,0,electr_gas,0,1,0,1,2,2,1.0,2.0,2.0,train
+019609,240,11,210101,3,339.290557861328,0,Puno,0,3856.0,0,otro,madera,otro,1.0,1.0,propia,no,sin_red,letrina_septico,0,electr_gas,0,1,0,1,4,2,0.5,4.0,4.0,train
+019517,100,11,210102,3,446.930328369141,0,Puno,1,3831.13545766,1,noble,madera,concreto,2.0,2.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,4,3,0.75,2.0,2.0,test
+019517,031,11,210102,2,446.930328369141,1,Puno,1,3831.13545766,1,adobe_tapia,cemento,calamina,1.0,1.0,propia,si,red_dentro,red,1,bosta_otro,0,1,0,1,4,2,0.5,4.0,4.0,test
+019517,007,11,210102,3,446.930328369141,0,Puno,1,3831.13545766,1,noble,tierra,calamina,1.0,0.0,cedida_otra,no_aplica,red_dentro,red,1,electr_gas,0,1,0,1,2,1,0.5,2.0,2.0,test
+019517,060,11,210102,1,446.930328369141,1,Puno,1,3831.13545766,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,si,red_dentro,red,1,bosta_otro,0,1,0,1,2,2,1.0,2.0,1.0,test
+019517,084,11,210102,3,446.930328369141,0,Puno,1,3831.13545766,1,noble,cemento,calamina,5.0,1.0,propia,si,red_dentro,red,1,electr_gas,0,0,0,0,2,1,0.5,2.0,0.4,test
+019590,228,11,210102,2,319.367858886719,1,Puno,0,3843.0,1,noble,cemento,calamina,1.0,1.0,propia,no,red_dentro,letrina_septico,1,bosta_otro,0,1,0,1,3,1,0.3333,3.0,3.0,train
+019590,229,11,210102,3,319.367858886719,0,Puno,0,3843.0,1,noble,cemento,calamina,2.0,1.0,propia,no,sin_red,pozo_ciego,0,electr_gas,0,1,0,1,1,1,1.0,1.0,0.5,train
+019590,231,11,210102,1,319.367858886719,1,Puno,0,3862.0,1,adobe_tapia,tierra,calamina,3.0,1.0,propia,no,sin_red,letrina_septico,0,electr_gas,0,1,0,1,3,2,0.6667,3.0,1.0,train
+019576,101,11,210102,2,339.290557861328,1,Puno,0,3900.0,1,adobe_tapia,tierra,calamina,2.0,2.0,propia,no,red_dentro,pozo_ciego,1,bosta_otro,0,1,0,1,3,2,0.6667,1.5,1.5,train
+019576,103,11,210102,2,339.290557861328,1,Puno,0,3900.0,1,adobe_tapia,cemento,calamina,1.0,1.0,propia,no,red_dentro,pozo_ciego,0,electr_gas,0,1,0,1,4,1,0.25,4.0,4.0,train
+019576,104,11,210102,2,339.290557861328,1,Puno,0,3900.0,1,adobe_tapia,tierra,calamina,3.0,1.0,propia,no,red_dentro,pozo_ciego,1,bosta_otro,0,0,0,0,1,1,1.0,1.0,0.333,train
+019596,205,11,210102,3,329.765197753906,0,Puno,0,3851.0,1,adobe_tapia,cemento,calamina,2.0,1.0,propia,no,red_dentro,letrina_septico,1,bosta_otro,0,0,0,0,1,1,1.0,1.0,0.5,test
+019596,208,11,210102,3,329.765197753906,0,Puno,0,3851.0,1,adobe_tapia,tierra,calamina,3.0,2.0,propia,no,red_dentro,letrina_septico,1,bosta_otro,0,1,0,0,2,1,0.5,1.0,0.667,test
+019596,444,11,210102,1,329.765197753906,1,Puno,0,3897.0,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,no,red_dentro,letrina_septico,1,bosta_otro,0,1,0,0,2,1,0.5,2.0,1.0,test
+019596,447,11,210102,2,329.765197753906,1,Puno,0,3897.0,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,no,sin_red,letrina_septico,1,bosta_otro,0,1,0,0,2,2,1.0,2.0,1.0,test
+019596,449,11,210102,2,329.765197753906,1,Puno,0,3897.0,1,adobe_tapia,tierra,otro,2.0,1.0,propia,no,red_dentro,letrina_septico,1,bosta_otro,0,1,0,0,1,1,1.0,1.0,0.5,test
+019596,452,11,210102,1,329.765197753906,1,Puno,0,3897.0,1,adobe_tapia,tierra,calamina,3.0,2.0,propia,no,red_dentro,letrina_septico,1,bosta_otro,0,0,0,0,2,2,1.0,1.0,0.667,test
+019576,229,11,210102,3,339.290557861328,0,Puno,0,3922.0,1,adobe_tapia,cemento,calamina,1.0,1.0,alquilada,no_aplica,sin_red,sin_servicio,0,bosta_otro,0,1,0,1,3,2,0.6667,3.0,3.0,train
+019576,224,11,210102,1,339.290557861328,1,Puno,0,3922.0,1,adobe_tapia,tierra,calamina,1.0,0.0,propia,no,sin_red,sin_servicio,0,bosta_otro,0,1,0,1,2,1,0.5,2.0,2.0,train
+019576,230,11,210102,3,339.290557861328,0,Puno,0,3922.0,1,noble,tierra,calamina,1.0,0.0,cedida_otra,no_aplica,sin_red,sin_servicio,0,electr_gas,0,1,0,1,3,2,0.6667,3.0,3.0,train
+019576,226,11,210102,1,339.290557861328,1,Puno,0,3922.0,0,otro,tierra,otro,1.0,1.0,propia,no,sin_red,sin_servicio,0,bosta_otro,0,1,0,1,6,2,0.3333,6.0,6.0,train
+019576,228,11,210102,3,339.290557861328,0,Puno,0,3922.0,1,adobe_tapia,otro,calamina,1.0,0.0,propia,no,sin_red,sin_servicio,0,bosta_otro,0,1,0,1,1,1,1.0,1.0,1.0,train
+019590,468,11,210102,3,319.367858886719,0,Puno,0,3878.0,1,adobe_tapia,cemento,calamina,3.0,2.0,propia,no,red_dentro,pozo_ciego,1,electr_gas,0,1,0,1,2,1,0.5,1.0,0.667,train
+019590,472,11,210102,2,319.367858886719,1,Puno,0,3878.0,1,adobe_tapia,tierra,calamina,3.0,2.0,propia,no,red_dentro,letrina_septico,1,bosta_otro,0,1,0,1,4,1,0.25,2.0,1.333,train
+019590,485,11,210102,2,319.367858886719,1,Puno,0,3878.0,1,noble,madera,calamina,3.0,2.0,propia,no,red_dentro,letrina_septico,1,bosta_otro,0,1,0,1,3,2,0.6667,1.5,1.0,train
+019547,031,11,210103,1,339.290557861328,1,Puno,0,3966.0,1,adobe_tapia,madera,calamina,8.0,4.0,propia,si,red_dentro,letrina_septico,1,carbon_lena,0,1,0,1,5,2,0.4,1.25,0.625,train
+019547,030,11,210103,1,339.290557861328,1,Puno,0,3966.0,1,adobe_tapia,madera,calamina,4.0,1.0,propia,no,red_dentro,red,1,carbon_lena,0,1,0,0,2,2,1.0,2.0,0.5,train
+019547,032,11,210103,3,339.290557861328,0,Puno,0,3966.0,1,adobe_tapia,madera,calamina,4.0,1.0,propia,si,red_dentro,letrina_septico,1,carbon_lena,0,1,0,0,2,1,0.5,2.0,0.5,train
+019547,029,11,210103,2,339.290557861328,1,Puno,0,3966.0,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,no,red_dentro,pozo_ciego,1,carbon_lena,0,0,0,0,1,1,1.0,1.0,0.5,train
+019547,124,11,210103,1,339.290557861328,1,Puno,0,3850.0,1,adobe_tapia,cemento,calamina,7.0,5.0,propia,no,sin_red,letrina_septico,1,carbon_lena,0,1,0,1,2,2,1.0,0.4,0.286,train
+019547,126,11,210103,2,339.290557861328,1,Puno,0,3850.0,1,adobe_tapia,cemento,calamina,6.0,2.0,propia,no,sin_red,letrina_septico,1,carbon_lena,0,1,0,0,4,1,0.25,2.0,0.667,train
+019547,125,11,210103,3,339.290557861328,0,Puno,0,3850.0,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,si,sin_red,letrina_septico,1,carbon_lena,0,0,0,0,2,1,0.5,2.0,1.0,train
+019547,127,11,210103,1,339.290557861328,1,Puno,0,3850.0,1,adobe_tapia,madera,calamina,6.0,3.0,propia,no,sin_red,pozo_ciego,1,carbon_lena,0,1,0,1,5,2,0.4,1.667,0.833,train
+019582,034,11,210104,3,319.367858886719,0,Puno,0,3854.0,1,adobe_tapia,cemento,calamina,5.0,1.0,propia,no,red_dentro,letrina_septico,1,bosta_otro,0,1,0,1,2,2,1.0,2.0,0.4,train
+019582,035,11,210104,3,319.367858886719,0,Puno,0,3854.0,1,adobe_tapia,cemento,calamina,6.0,5.0,propia,no,sin_red,letrina_septico,1,bosta_otro,0,1,0,1,6,4,0.6667,1.2,1.0,train
+019582,140,11,210104,3,319.367858886719,0,Puno,0,3871.0,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,no,sin_red,letrina_septico,1,bosta_otro,0,1,0,1,2,2,1.0,2.0,1.0,train
+019582,144,11,210104,2,319.367858886719,1,Puno,0,3871.0,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,no,sin_red,sin_servicio,1,bosta_otro,0,0,0,0,1,1,1.0,1.0,0.5,train
+019582,133,11,210104,2,319.367858886719,1,Puno,0,3871.0,1,adobe_tapia,tierra,calamina,2.0,2.0,propia,no,red_dentro,letrina_septico,1,bosta_otro,0,1,0,1,5,3,0.6,2.5,2.5,train
+019582,134,11,210104,3,319.367858886719,0,Puno,0,3871.0,1,noble,cemento,calamina,1.0,1.0,propia,no,red_dentro,letrina_septico,1,electr_gas,0,1,0,1,3,2,0.6667,3.0,3.0,train
+019582,139,11,210104,3,319.367858886719,0,Puno,0,3871.0,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,no,sin_red,letrina_septico,1,bosta_otro,0,1,0,1,2,2,1.0,2.0,1.0,train
+019582,141,11,210104,3,319.367858886719,0,Puno,0,3871.0,1,adobe_tapia,tierra,otro,1.0,0.0,propia,no,sin_red,sin_servicio,1,bosta_otro,0,1,0,1,1,1,1.0,1.0,1.0,train
+019585,013,11,210105,3,319.367858886719,0,Puno,0,3846.0,1,adobe_tapia,tierra,calamina,3.0,1.0,propia,no,sin_red,letrina_septico,1,bosta_otro,0,1,0,1,3,2,0.6667,3.0,1.0,test
+019585,015,11,210105,3,319.367858886719,0,Puno,0,3846.0,1,adobe_tapia,tierra,calamina,3.0,1.0,propia,no,sin_red,sin_servicio,1,electr_gas,0,1,0,1,1,1,1.0,1.0,0.333,test
+019585,016,11,210105,3,319.367858886719,0,Puno,0,3846.0,1,adobe_tapia,tierra,calamina,4.0,1.0,propia,no,sin_red,sin_servicio,1,bosta_otro,0,1,0,1,4,3,0.75,4.0,1.0,test
+019617,009,11,210105,3,351.317138671875,0,Puno,0,3886.0,1,adobe_tapia,tierra,calamina,2.0,2.0,propia,no,red_dentro,sin_servicio,0,bosta_otro,0,0,0,0,1,1,1.0,0.5,0.5,train
+019585,071,11,210105,3,319.367858886719,0,Puno,0,3854.0,1,adobe_tapia,tierra,calamina,3.0,2.0,propia,no,sin_red,letrina_septico,1,bosta_otro,0,1,0,1,2,1,0.5,1.0,0.667,test
+019585,068,11,210105,3,319.367858886719,0,Puno,0,3854.0,1,adobe_tapia,tierra,calamina,5.0,2.0,propia,no,red_dentro,letrina_septico,1,bosta_otro,0,1,0,1,3,2,0.6667,1.5,0.6,test
+019585,069,11,210105,3,319.367858886719,0,Puno,0,3854.0,1,adobe_tapia,tierra,calamina,4.0,2.0,propia,no,sin_red,letrina_septico,1,bosta_otro,0,1,0,1,5,5,1.0,2.5,1.25,test
+019585,070,11,210105,3,319.367858886719,0,Puno,0,3854.0,1,adobe_tapia,tierra,calamina,3.0,0.0,propia,no,sin_red,letrina_septico,1,bosta_otro,0,1,0,1,3,3,1.0,3.0,1.0,test
+019585,072,11,210105,3,319.367858886719,0,Puno,0,3854.0,1,noble,cemento,calamina,2.0,2.0,propia,no,sin_red,pozo_ciego,1,bosta_otro,0,1,0,1,4,4,1.0,2.0,2.0,test
+019617,071,11,210105,3,351.317138671875,0,Puno,0,3880.0,1,adobe_tapia,cemento,calamina,4.0,2.0,propia,no,sin_red,letrina_septico,0,bosta_otro,0,1,0,1,1,1,1.0,0.5,0.25,train
+019617,067,11,210105,1,351.317138671875,1,Puno,0,3880.0,1,adobe_tapia,tierra,calamina,5.0,2.0,propia,si,sin_red,pozo_ciego,1,carbon_lena,0,0,0,0,2,1,0.5,1.0,0.4,train
+019617,068,11,210105,3,351.317138671875,0,Puno,0,3880.0,1,adobe_tapia,tierra,calamina,1.0,1.0,propia,no,sin_red,pozo_ciego,1,bosta_otro,0,1,0,1,1,1,1.0,1.0,1.0,train
+019617,069,11,210105,3,351.317138671875,0,Puno,0,3880.0,1,noble,tierra,calamina,5.0,3.0,propia,no,pilon,letrina_septico,1,carbon_lena,0,1,0,1,2,2,1.0,0.667,0.4,train
+019617,065,11,210105,2,351.317138671875,1,Puno,0,3880.0,1,adobe_tapia,cemento,calamina,7.0,4.0,propia,no,sin_red,pozo_ciego,1,bosta_otro,0,1,0,1,5,3,0.6,1.25,0.714,train
+019617,066,11,210105,3,351.317138671875,0,Puno,0,3880.0,1,adobe_tapia,tierra,calamina,3.0,1.0,propia,no,sin_red,pozo_ciego,1,bosta_otro,0,0,0,0,1,1,1.0,1.0,0.333,train
+019617,072,11,210105,3,351.317138671875,0,Puno,0,3880.0,1,adobe_tapia,tierra,calamina,1.0,1.0,propia,no,sin_red,letrina_septico,1,bosta_otro,0,1,0,1,1,1,1.0,1.0,1.0,train
+019568,018,11,210106,1,319.367858886719,1,Puno,0,3860.0,1,adobe_tapia,tierra,calamina,5.0,2.0,propia,no,red_dentro,sin_servicio,1,bosta_otro,0,1,0,1,3,2,0.6667,1.5,0.6,train
+019568,020,11,210106,1,319.367858886719,1,Puno,0,3860.0,1,otro,tierra,calamina,2.0,1.0,propia,no,red_dentro,pozo_ciego,1,electr_gas,0,1,0,0,2,2,1.0,2.0,1.0,train
+019568,094,11,210106,1,319.367858886719,1,Puno,0,3833.0,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,no,red_dentro,pozo_ciego,1,electr_gas,0,0,0,0,1,1,1.0,1.0,0.5,train
+019568,098,11,210106,3,319.367858886719,0,Puno,0,3833.0,1,adobe_tapia,cemento,calamina,2.0,2.0,propia,no,red_dentro,pozo_ciego,1,carbon_lena,0,1,0,0,3,2,0.6667,1.5,1.5,train
+019568,091,11,210106,2,319.367858886719,1,Puno,0,3833.0,1,adobe_tapia,cemento,calamina,2.0,2.0,propia,no,red_dentro,pozo_ciego,1,bosta_otro,0,1,0,1,2,2,1.0,1.0,1.0,train
+019568,099,11,210106,2,319.367858886719,1,Puno,0,3833.0,1,adobe_tapia,madera,calamina,2.0,2.0,propia,no,red_dentro,pozo_ciego,1,bosta_otro,0,1,0,1,3,1,0.3333,1.5,1.5,train
+019568,090,11,210106,1,319.367858886719,1,Puno,0,3833.0,1,adobe_tapia,tierra,calamina,1.0,1.0,propia,no,red_dentro,pozo_ciego,1,carbon_lena,0,1,1,1,4,2,0.5,4.0,4.0,train
+019568,096,11,210106,2,319.367858886719,1,Puno,0,3833.0,1,adobe_tapia,madera,calamina,1.0,1.0,propia,no,red_dentro,pozo_ciego,1,bosta_otro,0,0,0,0,1,1,1.0,1.0,1.0,train
+019619,011,11,210106,2,329.765197753906,1,Puno,0,3918.0,1,adobe_tapia,cemento,calamina,1.0,0.0,propia,no,sin_red,pozo_ciego,1,bosta_otro,0,1,0,1,4,2,0.5,4.0,4.0,train
+019619,025,11,210106,2,329.765197753906,1,Puno,0,3918.0,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,no,sin_red,pozo_ciego,0,bosta_otro,0,1,0,1,2,1,0.5,2.0,1.0,train
+019619,028,11,210106,2,329.765197753906,1,Puno,0,3918.0,1,adobe_tapia,cemento,calamina,3.0,2.0,propia,no,sin_red,sin_servicio,1,bosta_otro,0,1,0,1,4,2,0.5,2.0,1.333,train
+019619,029,11,210106,1,329.765197753906,1,Puno,0,3918.0,1,adobe_tapia,tierra,calamina,3.0,1.0,propia,no,sin_red,pozo_ciego,1,bosta_otro,0,0,0,0,1,1,1.0,1.0,0.333,train
+019619,030,11,210106,2,329.765197753906,1,Puno,0,3918.0,1,adobe_tapia,tierra,calamina,1.0,0.0,propia,no,sin_red,pozo_ciego,1,electr_gas,0,1,0,1,1,1,1.0,1.0,1.0,train
+019619,049,11,210106,1,329.765197753906,1,Puno,0,3918.0,1,adobe_tapia,tierra,calamina,2.0,0.0,propia,no,sin_red,pozo_ciego,0,bosta_otro,0,0,0,0,1,1,1.0,1.0,0.5,train
+019619,052,11,210106,3,329.765197753906,0,Puno,0,3918.0,1,noble,tierra,calamina,3.0,1.0,propia,no,sin_red,pozo_ciego,1,bosta_otro,0,1,0,1,4,2,0.5,4.0,1.333,train
+019619,053,11,210106,1,329.765197753906,1,Puno,0,4069.0,1,adobe_tapia,tierra,calamina,3.0,2.0,cedida_otra,no_aplica,sin_red,pozo_ciego,1,bosta_otro,0,1,0,1,6,2,0.3333,3.0,2.0,train
+019477,023,11,210109,2,1135.78857421875,1,Puno,1,3937.71407729,0,adobe_tapia,cemento,calamina,2.0,1.0,propia,si,red_fuera,red,1,electr_gas,0,1,0,0,1,1,1.0,1.0,0.5,train
+019511,038,11,210109,3,991.86279296875,0,Puno,1,3942.26155577,1,adobe_tapia,tierra,calamina,1.0,1.0,cedida_otra,no_aplica,red_dentro,red,1,bosta_otro,0,1,0,1,2,2,1.0,2.0,2.0,train
+019511,078,11,210109,3,991.86279296875,0,Puno,1,3942.26155577,1,adobe_tapia,tierra,calamina,3.0,2.0,propia,si,red_dentro,red,1,bosta_otro,0,1,0,1,5,3,0.6,2.5,1.667,train
+019511,116,11,210109,3,991.86279296875,0,Puno,1,3942.26155577,1,adobe_tapia,cemento,calamina,5.0,1.0,propia,no_aplica,red_dentro,red,1,electr_gas,0,0,0,0,1,1,1.0,1.0,0.2,train
+019511,154,11,210109,3,991.86279296875,0,Puno,1,3942.26155577,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,no_aplica,red_dentro,red,1,bosta_otro,0,1,0,1,3,2,0.6667,3.0,1.5,train
+019511,167,11,210109,2,991.86279296875,1,Puno,1,3942.26155577,1,noble,cemento,concreto,2.0,1.0,alquilada,no_aplica,red_dentro,red,1,electr_gas,0,1,0,1,3,2,0.6667,3.0,1.5,train
+019511,057,11,210109,2,991.86279296875,1,Puno,1,3942.26155577,1,adobe_tapia,tierra,calamina,2.0,2.0,propia,si,red_dentro,red,1,bosta_otro,0,1,0,1,6,5,0.8333,3.0,3.0,train
+019477,128,11,210109,3,1135.78857421875,0,Puno,1,3937.71407729,1,noble,cemento,concreto,4.0,3.0,cedida_otra,no_aplica,red_dentro,red,1,electr_gas,0,1,0,1,6,4,0.6667,2.0,1.5,train
+019477,076,11,210109,2,1135.78857421875,1,Puno,1,3937.71407729,1,noble,cemento,concreto,7.0,4.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,4,2,0.5,1.0,0.571,train
+019477,111,11,210109,3,1135.78857421875,0,Puno,1,3937.71407729,1,adobe_tapia,cemento,otro,1.0,0.0,alquilada,no_aplica,red_dentro,red,1,electr_gas,0,1,0,1,5,2,0.4,5.0,5.0,train
+019477,147,11,210109,2,1135.78857421875,1,Puno,1,3937.71407729,0,adobe_tapia,cemento,calamina,2.0,1.0,propia,si,red_fuera,red,1,electr_gas,0,1,0,0,2,2,1.0,2.0,1.0,train
+019477,005,11,210109,3,1135.78857421875,0,Puno,1,3937.71407729,1,noble,cemento,concreto,5.0,2.0,propia,si,red_dentro,red,1,electr_gas,0,1,1,1,2,1,0.5,1.0,0.4,train
+019540,083,11,210111,3,329.765197753906,0,Puno,0,4426.0,1,otro,tierra,calamina,1.0,1.0,propia,si,red_dentro,red,1,bosta_otro,0,1,0,1,3,2,0.6667,3.0,3.0,train
+019540,036,11,210111,2,329.765197753906,1,Puno,0,4426.0,1,noble,tierra,calamina,2.0,1.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,4,2,0.5,4.0,2.0,train
+019540,085,11,210111,1,329.765197753906,1,Puno,0,4426.0,1,adobe_tapia,tierra,calamina,3.0,1.0,propia,si,red_dentro,letrina_septico,0,bosta_otro,0,1,0,1,2,2,1.0,2.0,0.667,train
+019540,088,11,210111,3,329.765197753906,0,Puno,0,4426.0,1,noble,tierra,calamina,3.0,1.0,propia,si,red_dentro,sin_servicio,1,electr_gas,0,1,0,1,5,3,0.6,5.0,1.667,train
+019540,091,11,210111,3,329.765197753906,0,Puno,0,4426.0,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,no,red_dentro,red,1,electr_gas,0,1,0,1,3,2,0.6667,3.0,1.5,train
+019540,084,11,210111,1,329.765197753906,1,Puno,0,4426.0,1,adobe_tapia,cemento,calamina,2.0,1.0,propia,no,red_dentro,red,1,electr_gas,0,1,0,1,5,2,0.4,5.0,2.5,train
+019540,112,11,210111,1,329.765197753906,1,Puno,0,4426.0,1,noble,tierra,calamina,2.0,2.0,propia,si,red_dentro,letrina_septico,1,carbon_lena,0,1,0,1,5,2,0.4,2.5,2.5,train
+019540,081,11,210111,1,329.765197753906,1,Puno,0,4426.0,1,adobe_tapia,tierra,calamina,1.0,1.0,propia,si,red_dentro,red,1,bosta_otro,0,0,0,0,2,1,0.5,2.0,2.0,train
+019555,014,11,210112,3,351.317138671875,0,Puno,0,3886.0,1,adobe_tapia,cemento,calamina,2.0,2.0,propia,no,sin_red,pozo_ciego,1,bosta_otro,0,1,0,1,1,1,1.0,0.5,0.5,test
+019555,096,11,210112,2,351.317138671875,1,Puno,0,3893.0,1,adobe_tapia,tierra,otro,3.0,2.0,propia,no,sin_red,letrina_septico,1,bosta_otro,0,1,0,1,4,2,0.5,2.0,1.333,test
+019555,100,11,210112,1,351.317138671875,1,Puno,0,3893.0,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,no,sin_red,pozo_ciego,1,bosta_otro,0,1,0,1,7,2,0.2857,7.0,3.5,test
+019555,101,11,210112,3,351.317138671875,0,Puno,0,3893.0,1,adobe_tapia,tierra,calamina,2.0,2.0,propia,no,sin_red,pozo_ciego,1,bosta_otro,0,0,0,0,1,1,1.0,0.5,0.5,test
+019555,103,11,210112,3,351.317138671875,0,Puno,0,3893.0,1,adobe_tapia,tierra,otro,2.0,1.0,propia,no,sin_red,pozo_ciego,1,bosta_otro,0,0,0,0,1,1,1.0,1.0,0.5,test
+019555,104,11,210112,3,351.317138671875,0,Puno,0,3893.0,1,adobe_tapia,tierra,otro,1.0,0.0,cedida_otra,no_aplica,sin_red,sin_servicio,1,electr_gas,0,1,0,0,1,1,1.0,1.0,1.0,test
+019555,108,11,210112,3,351.317138671875,0,Puno,0,3893.0,1,adobe_tapia,tierra,otro,1.0,0.0,propia,no,sin_red,pozo_ciego,1,bosta_otro,0,0,0,0,1,1,1.0,1.0,1.0,test
+019555,107,11,210112,3,351.317138671875,0,Puno,0,3893.0,1,adobe_tapia,cemento,calamina,2.0,2.0,propia,no,sin_red,pozo_ciego,1,bosta_otro,0,1,0,1,3,3,1.0,1.5,1.5,test
+019551,059,11,210115,3,339.290557861328,0,Puno,0,3875.49759446,1,adobe_tapia,madera,calamina,3.0,2.0,propia,no,red_dentro,sin_servicio,1,bosta_otro,0,1,0,1,8,6,0.75,4.0,2.667,train
+019551,073,11,210115,2,339.290557861328,1,Puno,0,3875.49759446,1,noble,cemento,concreto,3.0,2.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,4,2,0.5,2.0,1.333,train
+019551,097,11,210115,3,339.290557861328,0,Puno,0,3875.49759446,1,adobe_tapia,tierra,calamina,3.0,1.0,propia,si,red_dentro,red,1,carbon_lena,0,1,0,0,5,4,0.8,5.0,1.667,train
+019551,046,11,210115,3,339.290557861328,0,Puno,0,3875.49759446,1,noble,cemento,concreto,2.0,2.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,3,2,0.6667,1.5,1.5,train
+019551,086,11,210115,2,339.290557861328,1,Puno,0,3875.49759446,1,adobe_tapia,tierra,calamina,3.0,1.0,cedida_otra,no_aplica,red_dentro,red,1,bosta_otro,0,1,0,0,1,1,1.0,1.0,0.333,train
+019551,124,11,210115,3,339.290557861328,0,Puno,0,3875.49759446,1,noble,cemento,concreto,3.0,2.0,propia,si,red_dentro,red,1,bosta_otro,0,1,0,1,2,2,1.0,1.0,0.667,train
+019467,072,11,210201,2,974.142639160156,1,Azángaro,1,3860.05375231,1,adobe_tapia,tierra,calamina,1.0,0.0,alquilada,no_aplica,sin_red,pozo_ciego,1,electr_gas,0,1,0,1,3,2,0.6667,3.0,3.0,train
+019495,124,11,210201,3,418.405090332031,0,Azángaro,1,3861.29847185,1,adobe_tapia,cemento,calamina,3.0,2.0,propia,si,red_dentro,red,1,bosta_otro,0,1,0,1,4,2,0.5,2.0,1.333,train
+019495,163,11,210201,3,418.405090332031,0,Azángaro,1,3861.29847185,0,adobe_tapia,cemento,calamina,1.0,1.0,cedida_otra,no_aplica,red_fuera,red,1,electr_gas,0,1,0,1,3,1,0.3333,3.0,3.0,train
+019489,047,11,210201,3,1072.21057128906,0,Azángaro,1,3859.11067643,1,noble,cemento,concreto,3.0,2.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,5,2,0.4,2.5,1.667,train
+019489,064,11,210201,3,1072.21057128906,0,Azángaro,1,3859.11067643,1,noble,cemento,concreto,6.0,3.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,4,2,0.5,1.333,0.667,train
+019489,099,11,210201,3,1072.21057128906,0,Azángaro,1,3859.11067643,0,noble,cemento,concreto,4.0,2.0,propia,si,red_fuera,red,1,bosta_otro,0,1,0,1,3,2,0.6667,1.5,0.75,train
+019489,134,11,210201,3,1072.21057128906,0,Azángaro,1,3859.11067643,1,noble,cemento,concreto,5.0,3.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,5,1,0.2,1.667,1.0,train
+019489,150,11,210201,3,1072.21057128906,0,Azángaro,1,3859.11067643,0,noble,cemento,concreto,3.0,1.0,propia,si,red_fuera,red,1,electr_gas,0,1,0,1,2,1,0.5,2.0,0.667,train
+019467,029,11,210201,1,974.142639160156,1,Azángaro,1,3860.05375231,1,noble,cemento,calamina,3.0,2.0,propia,si,pilon,pozo_ciego,1,electr_gas,0,1,0,1,4,1,0.25,2.0,1.333,train
+019467,084,11,210201,3,974.142639160156,0,Azángaro,1,3860.05375231,1,noble,cemento,calamina,2.0,1.0,propia,si,sin_red,pozo_ciego,1,electr_gas,0,1,0,1,2,1,0.5,2.0,1.0,train
+019467,111,11,210201,1,974.142639160156,1,Azángaro,1,3860.05375231,1,adobe_tapia,tierra,calamina,1.0,1.0,cedida_otra,no_aplica,sin_red,pozo_ciego,1,electr_gas,0,1,0,1,5,2,0.4,5.0,5.0,train
+019495,038,11,210201,3,418.405090332031,0,Azángaro,1,3861.29847185,1,noble,cemento,concreto,4.0,1.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,2,1,0.5,2.0,0.5,train
+019495,059,11,210201,3,418.405090332031,0,Azángaro,1,3861.29847185,1,adobe_tapia,cemento,calamina,6.0,2.0,cedida_otra,no_aplica,red_dentro,red,1,electr_gas,0,1,0,1,2,2,1.0,1.0,0.333,train
+019495,081,11,210201,2,418.405090332031,1,Azángaro,1,3861.29847185,0,adobe_tapia,cemento,calamina,1.0,1.0,alquilada,no_aplica,red_fuera,red,1,bosta_otro,0,1,0,1,3,3,1.0,3.0,3.0,train
+019495,146,11,210201,2,418.405090332031,1,Azángaro,1,3861.29847185,0,adobe_tapia,tierra,calamina,1.0,1.0,cedida_otra,no_aplica,red_fuera,red,1,electr_gas,0,1,0,1,4,2,0.5,4.0,4.0,train
+019467,016,11,210201,3,974.142639160156,0,Azángaro,1,3860.05375231,1,noble,cemento,concreto,4.0,2.0,cedida_otra,no_aplica,pilon,pozo_ciego,1,electr_gas,0,1,0,1,1,1,1.0,0.5,0.25,train
+019467,098,11,210201,3,974.142639160156,0,Azángaro,1,3860.05375231,1,noble,tierra,calamina,2.0,1.0,cedida_otra,no_aplica,sin_red,pozo_ciego,1,bosta_otro,0,1,0,1,2,2,1.0,2.0,1.0,train
+019545,017,11,210201,2,329.765197753906,1,Azángaro,0,3917.0,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,no,sin_red,pozo_ciego,0,bosta_otro,0,1,0,1,2,2,1.0,2.0,1.0,test
+019545,018,11,210201,2,329.765197753906,1,Azángaro,0,3917.0,1,adobe_tapia,tierra,calamina,6.0,3.0,propia,no,sin_red,letrina_septico,1,bosta_otro,0,1,0,1,8,3,0.375,2.667,1.333,test
+019545,064,11,210201,3,329.765197753906,0,Azángaro,0,3870.0,1,adobe_tapia,tierra,calamina,3.0,2.0,propia,no,sin_red,letrina_septico,1,bosta_otro,0,1,0,1,4,2,0.5,2.0,1.333,test
+019545,069,11,210201,1,329.765197753906,1,Azángaro,0,3870.0,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,no,sin_red,letrina_septico,1,bosta_otro,0,1,0,1,2,2,1.0,2.0,1.0,test
+019545,071,11,210201,3,329.765197753906,0,Azángaro,0,3870.0,1,adobe_tapia,tierra,calamina,3.0,1.0,propia,no,sin_red,letrina_septico,1,bosta_otro,0,1,0,1,1,1,1.0,1.0,0.333,test
+019545,073,11,210201,1,329.765197753906,1,Azángaro,0,3870.0,1,adobe_tapia,tierra,calamina,3.0,3.0,propia,no,sin_red,letrina_septico,1,bosta_otro,0,1,0,1,4,3,0.75,1.333,1.333,test
+019545,075,11,210201,3,329.765197753906,0,Azángaro,0,3870.0,1,adobe_tapia,tierra,calamina,1.0,0.0,propia,si,sin_red,letrina_septico,1,bosta_otro,0,1,0,1,1,1,1.0,1.0,1.0,test
+019545,076,11,210201,3,329.765197753906,0,Azángaro,0,3870.0,1,adobe_tapia,tierra,calamina,2.0,1.0,cedida_otra,no_aplica,sin_red,letrina_septico,1,bosta_otro,0,1,0,1,1,1,1.0,1.0,0.5,test
+019594,069,11,210203,2,319.367858886719,1,Azángaro,0,3845.0,1,adobe_tapia,tierra,calamina,1.0,0.0,propia,no,sin_red,letrina_septico,1,bosta_otro,0,1,0,1,5,4,0.8,5.0,5.0,train
+019594,070,11,210203,1,319.367858886719,1,Azángaro,0,3845.0,1,adobe_tapia,tierra,calamina,2.0,0.0,propia,no,sin_red,pozo_ciego,1,bosta_otro,0,1,0,1,5,3,0.6,5.0,2.5,train
+019594,071,11,210203,1,319.367858886719,1,Azángaro,0,3845.0,1,adobe_tapia,tierra,calamina,3.0,1.0,propia,no,sin_red,pozo_ciego,1,bosta_otro,0,1,0,1,2,2,1.0,2.0,0.667,train
+019594,072,11,210203,3,319.367858886719,0,Azángaro,0,3845.0,1,adobe_tapia,tierra,calamina,8.0,2.0,propia,no,sin_red,pozo_ciego,1,bosta_otro,0,1,0,1,3,3,1.0,1.5,0.375,train
+019594,198,11,210203,3,319.367858886719,0,Azángaro,0,3959.0,1,adobe_tapia,tierra,calamina,1.0,1.0,propia,no,red_dentro,letrina_septico,1,bosta_otro,0,1,0,1,5,3,0.6,5.0,5.0,train
+019594,200,11,210203,3,319.367858886719,0,Azángaro,0,3959.0,1,adobe_tapia,tierra,otro,3.0,1.0,propia,no,red_dentro,letrina_septico,1,bosta_otro,0,1,0,1,1,1,1.0,1.0,0.333,train
+019594,201,11,210203,3,319.367858886719,0,Azángaro,0,3959.0,1,adobe_tapia,tierra,calamina,3.0,1.0,propia,no,red_dentro,letrina_septico,1,bosta_otro,0,1,0,1,1,1,1.0,1.0,0.333,train
+019594,204,11,210203,2,319.367858886719,1,Azángaro,0,3959.0,1,adobe_tapia,tierra,calamina,1.0,0.0,propia,no,sin_red,pozo_ciego,1,bosta_otro,0,1,0,1,3,1,0.3333,3.0,3.0,train
+019557,025,11,210203,3,339.290557861328,0,Azángaro,0,3845.0,1,adobe_tapia,tierra,calamina,1.0,1.0,propia,no,red_dentro,pozo_ciego,1,electr_gas,0,1,0,1,2,2,1.0,2.0,2.0,train
+019557,020,11,210203,2,339.290557861328,1,Azángaro,0,3845.0,1,adobe_tapia,tierra,calamina,5.0,2.0,propia,no,red_dentro,pozo_ciego,1,bosta_otro,0,1,0,1,4,2,0.5,2.0,0.8,train
+019557,039,11,210203,3,339.290557861328,0,Azángaro,0,3837.0,1,adobe_tapia,tierra,calamina,3.0,1.0,propia,no,red_dentro,letrina_septico,1,bosta_otro,0,1,0,1,3,2,0.6667,3.0,1.0,train
+019557,040,11,210203,2,339.290557861328,1,Azángaro,0,3837.0,1,adobe_tapia,tierra,calamina,3.0,1.0,propia,no,red_dentro,pozo_ciego,1,carbon_lena,0,1,0,0,6,3,0.5,6.0,2.0,train
+019557,055,11,210203,3,339.290557861328,0,Azángaro,0,3837.0,1,adobe_tapia,tierra,calamina,3.0,1.0,propia,no,red_dentro,pozo_ciego,1,carbon_lena,0,1,0,1,2,1,0.5,2.0,0.667,train
+019557,056,11,210203,2,339.290557861328,1,Azángaro,0,3825.0,1,adobe_tapia,tierra,calamina,3.0,1.0,propia,no,pilon,sin_servicio,1,bosta_otro,0,0,0,0,2,2,1.0,2.0,0.667,train
+019557,058,11,210203,3,339.290557861328,0,Azángaro,0,3825.0,1,adobe_tapia,tierra,calamina,3.0,2.0,propia,no,red_dentro,letrina_septico,1,bosta_otro,0,1,0,1,2,2,1.0,1.0,0.667,train
+019557,060,11,210203,3,339.290557861328,0,Azángaro,0,3825.0,1,adobe_tapia,tierra,calamina,3.0,1.0,propia,no,pilon,letrina_septico,1,carbon_lena,0,1,0,1,2,2,1.0,2.0,0.667,train
+019464,007,11,210204,3,446.930328369141,0,Azángaro,1,3886.20031454,1,adobe_tapia,cemento,calamina,2.0,0.0,propia,si,sin_red,sin_servicio,1,electr_gas,0,1,0,1,1,1,1.0,1.0,0.5,train
+019464,022,11,210204,3,446.930328369141,0,Azángaro,1,3886.20031454,0,adobe_tapia,madera,calamina,1.0,1.0,cedida_otra,no_aplica,red_fuera,red,1,bosta_otro,0,1,0,1,1,1,1.0,1.0,1.0,train
+019464,046,11,210204,3,446.930328369141,0,Azángaro,1,3886.20031454,1,adobe_tapia,cemento,calamina,2.0,1.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,3,3,1.0,3.0,1.5,train
+019464,062,11,210204,3,446.930328369141,0,Azángaro,1,3886.20031454,1,noble,cemento,concreto,4.0,3.0,propia,si,sin_red,pozo_ciego,1,electr_gas,0,1,0,1,3,2,0.6667,1.0,0.75,train
+019464,154,11,210204,3,446.930328369141,0,Azángaro,1,3886.20031454,1,adobe_tapia,cemento,calamina,3.0,1.0,propia,si,red_dentro,red,1,bosta_otro,0,1,0,1,3,3,1.0,3.0,1.0,train
+019614,069,11,210204,3,319.367858886719,0,Azángaro,0,3928.0,1,adobe_tapia,cemento,calamina,5.0,2.0,propia,no,red_dentro,letrina_septico,1,electr_gas,0,0,0,0,2,2,1.0,1.0,0.4,train
+019614,070,11,210204,3,319.367858886719,0,Azángaro,0,3928.0,1,adobe_tapia,cemento,calamina,1.0,1.0,propia,no,red_dentro,sin_servicio,1,electr_gas,0,1,0,1,2,1,0.5,2.0,2.0,train
+019614,072,11,210204,2,319.367858886719,1,Azángaro,0,3928.0,1,adobe_tapia,tierra,otro,1.0,0.0,propia,no,red_dentro,letrina_septico,1,electr_gas,0,1,0,1,4,1,0.25,4.0,4.0,train
+019580,063,11,210204,3,351.317138671875,0,Azángaro,0,3902.0,1,adobe_tapia,tierra,calamina,3.0,1.0,propia,no,red_dentro,sin_servicio,1,bosta_otro,0,1,0,1,4,2,0.5,4.0,1.333,train
+019580,064,11,210204,2,351.317138671875,1,Azángaro,0,3902.0,1,adobe_tapia,tierra,otro,3.0,1.0,propia,no,red_dentro,sin_servicio,1,electr_gas,0,0,0,0,2,2,1.0,2.0,0.667,train
+019580,131,11,210204,3,351.317138671875,0,Azángaro,0,3896.0,1,adobe_tapia,tierra,calamina,1.0,1.0,propia,no,sin_red,sin_servicio,1,bosta_otro,0,1,0,0,1,1,1.0,1.0,1.0,train
+019580,118,11,210204,2,351.317138671875,1,Azángaro,0,3896.0,1,adobe_tapia,tierra,calamina,1.0,1.0,propia,no,red_dentro,letrina_septico,1,bosta_otro,0,1,0,0,2,2,1.0,2.0,2.0,train
+019580,120,11,210204,3,351.317138671875,0,Azángaro,0,3896.0,1,adobe_tapia,cemento,calamina,1.0,0.0,propia,no,pilon,sin_servicio,1,bosta_otro,0,1,0,1,4,2,0.5,4.0,4.0,train
+019580,122,11,210204,2,351.317138671875,1,Azángaro,0,3896.0,1,noble,tierra,calamina,2.0,1.0,propia,no,red_dentro,letrina_septico,1,bosta_otro,0,1,0,1,2,1,0.5,2.0,1.0,train
+019580,124,11,210204,3,351.317138671875,0,Azángaro,0,3896.0,1,adobe_tapia,tierra,calamina,3.0,0.0,propia,no,pilon,letrina_septico,1,electr_gas,0,1,0,1,1,1,1.0,1.0,0.333,train
+019580,129,11,210204,3,351.317138671875,0,Azángaro,0,3896.0,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,no,pilon,sin_servicio,1,bosta_otro,0,1,0,1,4,2,0.5,4.0,2.0,train
+019614,226,11,210204,3,319.367858886719,0,Azángaro,0,3935.0,1,adobe_tapia,tierra,calamina,2.0,2.0,propia,no,red_dentro,letrina_septico,1,electr_gas,0,1,0,1,1,1,1.0,0.5,0.5,train
+019614,223,11,210204,3,319.367858886719,0,Azángaro,0,3935.0,1,adobe_tapia,cemento,calamina,2.0,1.0,propia,no,sin_red,pozo_ciego,1,bosta_otro,0,1,0,1,3,2,0.6667,3.0,1.5,train
+019614,227,11,210204,2,319.367858886719,1,Azángaro,0,3914.0,1,adobe_tapia,tierra,calamina,3.0,2.0,propia,no,red_dentro,letrina_septico,1,bosta_otro,0,1,0,1,3,2,0.6667,1.5,1.0,train
+019614,228,11,210204,3,319.367858886719,0,Azángaro,0,3914.0,1,adobe_tapia,tierra,calamina,3.0,1.0,cedida_otra,no_aplica,red_dentro,letrina_septico,1,bosta_otro,0,1,0,1,1,1,1.0,1.0,0.333,train
+019538,079,11,210206,3,329.765197753906,0,Azángaro,0,3859.0,1,adobe_tapia,cemento,madera_teja,1.0,1.0,propia,no,red_dentro,sin_servicio,1,bosta_otro,0,1,0,1,1,1,1.0,1.0,1.0,train
+019538,165,11,210206,3,329.765197753906,0,Azángaro,0,3853.45,1,adobe_tapia,tierra,calamina,1.0,0.0,propia,no,pilon,pozo_ciego,1,bosta_otro,0,1,0,1,1,1,1.0,1.0,1.0,train
+019538,177,11,210206,2,329.765197753906,1,Azángaro,0,3853.45,1,adobe_tapia,tierra,calamina,1.0,1.0,propia,no,red_dentro,sin_servicio,1,bosta_otro,0,0,0,0,1,1,1.0,1.0,1.0,train
+019538,161,11,210206,3,329.765197753906,0,Azángaro,0,3853.45,1,adobe_tapia,madera,calamina,2.0,2.0,propia,no,pilon,letrina_septico,1,electr_gas,0,1,0,1,3,1,0.3333,1.5,1.5,train
+019538,163,11,210206,2,329.765197753906,1,Azángaro,0,3853.45,1,adobe_tapia,tierra,calamina,2.0,0.0,propia,no,pilon,sin_servicio,1,bosta_otro,0,1,0,1,1,1,1.0,1.0,0.5,train
+019538,173,11,210206,3,329.765197753906,0,Azángaro,0,3853.45,1,adobe_tapia,tierra,calamina,2.0,2.0,propia,no,red_dentro,letrina_septico,1,electr_gas,0,1,0,1,4,2,0.5,2.0,2.0,train
+019538,174,11,210206,1,329.765197753906,1,Azángaro,0,3853.45,1,adobe_tapia,tierra,calamina,1.0,1.0,propia,no,pilon,sin_servicio,1,bosta_otro,0,1,0,1,1,1,1.0,1.0,1.0,train
+019538,176,11,210206,1,329.765197753906,1,Azángaro,0,3853.45,1,adobe_tapia,tierra,calamina,2.0,2.0,propia,no,pilon,letrina_septico,1,bosta_otro,0,1,0,1,2,2,1.0,1.0,1.0,train
+019542,056,11,210208,2,339.290557861328,1,Azángaro,0,3942.0,1,adobe_tapia,tierra,calamina,3.0,2.0,propia,si,pilon,letrina_septico,0,bosta_otro,0,1,0,0,7,4,0.5714,3.5,2.333,test
+019542,136,11,210208,2,339.290557861328,1,Azángaro,0,3989.0,1,adobe_tapia,tierra,calamina,4.0,1.0,propia,no,sin_red,letrina_septico,0,bosta_otro,0,1,0,1,2,2,1.0,2.0,0.5,test
+019542,140,11,210208,3,339.290557861328,0,Azángaro,0,3989.0,1,adobe_tapia,tierra,calamina,4.0,3.0,propia,no,red_dentro,sin_servicio,0,electr_gas,0,1,0,1,3,2,0.6667,1.0,0.75,test
+019542,141,11,210208,1,339.290557861328,1,Azángaro,0,3989.0,1,adobe_tapia,tierra,calamina,4.0,2.0,propia,no,red_dentro,sin_servicio,0,bosta_otro,0,1,0,1,2,2,1.0,1.0,0.5,test
+019542,144,11,210208,3,339.290557861328,0,Azángaro,0,3989.0,1,adobe_tapia,tierra,calamina,5.0,2.0,propia,no,red_dentro,sin_servicio,0,bosta_otro,0,1,0,1,2,1,0.5,1.0,0.4,test
+019542,145,11,210208,3,339.290557861328,0,Azángaro,0,3989.0,1,adobe_tapia,tierra,calamina,6.0,4.0,propia,no,sin_red,pozo_ciego,0,bosta_otro,0,1,0,1,6,5,0.8333,1.5,1.0,test
+019542,143,11,210208,3,339.290557861328,0,Azángaro,0,3989.0,1,adobe_tapia,madera,calamina,3.0,1.0,propia,no,red_dentro,letrina_septico,0,bosta_otro,0,1,0,0,2,2,1.0,2.0,0.667,test
+019498,108,11,210209,3,991.86279296875,0,Azángaro,1,4117.98716532,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,si,sin_red,sin_servicio,1,electr_gas,0,1,0,1,3,2,0.6667,3.0,1.5,train
+019498,003,11,210209,3,991.86279296875,0,Azángaro,1,4117.98716532,0,adobe_tapia,madera,calamina,1.0,1.0,cedida_otra,no_aplica,red_fuera,red,1,bosta_otro,0,1,0,1,3,1,0.3333,3.0,3.0,train
+019498,034,11,210209,1,991.86279296875,1,Azángaro,1,4117.98716532,0,adobe_tapia,tierra,calamina,3.0,2.0,propia,si,red_fuera,red,1,bosta_otro,0,1,0,1,5,2,0.4,2.5,1.667,train
+019498,124,11,210209,2,991.86279296875,1,Azángaro,1,4117.98716532,0,adobe_tapia,tierra,calamina,5.0,1.0,propia,si,red_fuera,red,1,electr_gas,0,1,0,1,4,2,0.5,4.0,0.8,train
+019498,064,11,210209,3,991.86279296875,0,Azángaro,1,4117.98716532,1,adobe_tapia,tierra,calamina,1.0,1.0,propia,si,red_dentro,pozo_ciego,1,electr_gas,0,1,0,1,4,2,0.5,4.0,4.0,train
+019553,049,11,210210,3,319.367858886719,0,Azángaro,0,3843.0,1,adobe_tapia,cemento,calamina,7.0,3.0,propia,no,sin_red,letrina_septico,1,bosta_otro,0,1,0,1,3,2,0.6667,1.0,0.429,train
+019553,050,11,210210,2,319.367858886719,1,Azángaro,0,3843.0,1,adobe_tapia,tierra,calamina,5.0,1.0,propia,no,sin_red,pozo_ciego,1,bosta_otro,0,1,0,1,2,2,1.0,2.0,0.4,train
+019553,051,11,210210,1,319.367858886719,1,Azángaro,0,3843.0,1,adobe_tapia,tierra,calamina,4.0,1.0,propia,no,sin_red,pozo_ciego,1,bosta_otro,0,1,0,1,2,2,1.0,2.0,0.5,train
+019553,052,11,210210,3,319.367858886719,0,Azángaro,0,3843.0,1,adobe_tapia,tierra,calamina,5.0,1.0,propia,no,sin_red,letrina_septico,1,bosta_otro,0,1,0,1,2,2,1.0,2.0,0.4,train
+019553,128,11,210210,2,319.367858886719,1,Azángaro,0,3843.0,1,adobe_tapia,tierra,calamina,4.0,1.0,propia,no,sin_red,sin_servicio,1,bosta_otro,0,1,0,1,2,1,0.5,2.0,0.5,train
+019553,129,11,210210,3,319.367858886719,0,Azángaro,0,3843.0,1,adobe_tapia,tierra,otro,3.0,1.0,propia,no,sin_red,letrina_septico,1,electr_gas,0,1,0,1,1,1,1.0,1.0,0.333,train
+019553,131,11,210210,3,319.367858886719,0,Azángaro,0,3843.0,1,adobe_tapia,tierra,calamina,4.0,1.0,propia,no,sin_red,letrina_septico,1,bosta_otro,0,1,0,1,2,2,1.0,2.0,0.5,train
+019553,132,11,210210,1,319.367858886719,1,Azángaro,0,3843.0,1,adobe_tapia,tierra,otro,2.0,0.0,propia,no,sin_red,letrina_septico,1,bosta_otro,0,1,0,1,1,1,1.0,1.0,0.5,train
+019572,025,11,210212,2,319.367858886719,1,Azángaro,0,4079.35552895,0,adobe_tapia,madera,calamina,1.0,0.0,propia,no,red_fuera,red,1,bosta_otro,0,1,0,1,2,2,1.0,2.0,2.0,train
+019572,038,11,210212,3,319.367858886719,0,Azángaro,0,4079.35552895,0,adobe_tapia,tierra,calamina,2.0,2.0,cedida_otra,no_aplica,red_fuera,red,1,electr_gas,0,1,0,1,2,2,1.0,1.0,1.0,train
+019572,050,11,210212,3,319.367858886719,0,Azángaro,0,4079.35552895,0,adobe_tapia,madera,calamina,3.0,2.0,propia,si,red_fuera,red,1,electr_gas,0,1,0,1,1,1,1.0,0.5,0.333,train
+019572,001,11,210212,3,319.367858886719,0,Azángaro,0,4079.35552895,1,adobe_tapia,tierra,calamina,3.0,0.0,cedida_otra,no_aplica,red_dentro,red,1,electr_gas,0,1,0,1,1,1,1.0,1.0,0.333,train
+019572,062,11,210212,3,319.367858886719,0,Azángaro,0,4079.35552895,1,adobe_tapia,tierra,otro,2.0,1.0,propia,si,red_dentro,letrina_septico,1,electr_gas,0,1,0,1,4,3,0.75,4.0,2.0,train
+019572,085,11,210212,1,319.367858886719,1,Azángaro,0,4079.35552895,0,adobe_tapia,tierra,calamina,3.0,1.0,propia,si,red_fuera,red,1,bosta_otro,0,1,0,1,3,2,0.6667,3.0,1.0,train
+019572,013,11,210212,3,319.367858886719,0,Azángaro,0,4079.35552895,1,adobe_tapia,cemento,calamina,3.0,1.0,alquilada,no_aplica,red_dentro,red,1,electr_gas,0,1,0,1,3,2,0.6667,3.0,1.0,train
+019572,074,11,210212,3,319.367858886719,0,Azángaro,0,4079.35552895,0,adobe_tapia,cemento,calamina,3.0,1.0,cedida_otra,no_aplica,red_fuera,red,1,electr_gas,0,1,0,1,3,2,0.6667,3.0,1.0,train
+019607,032,11,210214,2,329.765197753906,1,Azángaro,0,3856.0,1,adobe_tapia,tierra,otro,2.0,2.0,propia,si,red_dentro,letrina_septico,1,bosta_otro,0,0,0,0,2,2,1.0,1.0,1.0,test
+019607,031,11,210214,3,329.765197753906,0,Azángaro,0,3856.0,1,adobe_tapia,tierra,calamina,1.0,1.0,cedida_otra,no_aplica,red_dentro,letrina_septico,1,bosta_otro,0,1,0,1,3,3,1.0,3.0,3.0,test
+019607,148,11,210214,2,329.765197753906,1,Azángaro,0,3903.0,1,adobe_tapia,tierra,calamina,2.0,0.0,cedida_otra,no_aplica,sin_red,pozo_ciego,1,bosta_otro,0,1,0,1,2,2,1.0,2.0,1.0,test
+019607,142,11,210214,3,329.765197753906,0,Azángaro,0,3903.0,1,adobe_tapia,tierra,otro,3.0,1.0,propia,no,red_dentro,letrina_septico,1,bosta_otro,0,1,0,1,2,2,1.0,2.0,0.667,test
+019607,145,11,210214,3,329.765197753906,0,Azángaro,0,3903.0,1,adobe_tapia,tierra,otro,2.0,1.0,cedida_otra,no_aplica,red_dentro,letrina_septico,1,electr_gas,1,0,0,1,1,1,1.0,1.0,0.5,test
+019607,146,11,210214,3,329.765197753906,0,Azángaro,0,3903.0,1,adobe_tapia,tierra,calamina,2.0,2.0,propia,no,red_dentro,letrina_septico,1,bosta_otro,0,1,0,1,2,2,1.0,1.0,1.0,test
+019532,155,11,210301,2,1072.21057128906,1,Carabaya,1,4292.68923197,0,adobe_tapia,madera,calamina,1.0,0.0,propia,no,red_fuera,red,1,electr_gas,0,1,0,1,3,2,0.6667,3.0,3.0,train
+019532,080,11,210301,3,1072.21057128906,0,Carabaya,1,4292.68923197,1,adobe_tapia,cemento,calamina,3.0,2.0,alquilada,no_aplica,red_dentro,red,1,electr_gas,0,1,0,1,5,1,0.2,2.5,1.667,train
+019532,002,11,210301,3,1072.21057128906,0,Carabaya,1,4292.68923197,1,adobe_tapia,cemento,calamina,4.0,1.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,1,1,1.0,1.0,0.25,train
+019532,039,11,210301,1,1072.21057128906,1,Carabaya,1,4292.68923197,1,adobe_tapia,madera,calamina,3.0,3.0,cedida_otra,no_aplica,red_dentro,red,1,electr_gas,0,1,0,1,6,2,0.3333,2.0,2.0,train
+019532,061,11,210301,3,1072.21057128906,0,Carabaya,1,4292.68923197,0,adobe_tapia,tierra,calamina,2.0,1.0,cedida_otra,no_aplica,red_fuera,red,1,electr_gas,0,1,0,1,3,2,0.6667,3.0,1.5,train
+019532,022,11,210301,2,1072.21057128906,1,Carabaya,1,4292.68923197,1,adobe_tapia,tierra,calamina,1.0,1.0,cedida_otra,no_aplica,red_dentro,sin_servicio,1,electr_gas,0,0,0,0,1,1,1.0,1.0,1.0,train
+019552,042,11,210301,1,329.765197753906,1,Carabaya,0,4403.0,0,otro,tierra,otro,3.0,0.0,propia,no,sin_red,sin_servicio,0,bosta_otro,0,0,0,0,2,2,1.0,2.0,0.667,train
+019570,010,11,210301,3,351.317138671875,0,Carabaya,0,4806.0,1,noble,madera,calamina,4.0,2.0,propia,no,sin_red,letrina_septico,0,bosta_otro,0,1,0,1,4,3,0.75,2.0,1.0,train
+019570,009,11,210301,3,351.317138671875,0,Carabaya,0,4806.0,1,noble,madera,calamina,3.0,2.0,propia,no,sin_red,sin_servicio,0,bosta_otro,0,1,0,0,1,1,1.0,0.5,0.333,train
+019570,093,11,210301,2,351.317138671875,1,Carabaya,0,4623.0,0,otro,tierra,otro,2.0,0.0,propia,no,sin_red,sin_servicio,0,bosta_otro,0,1,0,1,8,5,0.625,8.0,4.0,train
+019570,038,11,210301,1,351.317138671875,1,Carabaya,0,4623.0,0,otro,tierra,otro,1.0,0.0,propia,no,sin_red,sin_servicio,0,bosta_otro,0,1,0,1,5,2,0.4,5.0,5.0,train
+019570,092,11,210301,3,351.317138671875,0,Carabaya,0,4623.0,0,otro,tierra,otro,1.0,0.0,propia,no,sin_red,sin_servicio,0,bosta_otro,0,1,0,1,4,2,0.5,4.0,4.0,train
+019570,033,11,210301,2,351.317138671875,1,Carabaya,0,4623.0,1,adobe_tapia,otro,calamina,1.0,0.0,cedida_otra,no_aplica,sin_red,sin_servicio,0,bosta_otro,0,1,0,1,2,2,1.0,2.0,2.0,train
+019570,091,11,210301,3,351.317138671875,0,Carabaya,0,4491.0,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,no,sin_red,letrina_septico,0,bosta_otro,0,1,0,1,8,5,0.625,8.0,4.0,train
+019552,185,11,210301,3,329.765197753906,0,Carabaya,0,4384.0,0,otro,tierra,otro,1.0,1.0,propia,no,sin_red,sin_servicio,0,bosta_otro,0,1,0,1,1,1,1.0,1.0,1.0,train
+019552,186,11,210301,2,329.765197753906,1,Carabaya,0,4384.0,0,otro,tierra,otro,1.0,0.0,propia,no,sin_red,sin_servicio,0,bosta_otro,0,1,0,1,4,2,0.5,4.0,4.0,train
+019552,202,11,210301,2,329.765197753906,1,Carabaya,0,4413.25,1,adobe_tapia,tierra,calamina,1.0,1.0,propia,no,sin_red,pozo_ciego,0,bosta_otro,0,1,0,0,1,1,1.0,1.0,1.0,train
+019552,203,11,210301,3,329.765197753906,0,Carabaya,0,4413.25,1,otro,tierra,calamina,1.0,0.0,propia,no,sin_red,sin_servicio,0,bosta_otro,0,1,0,1,5,2,0.4,5.0,5.0,train
+019552,204,11,210301,2,329.765197753906,1,Carabaya,0,4413.25,0,otro,tierra,otro,1.0,0.0,propia,no,sin_red,sin_servicio,0,bosta_otro,0,1,0,0,2,1,0.5,2.0,2.0,train
+019552,205,11,210301,3,329.765197753906,0,Carabaya,0,4413.25,0,otro,tierra,otro,1.0,0.0,propia,no,sin_red,sin_servicio,0,bosta_otro,0,1,0,1,4,3,0.75,4.0,4.0,train
+019552,208,11,210301,2,329.765197753906,1,Carabaya,0,4413.25,0,otro,tierra,otro,1.0,1.0,propia,no,sin_red,sin_servicio,0,bosta_otro,0,1,0,1,5,2,0.4,5.0,5.0,train
+019515,014,11,210304,1,1135.78857421875,1,Carabaya,1,3805.83567736,1,adobe_tapia,cemento,calamina,2.0,2.0,propia,si,red_dentro,red,1,bosta_otro,0,1,0,1,3,2,0.6667,1.5,1.5,train
+019515,062,11,210304,3,1135.78857421875,0,Carabaya,1,3805.83567736,1,noble,cemento,concreto,5.0,3.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,6,1,0.1667,2.0,1.2,train
+019523,009,11,210305,1,974.142639160156,1,Carabaya,1,4364.48802396,1,adobe_tapia,tierra,calamina,4.0,1.0,propia,no,red_dentro,red,1,electr_gas,0,1,0,1,4,2,0.5,4.0,1.0,train
+019523,026,11,210305,2,974.142639160156,1,Carabaya,1,4364.48802396,1,adobe_tapia,tierra,calamina,2.0,1.0,cedida_otra,no_aplica,red_dentro,red,1,electr_gas,0,1,0,1,4,2,0.5,4.0,2.0,train
+019523,060,11,210305,1,974.142639160156,1,Carabaya,1,4364.48802396,1,adobe_tapia,tierra,calamina,5.0,1.0,propia,no,red_dentro,pozo_ciego,1,bosta_otro,0,1,0,0,2,1,0.5,2.0,0.4,train
+019523,077,11,210305,1,974.142639160156,1,Carabaya,1,4364.48802396,0,adobe_tapia,tierra,calamina,3.0,1.0,propia,no,red_fuera,red,1,bosta_otro,0,1,0,1,2,1,0.5,2.0,0.667,train
+019523,093,11,210305,2,974.142639160156,1,Carabaya,1,4364.48802396,0,adobe_tapia,tierra,calamina,5.0,1.0,propia,no,red_fuera,red,1,electr_gas,0,1,0,1,4,1,0.25,4.0,0.8,train
+019523,110,11,210305,3,974.142639160156,0,Carabaya,1,4364.48802396,1,adobe_tapia,cemento,calamina,6.0,1.0,propia,no,red_dentro,red,1,bosta_otro,0,1,0,1,2,2,1.0,2.0,0.333,train
+019483,005,11,210306,1,1072.21057128906,1,Carabaya,1,4135.78894139,1,adobe_tapia,tierra,calamina,4.0,2.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,5,2,0.4,2.5,1.25,train
+019483,026,11,210306,2,1072.21057128906,1,Carabaya,1,4135.78894139,1,adobe_tapia,cemento,calamina,1.0,1.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,4,2,0.5,4.0,4.0,train
+019483,149,11,210306,2,1072.21057128906,1,Carabaya,1,4135.78894139,0,adobe_tapia,madera,calamina,1.0,0.0,cedida_otra,no_aplica,red_fuera,red,1,bosta_otro,0,1,0,1,2,2,1.0,2.0,2.0,train
+019483,088,11,210306,3,1072.21057128906,0,Carabaya,1,4135.78894139,1,adobe_tapia,tierra,calamina,3.0,2.0,propia,si,red_dentro,red,1,bosta_otro,0,1,0,1,3,2,0.6667,1.5,1.0,train
+019483,107,11,210306,2,1072.21057128906,1,Carabaya,1,4135.78894139,1,noble,cemento,calamina,2.0,2.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,8,4,0.5,4.0,4.0,train
+019483,046,11,210306,2,1072.21057128906,1,Carabaya,1,4135.78894139,1,adobe_tapia,tierra,calamina,3.0,1.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,4,2,0.5,4.0,1.333,train
+019586,187,11,210307,3,329.765197753906,0,Carabaya,0,3789.29502939,1,adobe_tapia,tierra,calamina,4.0,2.0,propia,si,red_dentro,red,1,carbon_lena,0,1,0,1,1,1,1.0,0.5,0.25,train
+019586,114,11,210307,3,329.765197753906,0,Carabaya,0,3789.29502939,1,adobe_tapia,tierra,calamina,3.0,1.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,3,2,0.6667,3.0,1.0,train
+019586,007,11,210307,2,329.765197753906,1,Carabaya,0,3789.29502939,0,adobe_tapia,madera,calamina,1.0,1.0,propia,si,red_fuera,red,1,electr_gas,0,1,0,1,5,2,0.4,5.0,5.0,train
+019586,096,11,210307,3,329.765197753906,0,Carabaya,0,3789.29502939,1,adobe_tapia,madera,calamina,2.0,1.0,propia,si,red_dentro,red,1,bosta_otro,0,1,0,1,2,2,1.0,2.0,1.0,train
+019586,133,11,210307,1,329.765197753906,1,Carabaya,0,3789.29502939,0,adobe_tapia,madera,calamina,3.0,1.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,2,2,1.0,2.0,0.667,train
+019586,152,11,210307,1,329.765197753906,1,Carabaya,0,3789.29502939,1,adobe_tapia,cemento,calamina,3.0,2.0,propia,si,red_dentro,red,1,carbon_lena,0,1,0,1,3,2,0.6667,1.5,1.0,train
+019565,033,11,210307,3,339.290557861328,0,Carabaya,0,3844.0,1,adobe_tapia,madera,calamina,3.0,2.0,propia,si,red_dentro,red,1,bosta_otro,0,1,1,1,4,1,0.25,2.0,1.333,test
+019565,036,11,210307,3,339.290557861328,0,Carabaya,0,3844.0,1,otro,tierra,calamina,2.0,1.0,propia,no,red_dentro,sin_servicio,1,bosta_otro,0,1,0,1,3,3,1.0,3.0,1.5,test
+019565,128,11,210307,1,339.290557861328,1,Carabaya,0,3844.0,1,otro,tierra,calamina,1.0,0.0,propia,no,red_dentro,sin_servicio,1,bosta_otro,0,0,0,0,2,1,0.5,2.0,2.0,test
+019565,133,11,210307,2,339.290557861328,1,Carabaya,0,3673.0,1,adobe_tapia,tierra,otro,2.0,1.0,propia,no,red_dentro,letrina_septico,1,bosta_otro,0,1,0,1,3,2,0.6667,3.0,1.5,test
+019565,136,11,210307,3,339.290557861328,0,Carabaya,0,3673.0,1,otro,tierra,otro,2.0,0.0,propia,no,red_dentro,pozo_ciego,1,bosta_otro,0,0,0,0,1,1,1.0,1.0,0.5,test
+019565,155,11,210307,2,339.290557861328,1,Carabaya,0,4048.0,1,noble,tierra,calamina,5.0,2.0,propia,no,red_dentro,letrina_septico,0,carbon_lena,0,1,0,1,2,2,1.0,1.0,0.4,test
+019565,157,11,210307,3,339.290557861328,0,Carabaya,0,4148.0,1,noble,cemento,calamina,2.0,1.0,propia,no,sin_red,letrina_septico,0,carbon_lena,0,1,0,1,2,2,1.0,2.0,1.0,test
+019565,158,11,210307,3,339.290557861328,0,Carabaya,0,4148.0,1,noble,madera,calamina,3.0,1.0,propia,no,red_dentro,pozo_ciego,0,bosta_otro,0,0,0,0,1,1,1.0,1.0,0.333,test
+019537,133,11,210308,3,329.765197753906,0,Carabaya,0,3842.0,1,noble,cemento,calamina,4.0,2.0,propia,no,red_dentro,sin_servicio,1,carbon_lena,0,1,0,1,4,2,0.5,2.0,1.0,train
+019537,135,11,210308,2,329.765197753906,1,Carabaya,0,3842.0,1,noble,tierra,otro,3.0,1.0,propia,no,red_dentro,sin_servicio,1,carbon_lena,0,1,0,1,2,1,0.5,2.0,0.667,train
+019537,137,11,210308,1,329.765197753906,1,Carabaya,0,3842.0,1,otro,tierra,calamina,2.0,2.0,propia,no,sin_red,letrina_septico,1,carbon_lena,0,1,0,1,5,2,0.4,2.5,2.5,train
+019537,138,11,210308,3,329.765197753906,0,Carabaya,0,3842.0,1,otro,cemento,calamina,4.0,3.0,propia,no,red_dentro,letrina_septico,1,carbon_lena,0,1,0,1,5,3,0.6,1.667,1.25,train
+019537,139,11,210308,1,329.765197753906,1,Carabaya,0,3842.0,1,otro,tierra,calamina,3.0,2.0,propia,no,red_dentro,letrina_septico,1,carbon_lena,0,1,0,1,4,2,0.5,2.0,1.333,train
+019537,142,11,210308,3,329.765197753906,0,Carabaya,0,3842.0,1,otro,tierra,calamina,5.0,2.0,propia,no,red_dentro,letrina_septico,1,carbon_lena,0,1,0,1,2,2,1.0,1.0,0.4,train
+019537,145,11,210308,1,329.765197753906,1,Carabaya,0,3842.0,1,adobe_tapia,cemento,calamina,3.0,2.0,propia,no,red_dentro,pozo_ciego,1,carbon_lena,0,1,0,1,5,2,0.4,2.5,1.667,train
+019537,147,11,210308,1,329.765197753906,1,Carabaya,0,3842.0,1,otro,madera,calamina,2.0,1.0,propia,no,red_dentro,letrina_septico,1,carbon_lena,0,1,0,1,5,3,0.6,5.0,2.5,train
+019536,079,11,210310,2,974.142639160156,1,Carabaya,1,3815.89455822,1,adobe_tapia,madera,calamina,2.0,1.0,propia,si,red_dentro,red,1,bosta_otro,0,1,0,1,5,3,0.6,5.0,2.5,train
+019536,017,11,210310,2,974.142639160156,1,Carabaya,1,3815.89455822,1,adobe_tapia,tierra,calamina,4.0,2.0,propia,no,red_dentro,red,1,electr_gas,0,1,0,1,4,3,0.75,2.0,1.0,train
+019536,056,11,210310,2,974.142639160156,1,Carabaya,1,3815.89455822,1,adobe_tapia,tierra,calamina,3.0,2.0,propia,si,red_dentro,red,1,bosta_otro,0,1,0,1,4,2,0.5,2.0,1.333,train
+019536,154,11,210310,1,974.142639160156,1,Carabaya,1,3815.89455822,1,adobe_tapia,tierra,calamina,3.0,2.0,cedida_otra,no_aplica,red_dentro,pozo_ciego,1,bosta_otro,0,1,0,1,4,2,0.5,2.0,1.333,train
+019536,134,11,210310,1,974.142639160156,1,Carabaya,1,3815.89455822,1,adobe_tapia,tierra,otro,4.0,2.0,propia,no,red_dentro,pozo_ciego,1,bosta_otro,0,1,0,1,9,5,0.5556,4.5,2.25,train
+019536,036,11,210310,3,974.142639160156,0,Carabaya,1,3815.89455822,1,adobe_tapia,madera,calamina,4.0,3.0,propia,si,red_dentro,sin_servicio,0,bosta_otro,0,1,0,1,6,2,0.3333,2.0,1.5,train
+019597,029,11,210401,1,319.367858886719,1,Chucuito,0,3898.0,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,no,red_dentro,letrina_septico,1,bosta_otro,0,0,0,0,2,1,0.5,2.0,1.0,train
+019541,050,11,210401,1,351.317138671875,1,Chucuito,0,3891.0,1,noble,cemento,calamina,2.0,1.0,propia,no,sin_red,pozo_ciego,1,bosta_otro,0,1,0,1,2,1,0.5,2.0,1.0,test
+019541,051,11,210401,2,351.317138671875,1,Chucuito,0,3891.0,1,adobe_tapia,tierra,calamina,3.0,1.0,propia,no,red_dentro,pozo_ciego,1,bosta_otro,0,1,0,1,2,2,1.0,2.0,0.667,test
+019541,124,11,210401,1,351.317138671875,1,Chucuito,0,3891.0,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,si,red_dentro,pozo_ciego,1,electr_gas,0,1,0,1,1,1,1.0,1.0,0.5,test
+019541,128,11,210401,3,351.317138671875,0,Chucuito,0,3891.0,1,adobe_tapia,cemento,calamina,8.0,2.0,propia,no,sin_red,pozo_ciego,1,carbon_lena,0,1,1,1,3,2,0.6667,1.5,0.375,test
+019541,129,11,210401,3,351.317138671875,0,Chucuito,0,3891.0,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,si,sin_red,pozo_ciego,1,electr_gas,0,1,0,1,5,2,0.4,5.0,2.5,test
+019541,133,11,210401,3,351.317138671875,0,Chucuito,0,3891.0,1,adobe_tapia,tierra,calamina,5.0,2.0,propia,si,red_dentro,pozo_ciego,1,carbon_lena,0,1,0,1,3,2,0.6667,1.5,0.6,test
+019541,122,11,210401,3,351.317138671875,0,Chucuito,0,3891.0,1,adobe_tapia,tierra,calamina,4.0,3.0,propia,no,red_dentro,pozo_ciego,1,carbon_lena,0,1,0,1,4,1,0.25,1.333,1.0,test
+019541,123,11,210401,3,351.317138671875,0,Chucuito,0,3891.0,1,adobe_tapia,cemento,calamina,4.0,3.0,propia,no,red_dentro,pozo_ciego,1,bosta_otro,0,1,0,1,5,4,0.8,1.667,1.25,test
+019599,008,11,210401,1,351.317138671875,1,Chucuito,0,4146.0,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,no,red_dentro,letrina_septico,1,bosta_otro,0,0,0,0,1,1,1.0,1.0,0.5,train
+019599,045,11,210401,3,351.317138671875,0,Chucuito,0,4146.0,1,adobe_tapia,cemento,calamina,5.0,4.0,propia,no,sin_red,letrina_septico,1,bosta_otro,0,1,0,1,4,4,1.0,1.0,0.8,train
+019599,010,11,210401,3,351.317138671875,0,Chucuito,0,4146.0,1,adobe_tapia,tierra,calamina,3.0,1.0,propia,no,red_dentro,letrina_septico,1,bosta_otro,0,0,0,0,2,2,1.0,2.0,0.667,train
+019599,047,11,210401,3,351.317138671875,0,Chucuito,0,4162.0,1,adobe_tapia,tierra,calamina,3.0,1.0,propia,no,red_dentro,sin_servicio,1,bosta_otro,0,0,0,0,1,1,1.0,1.0,0.333,train
+019599,053,11,210401,1,351.317138671875,1,Chucuito,0,4162.0,1,adobe_tapia,tierra,otro,1.0,1.0,propia,no,red_dentro,letrina_septico,1,bosta_otro,0,0,0,0,1,1,1.0,1.0,1.0,train
+019599,054,11,210401,1,351.317138671875,1,Chucuito,0,4162.0,1,adobe_tapia,tierra,calamina,2.0,2.0,propia,no,red_dentro,sin_servicio,1,electr_gas,0,0,0,0,1,1,1.0,0.5,0.5,train
+019599,050,11,210401,3,351.317138671875,0,Chucuito,0,4162.0,1,adobe_tapia,tierra,otro,4.0,2.0,propia,no,red_dentro,sin_servicio,1,bosta_otro,0,1,0,1,2,2,1.0,1.0,0.5,train
+019597,153,11,210401,2,319.367858886719,1,Chucuito,0,3889.0,1,adobe_tapia,tierra,calamina,1.0,0.0,propia,no,sin_red,letrina_septico,1,bosta_otro,0,0,0,0,2,2,1.0,2.0,2.0,train
+019597,155,11,210401,3,319.367858886719,0,Chucuito,0,3889.0,1,adobe_tapia,tierra,calamina,5.0,2.0,propia,no,red_dentro,pozo_ciego,1,bosta_otro,0,1,0,0,2,2,1.0,1.0,0.4,train
+019597,147,11,210401,3,319.367858886719,0,Chucuito,0,3889.0,1,noble,cemento,calamina,3.0,3.0,propia,no,red_dentro,pozo_ciego,1,bosta_otro,0,1,1,1,4,2,0.5,1.333,1.333,train
+019597,151,11,210401,2,319.367858886719,1,Chucuito,0,3889.0,1,adobe_tapia,tierra,otro,1.0,0.0,propia,no,red_dentro,pozo_ciego,1,bosta_otro,0,1,0,1,2,2,1.0,2.0,2.0,train
+019597,148,11,210401,1,319.367858886719,1,Chucuito,0,3889.0,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,no,red_dentro,letrina_septico,1,bosta_otro,0,0,0,0,2,2,1.0,2.0,1.0,train
+019490,005,11,210402,3,449.629943847656,0,Chucuito,1,3892.07598921,1,adobe_tapia,cemento,calamina,1.0,0.0,cedida_otra,no_aplica,sin_red,red,1,electr_gas,0,1,0,1,1,1,1.0,1.0,1.0,test
+019490,046,11,210402,2,449.629943847656,1,Chucuito,1,3892.07598921,1,noble,cemento,concreto,4.0,2.0,propia,si,red_dentro,sin_servicio,1,electr_gas,0,1,0,1,5,3,0.6,2.5,1.25,test
+019490,058,11,210402,3,449.629943847656,0,Chucuito,1,3892.07598921,1,otro,tierra,calamina,1.0,1.0,cedida_otra,no_aplica,red_dentro,red,1,electr_gas,0,1,0,1,3,2,0.6667,3.0,3.0,test
+019490,082,11,210402,3,449.629943847656,0,Chucuito,1,3892.07598921,0,noble,mejorado,concreto,5.0,1.0,cedida_otra,no_aplica,red_dentro,red,1,electr_gas,0,1,0,1,1,1,1.0,1.0,0.2,test
+019529,039,11,210403,1,1072.21057128906,1,Chucuito,1,3945.35162068,1,adobe_tapia,tierra,calamina,3.0,2.0,propia,si,red_dentro,sin_servicio,1,electr_gas,0,1,0,1,1,1,1.0,0.5,0.333,test
+019529,019,11,210403,3,1072.21057128906,0,Chucuito,1,3945.35162068,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,si,red_dentro,pozo_ciego,1,electr_gas,0,1,0,1,2,2,1.0,2.0,1.0,test
+019529,061,11,210403,3,1072.21057128906,0,Chucuito,1,3945.35162068,1,adobe_tapia,tierra,calamina,3.0,1.0,propia,no,red_dentro,sin_servicio,1,bosta_otro,0,1,0,1,1,1,1.0,1.0,0.333,test
+019529,029,11,210403,3,1072.21057128906,0,Chucuito,1,3945.35162068,1,noble,mejorado,concreto,4.0,3.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,5,2,0.4,1.667,1.25,test
+019605,245,11,210403,2,329.765197753906,1,Chucuito,0,3880.0,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,no,red_dentro,pozo_ciego,1,electr_gas,0,1,0,1,4,1,0.25,4.0,2.0,train
+019605,248,11,210403,3,329.765197753906,0,Chucuito,0,3880.0,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,no,red_dentro,letrina_septico,1,bosta_otro,0,1,0,1,2,2,1.0,2.0,1.0,train
+019605,495,11,210403,1,329.765197753906,1,Chucuito,0,3860.0,1,noble,cemento,calamina,2.0,1.0,propia,no,sin_red,pozo_ciego,1,bosta_otro,0,1,0,0,3,2,0.6667,3.0,1.5,train
+019605,486,11,210403,2,329.765197753906,1,Chucuito,0,3860.0,1,adobe_tapia,tierra,calamina,1.0,1.0,propia,no,sin_red,pozo_ciego,1,bosta_otro,0,1,0,0,2,2,1.0,2.0,2.0,train
+019605,494,11,210403,3,329.765197753906,0,Chucuito,0,3860.0,1,adobe_tapia,tierra,calamina,3.0,1.0,propia,no,red_dentro,letrina_septico,1,bosta_otro,0,1,0,1,2,1,0.5,2.0,0.667,train
+019605,502,11,210403,3,329.765197753906,0,Chucuito,0,3860.0,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,no,red_dentro,letrina_septico,0,electr_gas,0,1,0,1,4,3,0.75,4.0,2.0,train
+019605,505,11,210403,3,329.765197753906,0,Chucuito,0,3860.0,1,adobe_tapia,tierra,calamina,3.0,2.0,cedida_otra,no_aplica,sin_red,letrina_septico,1,bosta_otro,0,1,0,1,3,2,0.6667,1.5,1.0,train
+019563,140,11,210404,3,339.290557861328,0,Chucuito,0,3940.0,1,adobe_tapia,tierra,calamina,1.0,1.0,propia,no,red_dentro,letrina_septico,1,electr_gas,0,1,0,1,3,3,1.0,3.0,3.0,train
+019563,142,11,210404,3,339.290557861328,0,Chucuito,0,3940.0,1,adobe_tapia,tierra,otro,3.0,1.0,propia,no,red_dentro,letrina_septico,1,electr_gas,0,0,0,0,2,2,1.0,2.0,0.667,train
+019563,144,11,210404,3,339.290557861328,0,Chucuito,0,3940.0,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,no,red_dentro,letrina_septico,1,bosta_otro,0,1,0,1,3,2,0.6667,3.0,1.5,train
+019563,147,11,210404,1,339.290557861328,1,Chucuito,0,3940.0,1,noble,tierra,calamina,1.0,1.0,propia,no,red_dentro,letrina_septico,1,bosta_otro,0,1,0,1,4,2,0.5,4.0,4.0,train
+019563,148,11,210404,1,339.290557861328,1,Chucuito,0,3940.0,1,noble,madera,calamina,2.0,1.0,propia,no,red_dentro,letrina_septico,0,bosta_otro,0,1,0,1,4,2,0.5,4.0,2.0,train
+019563,154,11,210404,3,339.290557861328,0,Chucuito,0,3940.0,1,adobe_tapia,tierra,otro,3.0,0.0,propia,no,red_dentro,letrina_septico,0,bosta_otro,0,0,0,0,2,2,1.0,2.0,0.667,train
+019563,158,11,210404,3,339.290557861328,0,Chucuito,0,4144.0,1,adobe_tapia,tierra,calamina,1.0,0.0,propia,no,sin_red,pozo_ciego,0,bosta_otro,0,1,0,1,1,1,1.0,1.0,1.0,train
+019563,178,11,210404,2,339.290557861328,1,Chucuito,0,4144.0,1,otro,tierra,calamina,7.0,3.0,propia,no,sin_red,sin_servicio,0,bosta_otro,0,1,0,1,2,2,1.0,0.667,0.286,train
+019613,072,11,210405,2,351.317138671875,1,Chucuito,0,3951.94716303,0,adobe_tapia,madera,calamina,2.0,1.0,cedida_otra,no_aplica,red_fuera,red,1,electr_gas,0,1,0,1,3,1,0.3333,3.0,1.5,test
+019613,087,11,210405,2,351.317138671875,1,Chucuito,0,3951.94716303,0,adobe_tapia,madera,calamina,2.0,1.0,cedida_otra,no_aplica,red_fuera,red,1,bosta_otro,0,1,0,1,4,1,0.25,4.0,2.0,test
+019613,100,11,210405,3,351.317138671875,0,Chucuito,0,3951.94716303,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,1,1,1.0,1.0,0.5,test
+019613,115,11,210405,3,351.317138671875,0,Chucuito,0,3951.94716303,1,adobe_tapia,cemento,calamina,1.0,1.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,1,1,1.0,1.0,1.0,test
+019613,127,11,210405,3,351.317138671875,0,Chucuito,0,3951.94716303,0,adobe_tapia,cemento,calamina,2.0,1.0,cedida_otra,no_aplica,red_fuera,red,1,electr_gas,0,1,0,1,3,2,0.6667,3.0,1.5,test
+019613,141,11,210405,3,351.317138671875,0,Chucuito,0,3951.94716303,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,si,red_dentro,red,1,bosta_otro,0,1,0,1,2,1,0.5,2.0,1.0,test
+019613,056,11,210405,3,351.317138671875,0,Chucuito,0,3951.94716303,1,adobe_tapia,tierra,calamina,3.0,1.0,propia,si,red_dentro,red,1,bosta_otro,0,1,0,1,2,1,0.5,2.0,0.667,test
+019503,050,11,210406,2,991.86279296875,1,Chucuito,1,3871.58693873,0,adobe_tapia,tierra,calamina,1.0,1.0,cedida_otra,no_aplica,red_fuera,red,1,electr_gas,0,1,0,1,4,1,0.25,4.0,4.0,train
+019503,069,11,210406,2,991.86279296875,1,Chucuito,1,3871.58693873,0,adobe_tapia,cemento,calamina,2.0,1.0,propia,si,red_fuera,red,1,electr_gas,0,1,0,1,2,2,1.0,2.0,1.0,train
+019503,013,11,210406,3,991.86279296875,0,Chucuito,1,3871.58693873,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,si,red_dentro,letrina_septico,0,carbon_lena,0,1,0,1,3,3,1.0,3.0,1.5,train
+019503,125,11,210406,3,991.86279296875,0,Chucuito,1,3871.58693873,1,adobe_tapia,cemento,calamina,2.0,1.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,2,2,1.0,2.0,1.0,train
+019503,144,11,210406,2,991.86279296875,1,Chucuito,1,3871.58693873,1,noble,cemento,calamina,2.0,0.0,cedida_otra,no_aplica,red_dentro,red,1,carbon_lena,0,1,0,1,3,1,0.3333,3.0,1.5,train
+019503,107,11,210406,3,991.86279296875,0,Chucuito,1,3871.58693873,1,noble,cemento,concreto,2.0,1.0,cedida_otra,no_aplica,red_dentro,red,1,bosta_otro,0,1,0,1,1,1,1.0,1.0,0.5,train
+019556,029,11,210406,3,329.765197753906,0,Chucuito,0,3869.0,1,adobe_tapia,madera,calamina,2.0,1.0,cedida_otra,no_aplica,red_dentro,pozo_ciego,1,electr_gas,0,1,0,1,2,1,0.5,2.0,1.0,train
+019556,030,11,210406,1,329.765197753906,1,Chucuito,0,3869.0,1,adobe_tapia,tierra,otro,2.0,1.0,propia,no,red_dentro,sin_servicio,1,bosta_otro,0,1,0,1,2,2,1.0,2.0,1.0,train
+019556,031,11,210406,3,329.765197753906,0,Chucuito,0,3869.0,1,noble,cemento,concreto,3.0,2.0,propia,no,red_dentro,pozo_ciego,1,carbon_lena,0,1,1,1,2,1,0.5,1.0,0.667,train
+019556,113,11,210406,1,329.765197753906,1,Chucuito,0,3869.0,1,adobe_tapia,tierra,calamina,2.0,0.0,propia,no,red_dentro,pozo_ciego,1,carbon_lena,0,0,0,0,2,2,1.0,2.0,1.0,train
+019556,115,11,210406,1,329.765197753906,1,Chucuito,0,3869.0,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,no,red_dentro,pozo_ciego,1,bosta_otro,0,1,0,1,5,3,0.6,5.0,2.5,train
+019556,116,11,210406,2,329.765197753906,1,Chucuito,0,3869.0,1,adobe_tapia,tierra,calamina,1.0,1.0,propia,no,red_dentro,pozo_ciego,1,carbon_lena,0,1,0,1,4,2,0.5,4.0,4.0,train
+019556,117,11,210406,2,329.765197753906,1,Chucuito,0,3869.0,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,no,red_dentro,pozo_ciego,1,carbon_lena,0,1,0,1,4,2,0.5,4.0,2.0,train
+019556,120,11,210406,2,329.765197753906,1,Chucuito,0,3869.0,1,adobe_tapia,cemento,calamina,3.0,1.0,propia,no,red_dentro,pozo_ciego,1,carbon_lena,0,0,0,0,2,1,0.5,2.0,0.667,train
+019473,004,11,210406,3,974.142639160156,0,Chucuito,1,3849.01708617,1,adobe_tapia,tierra,otro,1.0,1.0,propia,no,red_dentro,red,1,electr_gas,0,0,0,0,1,1,1.0,1.0,1.0,train
+019473,025,11,210406,3,974.142639160156,0,Chucuito,1,3849.01708617,1,adobe_tapia,tierra,calamina,4.0,2.0,propia,si,red_dentro,red,1,bosta_otro,0,1,0,1,4,2,0.5,2.0,1.0,train
+019473,056,11,210406,3,974.142639160156,0,Chucuito,1,3849.01708617,1,adobe_tapia,cemento,calamina,3.0,1.0,propia,no,red_dentro,red,1,bosta_otro,0,0,0,0,1,1,1.0,1.0,0.333,train
+019473,071,11,210406,3,974.142639160156,0,Chucuito,1,3849.01708617,1,adobe_tapia,tierra,otro,1.0,1.0,propia,si,red_dentro,sin_servicio,0,bosta_otro,0,1,0,0,2,2,1.0,2.0,2.0,train
+019473,096,11,210406,2,974.142639160156,1,Chucuito,1,3849.01708617,1,adobe_tapia,cemento,calamina,4.0,1.0,propia,no,red_dentro,red,1,bosta_otro,0,0,0,0,2,2,1.0,2.0,0.5,train
+019473,084,11,210406,3,974.142639160156,0,Chucuito,1,3849.01708617,1,adobe_tapia,cemento,calamina,3.0,1.0,propia,no,red_dentro,red,1,bosta_otro,0,1,0,0,1,1,1.0,1.0,0.333,train
+019569,080,11,210406,3,339.290557861328,0,Chucuito,0,3864.0,1,noble,tierra,calamina,1.0,0.0,propia,si,red_dentro,letrina_septico,1,bosta_otro,0,1,0,1,3,2,0.6667,3.0,3.0,train
+019569,219,11,210406,1,339.290557861328,1,Chucuito,0,3864.0,1,adobe_tapia,tierra,calamina,2.0,0.0,propia,si,sin_red,sin_servicio,1,bosta_otro,0,1,0,1,4,2,0.5,4.0,2.0,train
+019569,078,11,210406,3,339.290557861328,0,Chucuito,0,3864.0,1,adobe_tapia,tierra,calamina,3.0,2.0,propia,no,red_dentro,red,1,electr_gas,0,1,0,1,3,3,1.0,1.5,1.0,train
+019569,079,11,210406,2,339.290557861328,1,Chucuito,0,3864.0,1,adobe_tapia,cemento,calamina,3.0,2.0,propia,no,red_dentro,red,1,bosta_otro,0,1,0,1,4,2,0.5,2.0,1.333,train
+019569,222,11,210406,3,339.290557861328,0,Chucuito,0,3864.0,1,adobe_tapia,tierra,calamina,3.0,1.0,propia,si,red_dentro,sin_servicio,1,bosta_otro,0,1,0,1,2,1,0.5,2.0,0.667,train
+019569,224,11,210406,2,339.290557861328,1,Chucuito,0,3864.0,1,adobe_tapia,madera,calamina,3.0,1.0,propia,no,red_dentro,sin_servicio,1,bosta_otro,0,1,0,1,4,2,0.5,4.0,1.333,train
+019569,225,11,210406,3,339.290557861328,0,Chucuito,0,3864.0,1,adobe_tapia,tierra,otro,1.0,0.0,propia,no,red_dentro,sin_servicio,1,carbon_lena,0,1,0,1,1,1,1.0,1.0,1.0,train
+019569,228,11,210406,3,339.290557861328,0,Chucuito,0,3864.0,1,adobe_tapia,tierra,calamina,3.0,2.0,propia,no,red_dentro,letrina_septico,1,bosta_otro,0,1,0,1,3,3,1.0,1.5,1.0,train
+019591,195,11,210407,1,351.317138671875,1,Chucuito,0,3831.0,1,adobe_tapia,tierra,calamina,3.0,2.0,propia,no,red_dentro,pozo_ciego,1,bosta_otro,0,1,0,1,2,2,1.0,1.0,0.667,test
+019591,384,11,210407,3,351.317138671875,0,Chucuito,0,3822.0,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,no,red_dentro,pozo_ciego,1,bosta_otro,0,1,0,1,2,1,0.5,2.0,1.0,test
+019591,388,11,210407,3,351.317138671875,0,Chucuito,0,3822.0,1,noble,cemento,concreto,1.0,1.0,propia,no,red_dentro,pozo_ciego,1,electr_gas,0,1,0,1,1,1,1.0,1.0,1.0,test
+019591,386,11,210407,3,351.317138671875,0,Chucuito,0,3822.0,1,adobe_tapia,tierra,calamina,1.0,1.0,propia,no,red_dentro,letrina_septico,1,bosta_otro,0,1,0,1,1,1,1.0,1.0,1.0,test
+019577,030,11,210407,3,351.317138671875,0,Chucuito,0,3839.0,1,adobe_tapia,cemento,calamina,3.0,2.0,propia,no,sin_red,pozo_ciego,1,electr_gas,0,1,0,1,3,1,0.3333,1.5,1.0,test
+019577,029,11,210407,3,351.317138671875,0,Chucuito,0,3839.0,1,adobe_tapia,tierra,calamina,2.0,2.0,propia,no,red_dentro,pozo_ciego,1,bosta_otro,0,0,0,0,2,2,1.0,1.0,1.0,test
+019577,031,11,210407,3,351.317138671875,0,Chucuito,0,3839.0,1,adobe_tapia,tierra,calamina,3.0,1.0,propia,no,red_dentro,letrina_septico,1,bosta_otro,0,1,0,1,3,2,0.6667,3.0,1.0,test
+019577,032,11,210407,3,351.317138671875,0,Chucuito,0,3839.0,1,adobe_tapia,tierra,calamina,1.0,0.0,propia,no,red_dentro,pozo_ciego,1,bosta_otro,0,0,0,0,1,0,0.0,1.0,1.0,test
+019577,106,11,210407,3,351.317138671875,0,Chucuito,0,3850.0,1,adobe_tapia,tierra,calamina,1.0,1.0,propia,no,red_dentro,pozo_ciego,1,bosta_otro,0,1,0,1,1,1,1.0,1.0,1.0,test
+019577,110,11,210407,3,351.317138671875,0,Chucuito,0,3850.0,1,adobe_tapia,tierra,calamina,1.0,0.0,propia,no,red_dentro,pozo_ciego,1,bosta_otro,0,1,0,1,2,2,1.0,2.0,2.0,test
+019577,111,11,210407,2,351.317138671875,1,Chucuito,0,3850.0,1,adobe_tapia,tierra,calamina,7.0,3.0,propia,no,red_dentro,pozo_ciego,0,bosta_otro,0,1,0,1,4,3,0.75,1.333,0.571,test
+019577,105,11,210407,2,351.317138671875,1,Chucuito,0,3850.0,1,adobe_tapia,cemento,calamina,2.0,1.0,propia,no,red_dentro,pozo_ciego,1,bosta_otro,0,1,0,1,5,3,0.6,5.0,2.5,test
+019591,429,11,210407,3,351.317138671875,0,Chucuito,0,3828.0,1,adobe_tapia,cemento,calamina,2.0,0.0,propia,no,red_dentro,pozo_ciego,1,bosta_otro,0,1,0,1,5,3,0.6,5.0,2.5,test
+019521,093,11,210501,3,1072.21057128906,0,El Collao,1,3846.16977212,0,noble,cemento,concreto,4.0,2.0,propia,si,red_fuera,red,1,carbon_lena,0,1,0,1,2,1,0.5,1.0,0.5,train
+019526,152,11,210501,3,457.385894775391,0,El Collao,1,3851.52030941,1,noble,cemento,concreto,3.0,1.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,1,1,1.0,1.0,0.333,train
+019521,009,11,210501,3,1072.21057128906,0,El Collao,1,3846.16977212,1,noble,cemento,concreto,2.0,1.0,cedida_otra,no_aplica,red_dentro,red,1,electr_gas,0,1,0,1,3,2,0.6667,3.0,1.5,train
+019521,059,11,210501,3,1072.21057128906,0,El Collao,1,3846.16977212,1,noble,cemento,concreto,5.0,3.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,3,2,0.6667,1.0,0.6,train
+019484,001,11,210501,2,991.86279296875,1,El Collao,1,3846.00505631,1,noble,tierra,calamina,2.0,1.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,2,1,0.5,2.0,1.0,test
+019526,033,11,210501,3,457.385894775391,0,El Collao,1,3851.52030941,1,noble,mejorado,concreto,5.0,3.0,propia,si,red_dentro,red,1,electr_gas,0,1,1,1,5,3,0.6,1.667,1.0,train
+019465,053,11,210501,3,418.405090332031,0,El Collao,1,3836.45713739,1,adobe_tapia,tierra,calamina,2.0,0.0,propia,si,red_dentro,red,1,bosta_otro,0,0,0,0,1,1,1.0,1.0,0.5,test
+019465,070,11,210501,1,418.405090332031,1,El Collao,1,3836.45713739,0,noble,cemento,concreto,1.0,1.0,alquilada,no_aplica,red_fuera,red,1,electr_gas,0,1,0,1,4,1,0.25,4.0,4.0,test
+019480,073,11,210501,3,449.629943847656,0,El Collao,1,3865.97746202,1,noble,cemento,concreto,2.0,1.0,propia,no,sin_red,sin_servicio,1,electr_gas,0,1,0,1,2,1,0.5,2.0,1.0,train
+019480,088,11,210501,3,449.629943847656,0,El Collao,1,3865.97746202,1,adobe_tapia,cemento,calamina,1.0,1.0,propia,si,red_dentro,pozo_ciego,0,bosta_otro,0,1,0,1,1,1,1.0,1.0,1.0,train
+019480,001,11,210501,1,449.629943847656,1,El Collao,1,3865.97746202,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,no,red_dentro,red,1,bosta_otro,0,1,0,1,8,2,0.25,8.0,4.0,train
+019480,048,11,210501,3,449.629943847656,0,El Collao,1,3865.97746202,1,noble,cemento,concreto,5.0,2.0,propia,no,sin_red,pozo_ciego,1,carbon_lena,0,1,0,1,3,3,1.0,1.5,0.6,train
+019465,097,11,210501,3,418.405090332031,0,El Collao,1,3836.45713739,1,noble,cemento,concreto,3.0,1.0,propia,no,red_dentro,red,1,carbon_lena,0,1,0,1,2,1,0.5,2.0,0.667,test
+019465,121,11,210501,1,418.405090332031,1,El Collao,1,3836.45713739,1,noble,cemento,calamina,1.0,1.0,propia,si,sin_red,sin_servicio,0,electr_gas,0,1,0,1,4,2,0.5,4.0,4.0,test
+019480,054,11,210501,3,449.629943847656,0,El Collao,1,3865.97746202,1,noble,tierra,calamina,1.0,0.0,cedida_otra,no_aplica,sin_red,sin_servicio,1,bosta_otro,0,1,0,0,1,1,1.0,1.0,1.0,train
+019484,011,11,210501,3,991.86279296875,0,El Collao,1,3846.00505631,0,noble,cemento,concreto,2.0,1.0,propia,si,red_fuera,red,1,electr_gas,0,1,0,1,1,1,1.0,1.0,0.5,test
+019484,030,11,210501,3,991.86279296875,0,El Collao,1,3846.00505631,1,noble,tierra,concreto,1.0,1.0,cedida_otra,no_aplica,red_dentro,red,1,electr_gas,0,1,0,1,2,1,0.5,2.0,2.0,test
+019484,049,11,210501,2,991.86279296875,1,El Collao,1,3846.00505631,1,noble,tierra,concreto,3.0,1.0,propia,no,red_dentro,red,1,bosta_otro,0,1,0,1,2,1,0.5,2.0,0.667,test
+019562,002,11,210501,2,319.367858886719,1,El Collao,0,3860.0,1,noble,tierra,calamina,2.0,0.0,propia,no,sin_red,sin_servicio,0,electr_gas,0,0,0,0,2,2,1.0,2.0,1.0,train
+019562,003,11,210501,2,319.367858886719,1,El Collao,0,3860.0,1,adobe_tapia,tierra,calamina,1.0,0.0,propia,no,sin_red,pozo_ciego,1,electr_gas,0,1,0,1,1,1,1.0,1.0,1.0,train
+019562,071,11,210501,1,319.367858886719,1,El Collao,0,3860.0,1,adobe_tapia,tierra,otro,2.0,2.0,propia,no,sin_red,pozo_ciego,1,bosta_otro,0,0,0,0,2,2,1.0,1.0,1.0,train
+019562,075,11,210501,3,319.367858886719,0,El Collao,0,3860.0,1,noble,cemento,calamina,3.0,2.0,propia,no,sin_red,pozo_ciego,1,electr_gas,0,1,1,1,3,1,0.3333,1.5,1.0,train
+019562,077,11,210501,3,319.367858886719,0,El Collao,0,3860.0,1,adobe_tapia,cemento,calamina,2.0,2.0,propia,no,sin_red,pozo_ciego,1,bosta_otro,0,1,0,1,4,2,0.5,2.0,2.0,train
+019562,078,11,210501,3,319.367858886719,0,El Collao,0,3860.0,1,noble,tierra,calamina,1.0,1.0,propia,no,sin_red,letrina_septico,1,bosta_otro,0,1,0,1,2,1,0.5,2.0,2.0,train
+019562,080,11,210501,3,319.367858886719,0,El Collao,0,3860.0,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,no,sin_red,letrina_septico,0,bosta_otro,0,1,0,1,2,2,1.0,2.0,1.0,train
+019548,061,11,210501,2,339.290557861328,1,El Collao,0,3887.0,1,adobe_tapia,tierra,calamina,2.0,2.0,cedida_otra,no_aplica,red_dentro,pozo_ciego,1,bosta_otro,0,1,0,1,4,2,0.5,2.0,2.0,train
+019548,063,11,210501,3,339.290557861328,0,El Collao,0,3887.0,1,adobe_tapia,tierra,calamina,1.0,1.0,propia,no,sin_red,pozo_ciego,1,electr_gas,0,0,0,0,1,1,1.0,1.0,1.0,train
+019548,064,11,210501,1,339.290557861328,1,El Collao,0,3887.0,1,adobe_tapia,cemento,calamina,1.0,1.0,propia,no,red_dentro,pozo_ciego,1,electr_gas,0,1,0,1,1,1,1.0,1.0,1.0,train
+019548,168,11,210501,3,339.290557861328,0,El Collao,0,3897.0,1,adobe_tapia,tierra,calamina,2.0,0.0,propia,no,red_dentro,letrina_septico,1,bosta_otro,0,1,0,0,1,1,1.0,1.0,0.5,train
+019548,172,11,210501,3,339.290557861328,0,El Collao,0,3897.0,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,no,red_dentro,pozo_ciego,1,bosta_otro,0,0,0,0,1,1,1.0,1.0,0.5,train
+019548,169,11,210501,2,339.290557861328,1,El Collao,0,3897.0,1,adobe_tapia,tierra,calamina,4.0,1.0,propia,no,red_dentro,sin_servicio,1,bosta_otro,0,1,0,1,2,2,1.0,2.0,0.5,train
+019548,170,11,210501,3,339.290557861328,0,El Collao,0,3897.0,1,adobe_tapia,tierra,calamina,5.0,2.0,propia,no,red_dentro,pozo_ciego,1,bosta_otro,0,1,0,1,3,3,1.0,1.5,0.6,train
+019548,171,11,210501,1,339.290557861328,1,El Collao,0,3897.0,1,adobe_tapia,tierra,calamina,3.0,2.0,propia,no,red_dentro,pozo_ciego,0,bosta_otro,0,1,0,1,2,2,1.0,1.0,0.667,train
+019583,084,11,210501,3,329.765197753906,0,El Collao,0,3944.0,1,noble,cemento,calamina,1.0,1.0,propia,no,red_dentro,pozo_ciego,1,bosta_otro,0,0,0,0,1,1,1.0,1.0,1.0,train
+019583,085,11,210501,2,329.765197753906,1,El Collao,0,3944.0,1,adobe_tapia,tierra,calamina,5.0,2.0,propia,no,red_dentro,pozo_ciego,1,bosta_otro,0,1,0,1,2,2,1.0,1.0,0.4,train
+019583,086,11,210501,3,329.765197753906,0,El Collao,0,3944.0,1,noble,cemento,calamina,5.0,2.0,propia,no,red_dentro,pozo_ciego,1,bosta_otro,0,0,0,0,1,1,1.0,0.5,0.2,train
+019583,088,11,210501,3,329.765197753906,0,El Collao,0,3944.0,1,noble,cemento,calamina,5.0,2.0,propia,no,red_dentro,pozo_ciego,1,bosta_otro,0,1,0,1,1,1,1.0,0.5,0.2,train
+019583,090,11,210501,3,329.765197753906,0,El Collao,0,3944.0,1,adobe_tapia,tierra,calamina,5.0,3.0,propia,no,red_dentro,pozo_ciego,1,electr_gas,0,0,0,0,1,1,1.0,0.333,0.2,train
+019583,097,11,210501,3,329.765197753906,0,El Collao,0,3944.0,1,noble,cemento,calamina,6.0,3.0,propia,no,red_dentro,pozo_ciego,1,bosta_otro,0,1,0,1,3,1,0.3333,1.0,0.5,train
+019583,091,11,210501,3,329.765197753906,0,El Collao,0,3944.0,1,noble,cemento,calamina,5.0,2.0,propia,no,red_dentro,pozo_ciego,1,bosta_otro,0,0,0,0,1,1,1.0,0.5,0.2,train
+019583,096,11,210501,1,329.765197753906,1,El Collao,0,3944.0,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,no,red_dentro,pozo_ciego,1,bosta_otro,0,0,0,0,2,2,1.0,2.0,1.0,train
+019604,081,11,210501,3,319.367858886719,0,El Collao,0,3863.0,1,noble,tierra,calamina,1.0,0.0,propia,no,sin_red,pozo_ciego,1,bosta_otro,0,1,0,1,4,3,0.75,4.0,4.0,train
+019604,084,11,210501,3,319.367858886719,0,El Collao,0,3863.0,1,adobe_tapia,cemento,calamina,3.0,1.0,propia,no,sin_red,pozo_ciego,1,electr_gas,0,1,0,1,4,4,1.0,4.0,1.333,train
+019604,299,11,210501,3,319.367858886719,0,El Collao,0,3828.0,1,adobe_tapia,cemento,calamina,2.0,1.0,propia,no,sin_red,pozo_ciego,1,bosta_otro,0,1,0,1,5,2,0.4,5.0,2.5,train
+019604,300,11,210501,3,319.367858886719,0,El Collao,0,3828.0,1,adobe_tapia,tierra,calamina,3.0,1.0,propia,no,sin_red,pozo_ciego,1,bosta_otro,0,1,0,1,2,2,1.0,2.0,0.667,train
+019604,301,11,210501,3,319.367858886719,0,El Collao,0,3828.0,1,noble,tierra,calamina,4.0,2.0,propia,no,sin_red,letrina_septico,1,bosta_otro,0,1,0,1,4,1,0.25,2.0,1.0,train
+019544,013,11,210503,3,351.317138671875,0,El Collao,0,3840.81336301,1,noble,cemento,calamina,2.0,1.0,cedida_otra,no_aplica,sin_red,pozo_ciego,1,electr_gas,0,1,0,1,2,2,1.0,2.0,1.0,train
+019544,028,11,210503,3,351.317138671875,0,El Collao,0,3840.81336301,1,noble,tierra,calamina,4.0,4.0,propia,no,sin_red,pozo_ciego,1,bosta_otro,0,1,0,1,3,3,1.0,0.75,0.75,train
+019544,035,11,210503,3,351.317138671875,0,El Collao,0,3840.81336301,1,adobe_tapia,tierra,calamina,3.0,1.0,propia,no,sin_red,pozo_ciego,1,bosta_otro,0,0,0,0,1,1,1.0,1.0,0.333,train
+019544,047,11,210503,3,351.317138671875,0,El Collao,0,3840.81336301,1,adobe_tapia,cemento,calamina,3.0,1.0,propia,no,sin_red,pozo_ciego,1,bosta_otro,0,1,0,1,2,2,1.0,2.0,0.667,train
+019544,063,11,210503,2,351.317138671875,1,El Collao,0,3840.81336301,1,noble,tierra,calamina,5.0,2.0,propia,no,sin_red,pozo_ciego,1,bosta_otro,0,1,0,0,2,2,1.0,1.0,0.4,train
+019550,001,11,210503,2,319.367858886719,1,El Collao,0,3826.0,1,noble,tierra,calamina,2.0,2.0,propia,no,sin_red,pozo_ciego,1,bosta_otro,0,0,0,0,2,1,0.5,1.0,1.0,train
+019550,002,11,210503,3,319.367858886719,0,El Collao,0,3826.0,1,noble,tierra,calamina,3.0,1.0,propia,no,sin_red,pozo_ciego,0,bosta_otro,0,1,0,1,1,1,1.0,1.0,0.333,train
+019550,003,11,210503,1,319.367858886719,1,El Collao,0,3826.0,1,adobe_tapia,tierra,calamina,3.0,1.0,propia,no,sin_red,pozo_ciego,0,bosta_otro,0,0,0,0,2,2,1.0,2.0,0.667,train
+019550,017,11,210503,3,319.367858886719,0,El Collao,0,3827.0,1,noble,tierra,calamina,2.0,1.0,propia,no,sin_red,pozo_ciego,1,bosta_otro,0,1,0,1,4,2,0.5,4.0,2.0,train
+019550,018,11,210503,3,319.367858886719,0,El Collao,0,3827.0,1,noble,tierra,calamina,3.0,1.0,cedida_otra,no_aplica,sin_red,pozo_ciego,1,electr_gas,0,1,0,1,4,2,0.5,4.0,1.333,train
+019550,019,11,210503,2,319.367858886719,1,El Collao,0,3827.0,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,no,sin_red,pozo_ciego,1,electr_gas,0,1,0,1,2,2,1.0,2.0,1.0,train
+019550,026,11,210503,3,319.367858886719,0,El Collao,0,3827.0,1,noble,tierra,calamina,3.0,1.0,propia,no,sin_red,pozo_ciego,1,bosta_otro,0,1,0,1,5,1,0.2,5.0,1.667,train
+019550,052,11,210503,3,319.367858886719,0,El Collao,0,3827.0,1,noble,tierra,calamina,5.0,1.0,propia,no,sin_red,pozo_ciego,1,bosta_otro,0,1,0,1,2,1,0.5,2.0,0.4,train
+019549,049,11,210503,2,319.367858886719,1,El Collao,0,3830.0,1,adobe_tapia,cemento,calamina,2.0,1.0,propia,no,sin_red,letrina_septico,1,bosta_otro,0,1,0,1,2,2,1.0,2.0,1.0,test
+019549,129,11,210503,2,319.367858886719,1,El Collao,0,3830.0,1,noble,cemento,calamina,1.0,1.0,propia,si,sin_red,pozo_ciego,1,bosta_otro,0,1,0,1,2,2,1.0,2.0,2.0,test
+019549,112,11,210503,2,319.367858886719,1,El Collao,0,3830.0,1,noble,tierra,calamina,2.0,1.0,propia,no,sin_red,sin_servicio,1,bosta_otro,0,1,0,1,3,1,0.3333,3.0,1.5,test
+019549,113,11,210503,3,319.367858886719,0,El Collao,0,3830.0,1,noble,cemento,calamina,2.0,1.0,propia,no,sin_red,sin_servicio,1,electr_gas,0,1,0,1,2,2,1.0,2.0,1.0,test
+019549,114,11,210503,3,319.367858886719,0,El Collao,0,3830.0,1,noble,cemento,calamina,2.0,2.0,propia,no,sin_red,pozo_ciego,1,electr_gas,0,1,0,1,3,2,0.6667,1.5,1.5,test
+019549,115,11,210503,3,319.367858886719,0,El Collao,0,3830.0,1,adobe_tapia,cemento,calamina,3.0,1.0,propia,no,sin_red,pozo_ciego,1,carbon_lena,0,1,0,0,1,1,1.0,1.0,0.333,test
+019549,110,11,210503,3,319.367858886719,0,El Collao,0,3830.0,1,adobe_tapia,tierra,calamina,3.0,1.0,propia,no,sin_red,pozo_ciego,1,carbon_lena,0,1,0,0,3,2,0.6667,3.0,1.0,test
+019549,051,11,210503,2,319.367858886719,1,El Collao,0,3830.0,1,adobe_tapia,tierra,calamina,3.0,2.0,propia,si,sin_red,pozo_ciego,0,bosta_otro,0,1,0,1,2,1,0.5,1.0,0.667,test
+019610,089,11,210505,3,339.290557861328,0,El Collao,0,4142.0,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,no,sin_red,letrina_septico,1,electr_gas,0,1,0,1,3,2,0.6667,3.0,1.5,train
+019610,090,11,210505,3,339.290557861328,0,El Collao,0,4142.0,1,adobe_tapia,tierra,calamina,5.0,1.0,propia,no,red_dentro,pozo_ciego,1,electr_gas,0,0,0,0,2,2,1.0,2.0,0.4,train
+019610,091,11,210505,2,339.290557861328,1,El Collao,0,4142.0,1,adobe_tapia,tierra,calamina,5.0,3.0,propia,no,red_dentro,pozo_ciego,1,bosta_otro,0,1,0,1,3,1,0.3333,1.0,0.6,train
+019610,223,11,210505,3,339.290557861328,0,El Collao,0,4151.0,1,adobe_tapia,cemento,calamina,2.0,2.0,propia,no,red_dentro,pozo_ciego,1,bosta_otro,0,1,0,1,2,2,1.0,1.0,1.0,train
+019610,227,11,210505,1,339.290557861328,1,El Collao,0,4151.0,1,adobe_tapia,tierra,calamina,5.0,2.0,propia,no,red_dentro,pozo_ciego,1,bosta_otro,0,0,0,0,2,2,1.0,1.0,0.4,train
+019610,233,11,210505,1,339.290557861328,1,El Collao,0,4151.0,1,adobe_tapia,cemento,calamina,3.0,2.0,propia,no,sin_red,pozo_ciego,0,bosta_otro,0,0,0,0,1,1,1.0,0.5,0.333,train
+019492,092,11,210601,3,974.142639160156,0,Huancané,1,3828.47668287,1,noble,cemento,concreto,3.0,2.0,propia,no,red_dentro,red,1,electr_gas,0,1,0,1,2,1,0.5,1.0,0.667,train
+019492,087,11,210601,2,974.142639160156,1,Huancané,1,3828.47668287,1,adobe_tapia,tierra,calamina,3.0,1.0,propia,no,sin_red,red,1,bosta_otro,0,1,0,1,1,1,1.0,1.0,0.333,train
+019520,033,11,210601,3,974.142639160156,0,Huancané,1,3846.60631696,1,adobe_tapia,cemento,calamina,2.0,2.0,cedida_otra,no_aplica,red_dentro,red,1,electr_gas,0,1,0,1,3,1,0.3333,1.5,1.5,train
+019520,077,11,210601,3,974.142639160156,0,Huancané,1,3846.60631696,1,noble,cemento,concreto,1.0,1.0,propia,no,red_dentro,red,1,electr_gas,0,1,0,1,4,2,0.5,4.0,4.0,train
+019520,126,11,210601,3,974.142639160156,0,Huancané,1,3846.60631696,1,noble,tierra,concreto,2.0,1.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,1,1,1.0,1.0,0.5,train
+019492,001,11,210601,2,974.142639160156,1,Huancané,1,3828.47668287,1,noble,cemento,concreto,6.0,3.0,propia,si,sin_red,pozo_ciego,1,bosta_otro,0,1,0,1,6,4,0.6667,2.0,1.0,train
+019492,013,11,210601,3,974.142639160156,0,Huancané,1,3828.47668287,1,adobe_tapia,cemento,calamina,4.0,4.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,3,1,0.3333,0.75,0.75,train
+019492,060,11,210601,3,974.142639160156,0,Huancané,1,3828.47668287,1,noble,cemento,concreto,4.0,3.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,5,2,0.4,1.667,1.25,train
+019520,192,11,210601,1,974.142639160156,1,Huancané,1,3846.60631696,1,noble,madera,calamina,3.0,2.0,cedida_otra,no_aplica,red_dentro,red,1,electr_gas,0,1,0,1,6,2,0.3333,3.0,2.0,train
+019520,013,11,210601,3,974.142639160156,0,Huancané,1,3846.60631696,1,noble,cemento,calamina,3.0,2.0,cedida_otra,no_aplica,red_dentro,red,1,electr_gas,0,1,0,1,2,1,0.5,1.0,0.667,train
+019492,035,11,210601,2,974.142639160156,1,Huancané,1,3828.47668287,1,adobe_tapia,cemento,calamina,4.0,3.0,propia,si,red_dentro,red,1,bosta_otro,0,1,0,1,4,2,0.5,1.333,1.0,train
+019567,029,11,210601,3,339.290557861328,0,Huancané,0,3865.0,1,adobe_tapia,tierra,calamina,4.0,2.0,propia,si,red_dentro,pozo_ciego,1,bosta_otro,0,1,0,1,4,2,0.5,2.0,1.0,train
+019567,030,11,210601,2,339.290557861328,1,Huancané,0,3865.0,1,adobe_tapia,madera,calamina,5.0,2.0,propia,no,red_dentro,sin_servicio,1,carbon_lena,0,1,1,1,4,2,0.5,2.0,0.8,train
+019567,200,11,210601,3,339.290557861328,0,Huancané,0,3838.0,1,adobe_tapia,tierra,calamina,2.0,0.0,propia,no,red_dentro,letrina_septico,1,electr_gas,0,1,0,0,2,2,1.0,2.0,1.0,train
+019567,201,11,210601,2,339.290557861328,1,Huancané,0,3838.0,1,adobe_tapia,tierra,otro,2.0,1.0,propia,no,red_dentro,sin_servicio,1,bosta_otro,0,0,0,0,1,1,1.0,1.0,0.5,train
+019567,203,11,210601,1,339.290557861328,1,Huancané,0,3838.0,1,adobe_tapia,tierra,otro,2.0,1.0,propia,no,red_dentro,sin_servicio,1,electr_gas,0,1,0,0,2,2,1.0,2.0,1.0,train
+019567,204,11,210601,1,339.290557861328,1,Huancané,0,3838.0,1,adobe_tapia,tierra,otro,2.0,1.0,propia,no,red_dentro,pozo_ciego,1,electr_gas,0,1,0,1,6,2,0.3333,6.0,3.0,train
+019567,205,11,210601,3,339.290557861328,0,Huancané,0,3838.0,1,adobe_tapia,tierra,calamina,3.0,1.0,propia,no,red_dentro,sin_servicio,1,electr_gas,0,1,0,1,2,2,1.0,2.0,0.667,train
+019567,208,11,210601,3,339.290557861328,0,Huancané,0,3838.0,1,adobe_tapia,tierra,calamina,3.0,2.0,propia,no,red_dentro,sin_servicio,1,bosta_otro,0,1,0,1,6,2,0.3333,3.0,2.0,train
+019616,002,11,210601,2,319.367858886719,1,Huancané,0,3847.0,1,adobe_tapia,tierra,calamina,4.0,1.0,propia,no,red_dentro,pozo_ciego,1,bosta_otro,0,1,0,1,2,2,1.0,2.0,0.5,train
+019616,004,11,210601,3,319.367858886719,0,Huancané,0,3847.0,1,adobe_tapia,cemento,calamina,1.0,1.0,propia,no,red_dentro,letrina_septico,1,electr_gas,0,1,0,1,1,1,1.0,1.0,1.0,train
+019616,185,11,210601,3,319.367858886719,0,Huancané,0,3850.0,1,adobe_tapia,tierra,calamina,1.0,1.0,propia,no,red_dentro,pozo_ciego,1,bosta_otro,0,1,0,0,1,1,1.0,1.0,1.0,train
+019616,186,11,210601,2,319.367858886719,1,Huancané,0,3850.0,1,adobe_tapia,tierra,calamina,1.0,1.0,propia,no,red_dentro,pozo_ciego,1,carbon_lena,0,1,0,1,2,1,0.5,2.0,2.0,train
+019616,187,11,210601,3,319.367858886719,0,Huancané,0,3850.0,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,no,red_dentro,pozo_ciego,1,electr_gas,0,1,0,1,3,2,0.6667,3.0,1.5,train
+019616,188,11,210601,3,319.367858886719,0,Huancané,0,3850.0,1,adobe_tapia,tierra,calamina,1.0,1.0,propia,no,red_dentro,pozo_ciego,1,bosta_otro,0,1,0,1,2,1,0.5,2.0,2.0,train
+019578,066,11,210603,3,329.765197753906,0,Huancané,0,3879.0,1,adobe_tapia,madera,calamina,3.0,1.0,propia,no,red_dentro,letrina_septico,1,bosta_otro,0,1,0,1,2,2,1.0,2.0,0.667,train
+019578,067,11,210603,3,329.765197753906,0,Huancané,0,3879.0,1,adobe_tapia,madera,calamina,1.0,1.0,propia,no,sin_red,letrina_septico,1,electr_gas,0,1,0,1,3,1,0.3333,3.0,3.0,train
+019578,065,11,210603,3,329.765197753906,0,Huancané,0,3879.0,1,adobe_tapia,tierra,calamina,4.0,2.0,propia,no,red_dentro,letrina_septico,1,bosta_otro,0,1,0,1,3,2,0.6667,1.5,0.75,train
+019578,129,11,210603,3,329.765197753906,0,Huancané,0,3944.0,1,adobe_tapia,tierra,calamina,1.0,0.0,propia,no,pilon,pozo_ciego,1,bosta_otro,0,1,0,1,2,1,0.5,2.0,2.0,train
+019578,126,11,210603,2,329.765197753906,1,Huancané,0,3944.0,1,adobe_tapia,tierra,otro,2.0,1.0,propia,no,red_dentro,letrina_septico,1,bosta_otro,0,1,1,1,2,2,1.0,2.0,1.0,train
+019578,134,11,210603,3,329.765197753906,0,Huancané,0,3944.0,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,no,red_dentro,letrina_septico,1,bosta_otro,0,1,0,1,4,2,0.5,4.0,2.0,train
+019578,136,11,210603,1,329.765197753906,1,Huancané,0,3944.0,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,no,red_dentro,letrina_septico,1,bosta_otro,0,1,0,1,2,2,1.0,2.0,1.0,train
+019578,138,11,210603,1,329.765197753906,1,Huancané,0,3944.0,1,adobe_tapia,cemento,otro,2.0,0.0,propia,no,pilon,letrina_septico,1,electr_gas,0,1,0,1,2,2,1.0,2.0,1.0,train
+019579,019,11,210604,3,319.367858886719,0,Huancané,0,3914.52497887,0,adobe_tapia,tierra,calamina,1.0,0.0,alquilada,no_aplica,red_fuera,red,1,electr_gas,0,1,0,1,6,2,0.3333,6.0,6.0,test
+019579,044,11,210604,3,319.367858886719,0,Huancané,0,3914.52497887,1,adobe_tapia,tierra,calamina,3.0,1.0,propia,no,red_dentro,red,1,bosta_otro,0,1,0,0,2,1,0.5,2.0,0.667,test
+019579,051,11,210604,1,319.367858886719,1,Huancané,0,3914.52497887,1,adobe_tapia,tierra,calamina,1.0,0.0,propia,no,red_dentro,red,1,electr_gas,0,0,0,0,1,1,1.0,1.0,1.0,test
+019579,062,11,210604,3,319.367858886719,0,Huancané,0,3914.52497887,1,adobe_tapia,tierra,calamina,3.0,0.0,propia,si,red_dentro,red,1,bosta_otro,0,0,0,0,1,1,1.0,1.0,0.333,test
+019579,069,11,210604,3,319.367858886719,0,Huancané,0,3914.52497887,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,3,1,0.3333,3.0,1.5,test
+019579,006,11,210604,3,319.367858886719,0,Huancané,0,3914.52497887,1,adobe_tapia,cemento,calamina,3.0,2.0,propia,no,red_dentro,red,1,electr_gas,0,1,0,1,5,3,0.6,2.5,1.667,test
+019579,013,11,210604,3,319.367858886719,0,Huancané,0,3914.52497887,0,noble,tierra,calamina,4.0,1.0,propia,no,red_fuera,red,1,electr_gas,0,1,0,1,2,1,0.5,2.0,0.5,test
+019579,037,11,210604,1,319.367858886719,1,Huancané,0,3914.52497887,1,adobe_tapia,tierra,calamina,1.0,0.0,propia,si,sin_red,sin_servicio,0,electr_gas,0,1,0,1,2,1,0.5,2.0,2.0,test
+019539,014,11,210607,3,339.290557861328,0,Huancané,0,3836.0,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,no,sin_red,pozo_ciego,1,electr_gas,0,0,0,0,1,1,1.0,1.0,0.5,train
+019539,062,11,210607,3,339.290557861328,0,Huancané,0,3837.0,1,adobe_tapia,tierra,calamina,1.0,0.0,propia,no,sin_red,sin_servicio,1,bosta_otro,0,0,0,0,1,1,1.0,1.0,1.0,train
+019539,067,11,210607,1,339.290557861328,1,Huancané,0,3837.0,1,adobe_tapia,tierra,calamina,3.0,1.0,propia,no,sin_red,pozo_ciego,1,bosta_otro,0,1,0,0,2,2,1.0,2.0,0.667,train
+019539,069,11,210607,3,339.290557861328,0,Huancané,0,3837.0,1,adobe_tapia,tierra,calamina,2.0,2.0,propia,no,sin_red,letrina_septico,1,bosta_otro,0,1,0,1,4,2,0.5,2.0,2.0,train
+019539,070,11,210607,3,339.290557861328,0,Huancané,0,3837.0,1,adobe_tapia,tierra,calamina,3.0,1.0,propia,no,sin_red,pozo_ciego,1,bosta_otro,0,0,0,0,2,2,1.0,2.0,0.667,train
+019539,071,11,210607,2,339.290557861328,1,Huancané,0,3837.0,1,adobe_tapia,tierra,calamina,1.0,0.0,propia,no,sin_red,letrina_septico,1,bosta_otro,0,1,0,0,2,1,0.5,2.0,2.0,train
+019539,072,11,210607,3,339.290557861328,0,Huancané,0,3837.0,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,no,sin_red,letrina_septico,1,bosta_otro,0,1,0,1,4,3,0.75,4.0,2.0,train
+019539,065,11,210607,1,339.290557861328,1,Huancané,0,3837.0,1,adobe_tapia,tierra,calamina,2.0,0.0,propia,no,sin_red,pozo_ciego,0,bosta_otro,0,0,0,0,1,1,1.0,1.0,0.5,train
+019554,024,11,210607,3,351.317138671875,0,Huancané,0,3833.0,1,noble,tierra,calamina,2.0,1.0,propia,no,sin_red,pozo_ciego,1,bosta_otro,0,1,0,1,3,2,0.6667,3.0,1.5,train
+019554,022,11,210607,3,351.317138671875,0,Huancané,0,3833.0,1,noble,cemento,calamina,2.0,2.0,propia,si,sin_red,sin_servicio,1,bosta_otro,0,1,1,1,7,1,0.1429,3.5,3.5,train
+019554,021,11,210607,3,351.317138671875,0,Huancané,0,3833.0,1,adobe_tapia,tierra,calamina,5.0,3.0,propia,si,sin_red,letrina_septico,1,bosta_otro,0,1,0,1,3,2,0.6667,1.0,0.6,train
+020709,033,11,210607,3,319.367858886719,0,Huancané,0,3833.0,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,no,sin_red,pozo_ciego,1,bosta_otro,0,1,0,1,1,1,1.0,1.0,0.5,train
+020709,114,11,210607,3,319.367858886719,0,Huancané,0,3833.0,1,adobe_tapia,cemento,calamina,4.0,3.0,propia,no,sin_red,pozo_ciego,1,bosta_otro,0,1,0,1,3,3,1.0,1.0,0.75,train
+020709,118,11,210607,3,319.367858886719,0,Huancané,0,3833.0,1,adobe_tapia,tierra,calamina,3.0,1.0,propia,no,sin_red,letrina_septico,1,bosta_otro,0,1,0,1,2,2,1.0,2.0,0.667,train
+020709,119,11,210607,3,319.367858886719,0,Huancané,0,3833.0,1,adobe_tapia,tierra,calamina,3.0,2.0,propia,no,sin_red,letrina_septico,1,bosta_otro,0,1,0,1,3,3,1.0,1.5,1.0,train
+020709,120,11,210607,3,319.367858886719,0,Huancané,0,3833.0,1,noble,cemento,calamina,1.0,1.0,propia,no,sin_red,pozo_ciego,1,bosta_otro,0,1,0,1,4,1,0.25,4.0,4.0,train
+020709,035,11,210607,3,319.367858886719,0,Huancané,0,3833.0,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,no,sin_red,pozo_ciego,1,bosta_otro,0,1,0,1,2,2,1.0,2.0,1.0,train
+020709,116,11,210607,3,319.367858886719,0,Huancané,0,3833.0,1,adobe_tapia,tierra,calamina,2.0,0.0,propia,no,sin_red,letrina_septico,1,bosta_otro,0,1,0,1,1,1,1.0,1.0,0.5,train
+020709,036,11,210607,3,319.367858886719,0,Huancané,0,3833.0,1,adobe_tapia,cemento,calamina,3.0,2.0,propia,no,sin_red,letrina_septico,1,bosta_otro,0,1,0,1,1,1,1.0,0.5,0.333,train
+019554,112,11,210607,3,351.317138671875,0,Huancané,0,3841.0,1,adobe_tapia,tierra,calamina,2.0,2.0,propia,no,sin_red,letrina_septico,0,bosta_otro,0,1,0,1,1,1,1.0,0.5,0.5,train
+019554,113,11,210607,1,351.317138671875,1,Huancané,0,3841.0,1,noble,cemento,calamina,1.0,1.0,propia,no,sin_red,letrina_septico,1,carbon_lena,0,1,0,1,9,3,0.3333,9.0,9.0,train
+019554,116,11,210607,3,351.317138671875,0,Huancané,0,3841.0,1,adobe_tapia,cemento,calamina,2.0,2.0,propia,no,sin_red,letrina_septico,1,carbon_lena,0,1,0,1,4,3,0.75,2.0,2.0,train
+019554,117,11,210607,3,351.317138671875,0,Huancané,0,3841.0,1,adobe_tapia,tierra,calamina,1.0,0.0,propia,no,sin_red,sin_servicio,1,bosta_otro,0,1,0,1,1,1,1.0,1.0,1.0,train
+019554,114,11,210607,1,351.317138671875,1,Huancané,0,3841.0,1,adobe_tapia,cemento,calamina,1.0,0.0,propia,no,sin_red,pozo_ciego,1,bosta_otro,0,1,0,1,2,2,1.0,2.0,2.0,train
+019564,021,11,210608,2,329.765197753906,1,Huancané,0,4115.0,1,adobe_tapia,tierra,calamina,3.0,1.0,cedida_otra,no_aplica,sin_red,pozo_ciego,1,bosta_otro,0,1,0,1,2,2,1.0,2.0,0.667,train
+019564,023,11,210608,3,329.765197753906,0,Huancané,0,4115.0,1,adobe_tapia,cemento,calamina,5.0,2.0,propia,no,sin_red,pozo_ciego,1,bosta_otro,0,1,0,1,6,2,0.3333,3.0,1.2,train
+019564,024,11,210608,3,329.765197753906,0,Huancané,0,4115.0,1,adobe_tapia,tierra,calamina,2.0,1.0,alquilada,no_aplica,red_dentro,pozo_ciego,1,bosta_otro,0,1,0,1,2,2,1.0,2.0,1.0,train
+019589,076,11,210608,3,339.290557861328,0,Huancané,0,3886.0,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,no,red_dentro,pozo_ciego,1,bosta_otro,0,1,0,1,2,2,1.0,2.0,1.0,train
+019564,063,11,210608,2,329.765197753906,1,Huancané,0,4208.0,1,adobe_tapia,tierra,calamina,3.0,1.0,propia,no,red_dentro,sin_servicio,1,bosta_otro,0,1,0,1,3,3,1.0,3.0,1.0,train
+019564,064,11,210608,1,329.765197753906,1,Huancané,0,4208.0,1,adobe_tapia,tierra,otro,2.0,1.0,propia,no,red_dentro,pozo_ciego,1,bosta_otro,0,1,0,1,4,3,0.75,4.0,2.0,train
+019564,065,11,210608,3,329.765197753906,0,Huancané,0,4208.0,1,adobe_tapia,tierra,calamina,1.0,0.0,propia,no,sin_red,sin_servicio,1,bosta_otro,0,1,0,1,1,1,1.0,1.0,1.0,train
+019564,066,11,210608,2,329.765197753906,1,Huancané,0,4208.0,1,adobe_tapia,tierra,madera_teja,5.0,1.0,propia,si,red_dentro,pozo_ciego,1,bosta_otro,0,0,0,0,2,2,1.0,2.0,0.4,train
+019564,067,11,210608,3,329.765197753906,0,Huancané,0,4208.0,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,no,sin_red,pozo_ciego,0,bosta_otro,0,1,0,1,3,2,0.6667,3.0,1.5,train
+019589,191,11,210608,3,339.290557861328,0,Huancané,0,3900.0,1,adobe_tapia,cemento,calamina,1.0,1.0,propia,no,red_dentro,pozo_ciego,1,bosta_otro,0,0,0,0,1,1,1.0,1.0,1.0,train
+019589,192,11,210608,3,339.290557861328,0,Huancané,0,3900.0,1,adobe_tapia,cemento,calamina,2.0,2.0,propia,no,red_dentro,pozo_ciego,1,bosta_otro,0,1,0,1,3,1,0.3333,1.5,1.5,train
+019589,193,11,210608,3,339.290557861328,0,Huancané,0,3900.0,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,no,red_dentro,pozo_ciego,1,bosta_otro,0,1,0,1,1,1,1.0,1.0,0.5,train
+019589,194,11,210608,2,339.290557861328,1,Huancané,0,3900.0,1,adobe_tapia,tierra,calamina,3.0,2.0,propia,no,red_dentro,letrina_septico,1,bosta_otro,0,1,0,1,6,2,0.3333,3.0,2.0,train
+019589,195,11,210608,3,339.290557861328,0,Huancané,0,3900.0,1,adobe_tapia,tierra,calamina,2.0,2.0,propia,no,red_dentro,letrina_septico,1,bosta_otro,0,1,0,1,4,2,0.5,2.0,2.0,train
+019589,196,11,210608,3,339.290557861328,0,Huancané,0,3900.0,1,adobe_tapia,tierra,calamina,1.0,1.0,propia,no,red_dentro,sin_servicio,1,bosta_otro,0,1,0,1,1,1,1.0,1.0,1.0,train
+019476,027,11,210701,3,457.385894775391,0,Lampa,1,3861.18008531,0,adobe_tapia,tierra,calamina,3.0,1.0,propia,si,red_fuera,red,1,bosta_otro,0,1,0,1,2,2,1.0,2.0,0.667,train
+019476,044,11,210701,3,457.385894775391,0,Lampa,1,3861.18008531,1,adobe_tapia,tierra,madera_teja,1.0,0.0,cedida_otra,no_aplica,red_dentro,red,1,bosta_otro,0,0,0,0,1,1,1.0,1.0,1.0,train
+019476,009,11,210701,3,457.385894775391,0,Lampa,1,3861.18008531,1,noble,cemento,concreto,6.0,3.0,propia,si,red_dentro,red,1,bosta_otro,0,1,0,1,2,1,0.5,0.667,0.333,train
+019476,077,11,210701,1,457.385894775391,1,Lampa,1,3861.18008531,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,si,red_dentro,red,1,bosta_otro,0,1,0,1,4,2,0.5,4.0,2.0,train
+019476,090,11,210701,3,457.385894775391,0,Lampa,1,3861.18008531,0,adobe_tapia,cemento,calamina,2.0,0.0,cedida_otra,no_aplica,red_fuera,red,1,electr_gas,0,1,0,1,2,1,0.5,2.0,1.0,train
+019476,119,11,210701,3,457.385894775391,0,Lampa,1,3861.18008531,0,adobe_tapia,tierra,calamina,1.0,1.0,cedida_otra,no_aplica,red_fuera,red,1,bosta_otro,0,0,0,0,1,1,1.0,1.0,1.0,train
+019560,054,11,210701,3,351.317138671875,0,Lampa,0,3880.0,1,adobe_tapia,tierra,calamina,2.0,1.0,cedida_otra,no_aplica,sin_red,pozo_ciego,1,bosta_otro,0,1,0,1,2,2,1.0,2.0,1.0,train
+019560,055,11,210701,3,351.317138671875,0,Lampa,0,3880.0,1,adobe_tapia,tierra,calamina,4.0,2.0,propia,no,sin_red,pozo_ciego,1,bosta_otro,0,1,0,1,2,1,0.5,1.0,0.5,train
+019560,056,11,210701,3,351.317138671875,0,Lampa,0,3880.0,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,no,sin_red,pozo_ciego,0,bosta_otro,0,1,0,1,1,1,1.0,1.0,0.5,train
+019560,138,11,210701,3,351.317138671875,0,Lampa,0,3878.0,1,adobe_tapia,tierra,calamina,5.0,2.0,propia,no,sin_red,pozo_ciego,1,bosta_otro,0,1,0,1,6,4,0.6667,3.0,1.2,train
+019560,140,11,210701,3,351.317138671875,0,Lampa,0,3878.0,1,adobe_tapia,tierra,calamina,4.0,1.0,propia,no,sin_red,sin_servicio,1,bosta_otro,0,1,0,1,1,1,1.0,1.0,0.25,train
+019560,142,11,210701,3,351.317138671875,0,Lampa,0,3878.0,1,adobe_tapia,tierra,calamina,1.0,1.0,propia,no,sin_red,pozo_ciego,1,bosta_otro,0,1,0,1,2,2,1.0,2.0,2.0,train
+019560,141,11,210701,2,351.317138671875,1,Lampa,0,3878.0,1,adobe_tapia,cemento,calamina,6.0,3.0,propia,no,sin_red,pozo_ciego,1,bosta_otro,0,1,0,1,2,1,0.5,0.667,0.333,train
+019560,139,11,210701,3,351.317138671875,0,Lampa,0,3878.0,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,no,sin_red,pozo_ciego,1,bosta_otro,0,0,0,0,1,1,1.0,1.0,0.5,train
+019602,031,11,210702,3,351.317138671875,0,Lampa,0,3870.0,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,no,sin_red,letrina_septico,1,bosta_otro,0,1,0,1,2,1,0.5,2.0,1.0,train
+019602,030,11,210702,3,351.317138671875,0,Lampa,0,3870.0,1,noble,cemento,calamina,1.0,1.0,propia,no,sin_red,letrina_septico,1,bosta_otro,0,1,0,1,5,3,0.6,5.0,5.0,train
+019602,163,11,210702,3,351.317138671875,0,Lampa,0,3891.0,1,adobe_tapia,tierra,calamina,3.0,0.0,propia,no,sin_red,letrina_septico,1,bosta_otro,0,0,0,0,2,2,1.0,2.0,0.667,train
+019602,167,11,210702,1,351.317138671875,1,Lampa,0,3891.0,1,adobe_tapia,tierra,calamina,1.0,1.0,propia,no,sin_red,letrina_septico,0,bosta_otro,0,1,0,1,5,3,0.6,5.0,5.0,train
+019602,168,11,210702,2,351.317138671875,1,Lampa,0,3891.0,1,adobe_tapia,tierra,calamina,1.0,0.0,propia,no,sin_red,pozo_ciego,1,bosta_otro,0,1,0,0,2,1,0.5,2.0,2.0,train
+019602,161,11,210702,2,351.317138671875,1,Lampa,0,3891.0,1,adobe_tapia,tierra,calamina,3.0,2.0,propia,no,sin_red,letrina_septico,1,bosta_otro,0,1,0,1,4,1,0.25,2.0,1.333,train
+019602,162,11,210702,2,351.317138671875,1,Lampa,0,3891.0,1,adobe_tapia,tierra,calamina,2.0,0.0,propia,no,sin_red,letrina_septico,1,bosta_otro,0,1,0,1,2,2,1.0,2.0,1.0,train
+019602,164,11,210702,3,351.317138671875,0,Lampa,0,3891.0,1,adobe_tapia,cemento,calamina,1.0,1.0,propia,no,sin_red,letrina_septico,1,electr_gas,0,1,0,1,4,2,0.5,4.0,4.0,train
+019558,002,11,210707,1,329.765197753906,1,Lampa,0,4274.615055,1,adobe_tapia,tierra,calamina,4.0,1.0,propia,si,red_dentro,letrina_septico,1,electr_gas,0,0,0,0,2,1,0.5,2.0,0.5,train
+019558,009,11,210707,3,329.765197753906,0,Lampa,0,4274.615055,0,adobe_tapia,cemento,calamina,1.0,1.0,propia,si,red_fuera,red,1,electr_gas,0,1,0,1,2,2,1.0,2.0,2.0,train
+019558,021,11,210707,3,329.765197753906,0,Lampa,0,4274.615055,1,noble,cemento,calamina,2.0,2.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,4,1,0.25,2.0,2.0,train
+019558,023,11,210707,3,329.765197753906,0,Lampa,0,4274.615055,1,adobe_tapia,cemento,calamina,3.0,2.0,cedida_otra,no_aplica,red_dentro,red,1,electr_gas,0,1,0,1,3,2,0.6667,1.5,1.0,train
+019558,031,11,210707,3,329.765197753906,0,Lampa,0,4274.615055,1,adobe_tapia,cemento,calamina,5.0,2.0,propia,no,red_dentro,pozo_ciego,1,electr_gas,0,1,1,1,4,2,0.5,2.0,0.8,train
+019558,037,11,210707,3,329.765197753906,0,Lampa,0,4274.615055,1,adobe_tapia,tierra,calamina,4.0,2.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,1,1,1.0,0.5,0.25,train
+019558,059,11,210707,1,329.765197753906,1,Lampa,0,4274.615055,1,adobe_tapia,tierra,calamina,2.0,2.0,propia,no,red_dentro,red,0,bosta_otro,0,1,0,1,3,1,0.3333,1.5,1.5,train
+019558,081,11,210707,3,329.765197753906,0,Lampa,0,4274.615055,1,adobe_tapia,madera,calamina,4.0,3.0,propia,si,red_dentro,red,1,electr_gas,0,1,1,1,4,2,0.5,1.333,1.0,train
+019612,017,11,210708,3,339.290557861328,0,Lampa,0,3926.0,1,adobe_tapia,tierra,calamina,4.0,2.0,propia,no,sin_red,pozo_ciego,1,bosta_otro,0,1,0,1,5,2,0.4,2.5,1.25,train
+019612,066,11,210708,3,339.290557861328,0,Lampa,0,3940.0,1,adobe_tapia,tierra,calamina,1.0,1.0,propia,si,sin_red,pozo_ciego,0,bosta_otro,0,1,0,1,2,2,1.0,2.0,2.0,train
+019612,067,11,210708,3,339.290557861328,0,Lampa,0,3940.0,1,adobe_tapia,tierra,calamina,1.0,1.0,propia,no,sin_red,sin_servicio,0,electr_gas,0,1,0,1,4,2,0.5,4.0,4.0,train
+019612,065,11,210708,3,339.290557861328,0,Lampa,0,3940.0,1,noble,tierra,calamina,3.0,2.0,propia,si,sin_red,letrina_septico,1,bosta_otro,0,1,0,1,3,2,0.6667,1.5,1.0,train
+019612,068,11,210708,3,339.290557861328,0,Lampa,0,3940.0,1,adobe_tapia,tierra,calamina,5.0,2.0,propia,si,sin_red,pozo_ciego,1,bosta_otro,0,1,1,1,2,2,1.0,1.0,0.4,train
+019612,070,11,210708,3,339.290557861328,0,Lampa,0,3940.0,1,adobe_tapia,tierra,calamina,1.0,1.0,propia,si,sin_red,pozo_ciego,1,bosta_otro,0,1,0,1,2,2,1.0,2.0,2.0,train
+019612,071,11,210708,3,339.290557861328,0,Lampa,0,3940.0,1,noble,tierra,calamina,2.0,1.0,propia,si,sin_red,letrina_septico,1,bosta_otro,0,1,0,1,1,1,1.0,1.0,0.5,train
+019592,013,11,210709,3,351.317138671875,0,Lampa,0,4703.0,1,otro,tierra,calamina,2.0,2.0,propia,no,sin_red,letrina_septico,0,bosta_otro,0,1,0,1,1,1,1.0,0.5,0.5,train
+019592,014,11,210709,3,351.317138671875,0,Lampa,0,4703.0,1,otro,tierra,calamina,2.0,0.0,propia,no,sin_red,pozo_ciego,0,bosta_otro,0,1,0,0,1,1,1.0,1.0,0.5,train
+019592,019,11,210709,3,351.317138671875,0,Lampa,0,4703.0,1,noble,tierra,calamina,4.0,2.0,propia,no,sin_red,letrina_septico,0,bosta_otro,0,1,0,1,2,2,1.0,1.0,0.5,train
+019592,015,11,210709,3,351.317138671875,0,Lampa,0,4703.0,1,otro,cemento,calamina,3.0,2.0,propia,no,sin_red,letrina_septico,0,electr_gas,0,1,0,1,3,2,0.6667,1.5,1.0,train
+019592,016,11,210709,2,351.317138671875,1,Lampa,0,4703.0,1,otro,tierra,calamina,3.0,1.0,propia,no,sin_red,sin_servicio,0,bosta_otro,0,0,0,0,1,1,1.0,1.0,0.333,train
+019592,018,11,210709,2,351.317138671875,1,Lampa,0,4690.0,1,noble,tierra,calamina,1.0,1.0,propia,no,sin_red,pozo_ciego,0,bosta_otro,0,1,0,0,2,2,1.0,2.0,2.0,train
+019592,023,11,210709,3,351.317138671875,0,Lampa,0,4690.0,1,adobe_tapia,madera,calamina,1.0,0.0,cedida_otra,no_aplica,red_dentro,letrina_septico,1,bosta_otro,0,1,0,1,1,1,1.0,1.0,1.0,train
+019592,024,11,210709,3,351.317138671875,0,Lampa,0,4690.0,1,adobe_tapia,tierra,calamina,5.0,2.0,propia,no,pilon,sin_servicio,1,bosta_otro,0,1,0,0,1,1,1.0,0.5,0.2,train
+019514,039,11,210801,3,1072.21057128906,0,Melgar,1,3916.88064584,0,noble,mejorado,concreto,7.0,6.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,6,2,0.3333,1.0,0.857,train
+019514,073,11,210801,2,1072.21057128906,1,Melgar,1,3916.88064584,0,adobe_tapia,tierra,calamina,2.0,1.0,propia,si,red_fuera,red,1,bosta_otro,0,1,0,1,2,1,0.5,2.0,1.0,train
+019487,028,11,210801,3,974.142639160156,0,Melgar,1,3909.98595055,1,noble,cemento,calamina,4.0,3.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,4,2,0.5,1.333,1.0,train
+019493,077,11,210801,2,1135.78857421875,1,Melgar,1,3921.70938507,1,noble,tierra,concreto,7.0,2.0,propia,si,red_dentro,red,1,carbon_lena,0,1,0,1,4,4,1.0,2.0,0.571,train
+019493,099,11,210801,3,1135.78857421875,0,Melgar,1,3921.70938507,1,noble,cemento,calamina,2.0,2.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,4,2,0.5,2.0,2.0,train
+019527,033,11,210801,1,991.86279296875,1,Melgar,1,3923.42748577,0,adobe_tapia,madera,calamina,1.0,1.0,cedida_otra,no_aplica,red_fuera,red,1,electr_gas,0,1,0,1,4,1,0.25,4.0,4.0,test
+019527,071,11,210801,1,991.86279296875,1,Melgar,1,3923.42748577,0,adobe_tapia,cemento,calamina,3.0,2.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,2,2,1.0,1.0,0.667,test
+019527,090,11,210801,3,991.86279296875,0,Melgar,1,3923.42748577,1,adobe_tapia,madera,calamina,7.0,5.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,5,5,1.0,1.0,0.714,test
+019527,110,11,210801,3,991.86279296875,0,Melgar,1,3923.42748577,1,noble,cemento,concreto,5.0,2.0,propia,si,red_dentro,red,1,electr_gas,0,1,1,1,1,1,1.0,0.5,0.2,test
+019527,147,11,210801,2,991.86279296875,1,Melgar,1,3923.42748577,1,noble,cemento,calamina,4.0,3.0,cedida_otra,no_aplica,red_dentro,red,1,electr_gas,0,1,0,1,5,1,0.2,1.667,1.25,test
+019493,034,11,210801,2,1135.78857421875,1,Melgar,1,3921.70938507,1,noble,tierra,calamina,3.0,2.0,alquilada,no_aplica,red_dentro,sin_servicio,1,carbon_lena,0,1,0,1,6,3,0.5,3.0,2.0,train
+019493,012,11,210801,2,1135.78857421875,1,Melgar,1,3921.70938507,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,si,red_dentro,pozo_ciego,1,electr_gas,0,1,0,1,5,2,0.4,5.0,2.5,train
+019487,011,11,210801,3,974.142639160156,0,Melgar,1,3909.98595055,1,adobe_tapia,tierra,calamina,4.0,2.0,cedida_otra,no_aplica,sin_red,pozo_ciego,0,bosta_otro,0,1,0,1,1,1,1.0,0.5,0.25,train
+019514,023,11,210801,3,1072.21057128906,0,Melgar,1,3916.88064584,1,adobe_tapia,cemento,calamina,4.0,3.0,propia,si,red_dentro,red,1,bosta_otro,0,1,0,1,4,2,0.5,1.333,1.0,train
+019514,106,11,210801,3,1072.21057128906,0,Melgar,1,3916.88064584,1,noble,mejorado,concreto,3.0,2.0,cedida_otra,no_aplica,red_dentro,red,1,electr_gas,0,1,0,1,3,3,1.0,1.5,1.0,train
+019487,065,11,210801,3,974.142639160156,0,Melgar,1,3909.98595055,1,adobe_tapia,cemento,calamina,2.0,1.0,propia,si,red_dentro,red,1,electr_gas,0,0,0,0,1,1,1.0,1.0,0.5,train
+019493,121,11,210801,3,1135.78857421875,0,Melgar,1,3921.70938507,1,noble,cemento,concreto,5.0,1.0,propia,si,red_dentro,red,1,electr_gas,0,1,1,1,1,1,1.0,1.0,0.2,train
+019487,083,11,210801,3,974.142639160156,0,Melgar,1,3909.98595055,1,adobe_tapia,cemento,calamina,2.0,1.0,propia,no,sin_red,sin_servicio,0,electr_gas,0,1,0,1,1,1,1.0,1.0,0.5,train
+019588,053,11,210801,2,339.290557861328,1,Melgar,0,3989.0,1,adobe_tapia,tierra,calamina,1.0,0.0,propia,no,red_dentro,sin_servicio,0,bosta_otro,0,1,0,0,3,3,1.0,3.0,3.0,train
+019588,059,11,210801,1,339.290557861328,1,Melgar,0,3989.0,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,si,red_dentro,pozo_ciego,0,bosta_otro,0,1,0,1,3,3,1.0,3.0,1.5,train
+019588,072,11,210801,3,339.290557861328,0,Melgar,0,4002.0,1,adobe_tapia,tierra,otro,2.0,1.0,cedida_otra,no_aplica,sin_red,sin_servicio,0,bosta_otro,0,1,0,0,2,1,0.5,2.0,1.0,train
+019588,095,11,210801,3,339.290557861328,0,Melgar,0,3995.0,1,adobe_tapia,tierra,calamina,1.0,0.0,propia,no,red_dentro,sin_servicio,0,electr_gas,0,1,0,1,2,2,1.0,2.0,2.0,train
+019588,091,11,210801,3,339.290557861328,0,Melgar,0,3995.0,1,adobe_tapia,tierra,calamina,1.0,0.0,propia,no,red_dentro,sin_servicio,0,bosta_otro,0,1,0,1,2,2,1.0,2.0,2.0,train
+019588,122,11,210801,2,339.290557861328,1,Melgar,0,4207.0,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,no,red_dentro,sin_servicio,0,bosta_otro,0,1,0,1,5,2,0.4,5.0,2.5,train
+019571,014,11,210805,3,319.367858886719,0,Melgar,0,3982.0,1,adobe_tapia,tierra,calamina,1.0,1.0,propia,no,red_dentro,sin_servicio,0,bosta_otro,0,1,0,1,1,1,1.0,1.0,1.0,test
+019571,009,11,210805,3,319.367858886719,0,Melgar,0,3982.0,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,si,sin_red,pozo_ciego,0,bosta_otro,0,1,0,0,5,3,0.6,5.0,2.5,test
+019571,010,11,210805,3,319.367858886719,0,Melgar,0,3994.0,1,adobe_tapia,tierra,calamina,1.0,1.0,propia,no,red_dentro,sin_servicio,0,bosta_otro,0,1,0,0,1,1,1.0,1.0,1.0,test
+019571,013,11,210805,3,319.367858886719,0,Melgar,0,3976.0,1,adobe_tapia,tierra,calamina,3.0,1.0,propia,no,red_dentro,sin_servicio,0,bosta_otro,0,1,0,1,2,1,0.5,2.0,0.667,test
+019571,015,11,210805,3,319.367858886719,0,Melgar,0,3976.0,1,adobe_tapia,tierra,calamina,2.0,0.0,cedida_otra,no_aplica,sin_red,pozo_ciego,0,bosta_otro,0,1,0,1,5,4,0.8,5.0,2.5,test
+019571,016,11,210805,3,319.367858886719,0,Melgar,0,3976.0,1,adobe_tapia,madera,calamina,1.0,1.0,propia,no,sin_red,pozo_ciego,0,electr_gas,0,0,0,0,1,1,1.0,1.0,1.0,test
+019571,023,11,210805,3,319.367858886719,0,Melgar,0,3964.0,1,noble,cemento,calamina,2.0,1.0,propia,no,red_dentro,letrina_septico,0,electr_gas,0,1,0,0,3,2,0.6667,3.0,1.5,test
+019571,024,11,210805,2,319.367858886719,1,Melgar,0,3964.0,1,adobe_tapia,tierra,calamina,3.0,2.0,propia,no,red_dentro,pozo_ciego,1,bosta_otro,0,1,0,1,3,1,0.3333,1.5,1.0,test
+019508,021,11,210806,2,991.86279296875,1,Melgar,1,4030.80048628,1,adobe_tapia,madera,calamina,3.0,1.0,propia,si,red_dentro,red,1,bosta_otro,0,0,0,0,2,2,1.0,2.0,0.667,train
+019508,024,11,210806,3,991.86279296875,0,Melgar,1,4030.80048628,1,adobe_tapia,madera,calamina,5.0,1.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,0,1,1,1.0,1.0,0.2,train
+019508,027,11,210806,3,991.86279296875,0,Melgar,1,4030.80048628,0,adobe_tapia,tierra,calamina,2.0,1.0,propia,si,red_fuera,red,1,electr_gas,0,1,0,0,1,1,1.0,1.0,0.5,train
+019508,039,11,210806,2,991.86279296875,1,Melgar,1,4030.80048628,1,adobe_tapia,madera,calamina,5.0,4.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,6,3,0.5,1.5,1.2,train
+019508,034,11,210806,3,991.86279296875,0,Melgar,1,4030.80048628,1,adobe_tapia,madera,calamina,6.0,6.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,7,4,0.5714,1.167,1.167,train
+019600,108,11,210807,3,339.290557861328,0,Melgar,0,3901.52758766,1,noble,cemento,calamina,2.0,0.0,propia,no,red_dentro,letrina_septico,0,electr_gas,0,0,0,0,1,1,1.0,1.0,0.5,train
+019600,027,11,210807,3,339.290557861328,0,Melgar,0,3901.52758766,1,adobe_tapia,cemento,calamina,3.0,2.0,cedida_otra,no_aplica,red_dentro,red,1,electr_gas,0,1,0,1,2,2,1.0,1.0,0.667,train
+019600,062,11,210807,3,339.290557861328,0,Melgar,0,3901.52758766,0,adobe_tapia,madera,calamina,3.0,2.0,propia,si,red_fuera,red,1,electr_gas,0,1,0,1,5,3,0.6,2.5,1.667,train
+019600,010,11,210807,1,339.290557861328,1,Melgar,0,3901.52758766,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,no,red_dentro,red,1,bosta_otro,0,1,0,0,3,3,1.0,3.0,1.5,train
+019600,169,11,210807,3,339.290557861328,0,Melgar,0,3901.52758766,1,adobe_tapia,tierra,calamina,2.0,2.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,4,1,0.25,2.0,2.0,train
+019600,092,11,210807,3,339.290557861328,0,Melgar,0,3901.52758766,1,adobe_tapia,cemento,calamina,1.0,1.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,1,1,1.0,1.0,1.0,train
+019600,123,11,210807,1,339.290557861328,1,Melgar,0,3901.52758766,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,no,red_dentro,pozo_ciego,1,electr_gas,0,1,0,1,6,3,0.5,6.0,3.0,train
+019600,190,11,210807,3,339.290557861328,0,Melgar,0,3901.52758766,1,adobe_tapia,cemento,calamina,6.0,3.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,1,1,1.0,0.333,0.167,train
+019615,007,11,210807,3,339.290557861328,0,Melgar,0,3966.0,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,no,sin_red,letrina_septico,1,bosta_otro,0,1,0,1,2,2,1.0,2.0,1.0,train
+019615,008,11,210807,3,339.290557861328,0,Melgar,0,3966.0,1,adobe_tapia,tierra,calamina,2.0,2.0,propia,no,sin_red,pozo_ciego,1,bosta_otro,0,1,0,1,2,2,1.0,1.0,1.0,train
+019615,102,11,210807,3,339.290557861328,0,Melgar,0,4026.0,1,adobe_tapia,tierra,calamina,5.0,2.0,propia,no,sin_red,pozo_ciego,0,bosta_otro,0,1,0,1,2,1,0.5,1.0,0.4,train
+019615,100,11,210807,2,339.290557861328,1,Melgar,0,4026.0,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,no,sin_red,letrina_septico,1,bosta_otro,0,1,0,1,2,2,1.0,2.0,1.0,train
+019615,101,11,210807,3,339.290557861328,0,Melgar,0,4026.0,1,adobe_tapia,tierra,calamina,6.0,3.0,propia,no,sin_red,sin_servicio,1,bosta_otro,0,1,0,1,4,2,0.5,1.333,0.667,train
+019615,103,11,210807,3,339.290557861328,0,Melgar,0,4026.0,1,adobe_tapia,tierra,otro,6.0,3.0,propia,no,sin_red,pozo_ciego,1,bosta_otro,0,1,0,1,4,4,1.0,1.333,0.667,train
+019615,104,11,210807,2,339.290557861328,1,Melgar,0,4026.0,1,adobe_tapia,tierra,calamina,4.0,2.0,propia,no,sin_red,letrina_septico,1,bosta_otro,0,1,0,1,4,3,0.75,2.0,1.0,train
+019615,099,11,210807,2,339.290557861328,1,Melgar,0,4026.0,1,adobe_tapia,tierra,otro,2.0,1.0,alquilada,no_aplica,sin_red,sin_servicio,0,bosta_otro,0,1,0,1,5,3,0.6,5.0,2.5,train
+019566,025,11,210808,3,329.765197753906,0,Melgar,0,4362.0,1,adobe_tapia,tierra,calamina,1.0,0.0,cedida_otra,no_aplica,sin_red,sin_servicio,0,bosta_otro,0,0,0,0,1,1,1.0,1.0,1.0,train
+019566,028,11,210808,2,329.765197753906,1,Melgar,0,4362.0,0,otro,tierra,otro,1.0,1.0,propia,no,sin_red,sin_servicio,0,bosta_otro,0,1,0,1,3,2,0.6667,3.0,3.0,train
+019566,026,11,210808,1,329.765197753906,1,Melgar,0,4362.0,1,adobe_tapia,tierra,otro,2.0,1.0,cedida_otra,no_aplica,sin_red,sin_servicio,0,bosta_otro,0,1,0,1,5,2,0.4,5.0,2.5,train
+019566,120,11,210808,2,329.765197753906,1,Melgar,0,4282.0,1,adobe_tapia,tierra,calamina,3.0,2.0,propia,no,sin_red,pozo_ciego,0,bosta_otro,0,1,0,1,2,1,0.5,1.0,0.667,train
+019566,128,11,210808,2,329.765197753906,1,Melgar,0,4282.0,1,adobe_tapia,cemento,calamina,4.0,2.0,propia,no,sin_red,pozo_ciego,0,bosta_otro,0,1,0,1,4,2,0.5,2.0,1.0,train
+019566,124,11,210808,1,329.765197753906,1,Melgar,0,4282.0,0,otro,tierra,otro,1.0,0.0,propia,no,sin_red,sin_servicio,0,bosta_otro,0,0,0,0,1,1,1.0,1.0,1.0,train
+019566,126,11,210808,2,329.765197753906,1,Melgar,0,4282.0,1,adobe_tapia,tierra,calamina,1.0,0.0,propia,no,sin_red,sin_servicio,0,bosta_otro,0,1,0,1,1,1,1.0,1.0,1.0,train
+019566,127,11,210808,2,329.765197753906,1,Melgar,0,4282.0,0,otro,tierra,otro,1.0,0.0,cedida_otra,no_aplica,sin_red,sin_servicio,0,bosta_otro,0,0,0,0,1,1,1.0,1.0,1.0,train
+019505,021,11,210808,3,1135.78857421875,0,Melgar,1,4059.97358933,1,adobe_tapia,tierra,calamina,3.0,1.0,propia,si,red_fuera,letrina_septico,1,bosta_otro,0,1,0,1,1,1,1.0,1.0,0.333,test
+019505,067,11,210808,1,1135.78857421875,1,Melgar,1,4059.97358933,0,adobe_tapia,tierra,calamina,1.0,0.0,cedida_otra,no_aplica,red_fuera,red,1,bosta_otro,0,1,0,1,3,1,0.3333,3.0,3.0,test
+019505,050,11,210808,3,1135.78857421875,0,Melgar,1,4059.97358933,1,adobe_tapia,cemento,calamina,4.0,1.0,propia,si,red_dentro,pozo_ciego,1,electr_gas,0,1,0,1,5,3,0.6,5.0,1.25,test
+019505,111,11,210808,2,1135.78857421875,1,Melgar,1,4059.97358933,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,si,red_dentro,red,1,bosta_otro,0,1,0,1,2,2,1.0,2.0,1.0,test
+019574,045,11,210809,1,351.317138671875,1,Melgar,0,3930.0,1,adobe_tapia,tierra,calamina,1.0,1.0,cedida_otra,no_aplica,sin_red,pozo_ciego,1,electr_gas,0,1,0,1,5,2,0.4,5.0,5.0,train
+019574,047,11,210809,3,351.317138671875,0,Melgar,0,3936.0,1,adobe_tapia,tierra,calamina,1.0,0.0,cedida_otra,no_aplica,sin_red,pozo_ciego,0,bosta_otro,0,1,0,1,7,4,0.5714,7.0,7.0,train
+019574,048,11,210809,2,351.317138671875,1,Melgar,0,3936.0,1,adobe_tapia,tierra,calamina,2.0,0.0,cedida_otra,no_aplica,sin_red,letrina_septico,0,bosta_otro,0,1,0,1,3,3,1.0,3.0,1.5,train
+019574,137,11,210809,3,351.317138671875,0,Melgar,0,3939.0,1,noble,cemento,concreto,3.0,2.0,propia,no,sin_red,sin_servicio,1,bosta_otro,0,1,0,1,3,3,1.0,1.5,1.0,train
+019574,138,11,210809,3,351.317138671875,0,Melgar,0,3939.0,1,adobe_tapia,cemento,calamina,1.0,0.0,propia,no,sin_red,letrina_septico,1,electr_gas,0,1,0,1,3,3,1.0,3.0,3.0,train
+019574,140,11,210809,2,351.317138671875,1,Melgar,0,3939.0,1,noble,tierra,concreto,2.0,2.0,propia,no,sin_red,sin_servicio,1,bosta_otro,0,1,0,1,5,4,0.8,2.5,2.5,train
+019574,142,11,210809,3,351.317138671875,0,Melgar,0,3939.0,1,adobe_tapia,madera,calamina,1.0,0.0,propia,no,sin_red,sin_servicio,1,electr_gas,0,0,0,0,1,1,1.0,1.0,1.0,train
+019574,144,11,210809,3,351.317138671875,0,Melgar,0,3939.0,1,adobe_tapia,tierra,calamina,1.0,0.0,propia,si,sin_red,pozo_ciego,1,bosta_otro,0,1,0,1,1,1,1.0,1.0,1.0,train
+019575,026,11,210901,1,339.290557861328,1,Moho,0,3846.0,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,no,sin_red,letrina_septico,1,carbon_lena,0,1,0,0,5,3,0.6,5.0,2.5,train
+019575,027,11,210901,1,339.290557861328,1,Moho,0,3846.0,1,adobe_tapia,tierra,calamina,2.0,0.0,propia,no,sin_red,sin_servicio,0,bosta_otro,0,0,0,0,1,1,1.0,1.0,0.5,train
+019575,028,11,210901,1,339.290557861328,1,Moho,0,3846.0,1,adobe_tapia,tierra,calamina,1.0,0.0,propia,si,sin_red,letrina_septico,1,bosta_otro,0,0,0,0,1,1,1.0,1.0,1.0,train
+019603,065,11,210901,1,351.317138671875,1,Moho,0,3940.0,1,otro,tierra,otro,2.0,0.0,propia,no,red_dentro,sin_servicio,0,bosta_otro,0,0,0,0,1,1,1.0,1.0,0.5,test
+019603,066,11,210901,2,351.317138671875,1,Moho,0,3940.0,1,adobe_tapia,tierra,otro,2.0,0.0,propia,no,red_dentro,sin_servicio,0,bosta_otro,0,0,0,0,1,1,1.0,1.0,0.5,test
+019603,068,11,210901,3,351.317138671875,0,Moho,0,3940.0,1,adobe_tapia,tierra,calamina,4.0,1.0,propia,no_aplica,red_dentro,sin_servicio,1,bosta_otro,0,1,0,1,1,1,1.0,1.0,0.25,test
+019603,136,11,210901,2,351.317138671875,1,Moho,0,3952.0,1,adobe_tapia,tierra,calamina,3.0,0.0,propia,no_aplica,red_dentro,sin_servicio,1,bosta_otro,0,1,0,1,2,2,1.0,2.0,0.667,test
+019603,137,11,210901,1,351.317138671875,1,Moho,0,3952.0,1,adobe_tapia,tierra,calamina,3.0,1.0,propia,no,red_dentro,sin_servicio,1,bosta_otro,0,1,0,1,1,1,1.0,1.0,0.333,test
+019603,144,11,210901,1,351.317138671875,1,Moho,0,3952.0,1,adobe_tapia,tierra,calamina,2.0,0.0,propia,no,red_dentro,sin_servicio,1,bosta_otro,0,1,0,1,2,1,0.5,2.0,1.0,test
+019603,145,11,210901,1,351.317138671875,1,Moho,0,3952.0,1,adobe_tapia,tierra,calamina,2.0,2.0,propia,no,red_dentro,sin_servicio,1,bosta_otro,0,1,0,0,4,3,0.75,2.0,2.0,test
+019575,136,11,210901,3,339.290557861328,0,Moho,0,3833.0,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,no,red_dentro,sin_servicio,1,carbon_lena,0,1,0,1,3,2,0.6667,3.0,1.5,train
+019575,137,11,210901,3,339.290557861328,0,Moho,0,3833.0,1,adobe_tapia,tierra,calamina,3.0,2.0,propia,no,red_dentro,sin_servicio,1,bosta_otro,0,1,0,0,1,1,1.0,0.5,0.333,train
+019575,140,11,210901,3,339.290557861328,0,Moho,0,3865.0,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,si,red_dentro,sin_servicio,1,bosta_otro,0,0,0,0,1,1,1.0,1.0,0.5,train
+019575,142,11,210901,3,339.290557861328,0,Moho,0,3865.0,1,adobe_tapia,tierra,calamina,2.0,0.0,propia,no,red_dentro,sin_servicio,1,bosta_otro,0,1,0,1,1,1,1.0,1.0,0.5,train
+019575,139,11,210901,3,339.290557861328,0,Moho,0,3865.0,1,adobe_tapia,tierra,calamina,2.0,2.0,propia,no,red_dentro,sin_servicio,1,bosta_otro,0,1,0,1,1,1,1.0,0.5,0.5,train
+021001,006,11,210903,2,319.367828369141,1,Moho,0,3903.0,1,adobe_tapia,tierra,calamina,3.0,1.0,propia,no,red_dentro,pozo_ciego,1,bosta_otro,0,0,0,0,1,1,1.0,1.0,0.333,test
+021001,008,11,210903,1,319.367828369141,1,Moho,0,3903.0,1,adobe_tapia,tierra,calamina,4.0,2.0,propia,no,red_dentro,pozo_ciego,1,bosta_otro,0,1,0,1,5,2,0.4,2.5,1.25,test
+021001,015,11,210903,2,319.367828369141,1,Moho,0,3903.0,1,adobe_tapia,madera,calamina,3.0,1.0,propia,no,red_dentro,pozo_ciego,1,bosta_otro,0,0,0,0,1,1,1.0,1.0,0.333,test
+021001,037,11,210903,3,319.367828369141,0,Moho,0,3895.0,1,adobe_tapia,tierra,calamina,3.0,2.0,propia,no,red_dentro,red,1,bosta_otro,0,1,0,0,2,1,0.5,1.0,0.667,test
+021001,039,11,210903,2,319.367828369141,1,Moho,0,3895.0,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,no,red_dentro,pozo_ciego,1,bosta_otro,0,0,0,0,1,1,1.0,1.0,0.5,test
+021001,025,11,210903,2,319.367828369141,1,Moho,0,3895.0,1,adobe_tapia,tierra,calamina,2.0,2.0,propia,no,red_dentro,red,1,bosta_otro,0,1,0,0,1,1,1.0,0.5,0.5,test
+021001,026,11,210903,1,319.367828369141,1,Moho,0,3895.0,1,adobe_tapia,tierra,calamina,1.0,1.0,propia,no,red_dentro,pozo_ciego,1,bosta_otro,0,1,0,0,5,3,0.6,5.0,5.0,test
+021001,029,11,210903,3,319.367828369141,0,Moho,0,3895.0,1,adobe_tapia,tierra,calamina,5.0,2.0,propia,no,red_dentro,pozo_ciego,1,electr_gas,0,1,0,0,1,1,1.0,0.5,0.2,test
+019561,079,11,210904,1,339.290557861328,1,Moho,0,3845.0,1,adobe_tapia,cemento,calamina,2.0,1.0,propia,no,red_dentro,sin_servicio,1,electr_gas,0,0,0,0,2,2,1.0,2.0,1.0,train
+019561,077,11,210904,2,339.290557861328,1,Moho,0,3845.0,1,adobe_tapia,madera,calamina,2.0,1.0,cedida_otra,no_aplica,red_dentro,pozo_ciego,1,electr_gas,0,1,0,1,3,2,0.6667,3.0,1.5,train
+019561,080,11,210904,3,339.290557861328,0,Moho,0,3845.0,1,adobe_tapia,cemento,calamina,2.0,2.0,propia,no,red_dentro,sin_servicio,1,carbon_lena,0,1,0,1,5,4,0.8,2.5,2.5,train
+019561,189,11,210904,2,339.290557861328,1,Moho,0,3849.0,1,adobe_tapia,tierra,calamina,4.0,2.0,propia,no,red_dentro,sin_servicio,1,carbon_lena,0,1,0,1,3,3,1.0,1.5,0.75,train
+019561,191,11,210904,3,339.290557861328,0,Moho,0,3849.0,1,adobe_tapia,cemento,calamina,2.0,1.0,propia,no,red_dentro,sin_servicio,1,bosta_otro,0,1,0,1,2,2,1.0,2.0,1.0,train
+019561,192,11,210904,3,339.290557861328,0,Moho,0,3849.0,1,noble,cemento,concreto,2.0,1.0,propia,no,red_dentro,sin_servicio,1,electr_gas,0,0,0,0,1,1,1.0,1.0,0.5,train
+019561,195,11,210904,3,339.290557861328,0,Moho,0,3849.0,1,adobe_tapia,tierra,calamina,1.0,0.0,propia,no,red_dentro,sin_servicio,1,bosta_otro,0,0,0,0,2,1,0.5,2.0,2.0,train
+019561,197,11,210904,3,339.290557861328,0,Moho,0,3849.0,1,adobe_tapia,madera,calamina,2.0,1.0,propia,no,red_dentro,letrina_septico,1,bosta_otro,0,1,0,1,3,3,1.0,3.0,1.5,train
+019502,106,11,211001,3,1135.78857421875,0,San Antonio de Putina,1,3858.92150496,0,adobe_tapia,cemento,calamina,3.0,1.0,propia,si,red_fuera,red,1,electr_gas,0,1,0,1,1,1,1.0,1.0,0.333,train
+019502,121,11,211001,2,1135.78857421875,1,San Antonio de Putina,1,3858.92150496,1,adobe_tapia,cemento,calamina,1.0,0.0,propia,no,red_dentro,red,1,electr_gas,0,1,0,1,3,2,0.6667,3.0,3.0,train
+019502,072,11,211001,3,1135.78857421875,0,San Antonio de Putina,1,3858.92150496,1,adobe_tapia,madera,calamina,5.0,1.0,propia,si,red_dentro,red,1,electr_gas,0,0,0,0,2,2,1.0,2.0,0.4,train
+019486,022,11,211001,3,1072.21057128906,0,San Antonio de Putina,1,3860.97279644,0,adobe_tapia,tierra,calamina,2.0,1.0,propia,si,red_fuera,red,1,electr_gas,0,1,0,1,1,1,1.0,1.0,0.5,train
+019486,059,11,211001,2,1072.21057128906,1,San Antonio de Putina,1,3860.97279644,1,adobe_tapia,madera,calamina,4.0,2.0,propia,si,red_dentro,red,1,bosta_otro,0,1,0,1,3,3,1.0,1.5,0.75,train
+019486,109,11,211001,2,1072.21057128906,1,San Antonio de Putina,1,3860.97279644,1,noble,cemento,calamina,3.0,2.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,3,2,0.6667,1.5,1.0,train
+019486,144,11,211001,3,1072.21057128906,0,San Antonio de Putina,1,3860.97279644,1,adobe_tapia,madera,calamina,8.0,3.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,2,2,1.0,0.667,0.25,train
+019486,127,11,211001,2,1072.21057128906,1,San Antonio de Putina,1,3860.97279644,1,adobe_tapia,cemento,calamina,3.0,2.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,3,2,0.6667,1.5,1.0,train
+019502,040,11,211001,2,1135.78857421875,1,San Antonio de Putina,1,3858.92150496,0,adobe_tapia,madera,calamina,1.0,1.0,cedida_otra,no_aplica,red_fuera,red,1,electr_gas,0,1,0,1,4,1,0.25,4.0,4.0,train
+019502,089,11,211001,3,1135.78857421875,0,San Antonio de Putina,1,3858.92150496,1,adobe_tapia,cemento,calamina,2.0,1.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,2,2,1.0,2.0,1.0,train
+019601,018,11,211001,3,329.765197753906,0,San Antonio de Putina,0,4362.0,1,adobe_tapia,tierra,calamina,7.0,5.0,propia,no,sin_red,letrina_septico,0,electr_gas,0,1,0,1,1,1,1.0,0.2,0.143,train
+019601,065,11,211001,3,329.765197753906,0,San Antonio de Putina,0,4362.0,1,adobe_tapia,tierra,calamina,2.0,2.0,propia,no,sin_red,pozo_ciego,0,bosta_otro,0,1,0,1,3,3,1.0,1.5,1.5,train
+019601,077,11,211001,3,329.765197753906,0,San Antonio de Putina,0,4362.0,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,no,sin_red,pozo_ciego,0,bosta_otro,0,1,0,1,4,4,1.0,4.0,2.0,train
+019601,079,11,211001,3,329.765197753906,0,San Antonio de Putina,0,4362.0,1,adobe_tapia,cemento,calamina,5.0,3.0,propia,no,sin_red,letrina_septico,0,bosta_otro,0,1,0,1,1,1,1.0,0.333,0.2,train
+019601,078,11,211001,2,329.765197753906,1,San Antonio de Putina,0,4362.0,1,adobe_tapia,madera,calamina,2.0,2.0,propia,no,red_dentro,pozo_ciego,0,bosta_otro,0,1,0,1,2,2,1.0,1.0,1.0,train
+019522,026,11,211002,3,1135.78857421875,0,San Antonio de Putina,1,4815.24345074,1,otro,madera,calamina,3.0,1.0,propia,si,sin_red,letrina_septico,1,electr_gas,0,1,1,1,3,2,0.6667,3.0,1.0,train
+019522,071,11,211002,3,1135.78857421875,0,San Antonio de Putina,1,4815.24345074,1,otro,madera,calamina,2.0,1.0,propia,si,sin_red,sin_servicio,1,electr_gas,0,1,0,1,1,1,1.0,1.0,0.5,train
+019471,108,11,211002,3,1072.21057128906,0,San Antonio de Putina,1,4989.53685209,1,otro,madera,calamina,3.0,2.0,propia,no,sin_red,sin_servicio,1,electr_gas,0,1,1,1,4,2,0.5,2.0,1.333,train
+019471,015,11,211002,3,1072.21057128906,0,San Antonio de Putina,1,4989.53685209,1,otro,madera,calamina,1.0,0.0,alquilada,no_aplica,sin_red,sin_servicio,1,electr_gas,0,1,0,1,4,2,0.5,4.0,4.0,train
+019471,064,11,211002,3,1072.21057128906,0,San Antonio de Putina,1,4989.53685209,1,otro,madera,calamina,3.0,3.0,propia,si,sin_red,sin_servicio,1,electr_gas,0,1,0,1,6,2,0.3333,2.0,2.0,train
+020667,035,11,211002,3,446.930328369141,0,San Antonio de Putina,1,5045.4080613,1,otro,madera,madera_teja,3.0,1.0,alquilada,no_aplica,sin_red,sin_servicio,1,electr_gas,0,1,0,1,3,2,0.6667,3.0,1.0,train
+020667,051,11,211002,3,446.930328369141,0,San Antonio de Putina,1,5045.4080613,1,otro,madera,calamina,1.0,1.0,alquilada,no_aplica,sin_red,sin_servicio,1,electr_gas,0,1,0,1,1,1,1.0,1.0,1.0,train
+020667,067,11,211002,1,446.930328369141,1,San Antonio de Putina,1,5045.4080613,1,otro,madera,madera_teja,2.0,1.0,propia,no,sin_red,sin_servicio,1,electr_gas,0,1,0,1,3,2,0.6667,3.0,1.5,train
+020667,088,11,211002,3,446.930328369141,0,San Antonio de Putina,1,5045.4080613,1,otro,madera,madera_teja,2.0,0.0,propia,si,sin_red,sin_servicio,1,electr_gas,0,1,0,1,5,3,0.6,5.0,2.5,train
+020667,101,11,211002,3,446.930328369141,0,San Antonio de Putina,1,5045.4080613,1,otro,madera,madera_teja,1.0,0.0,alquilada,no_aplica,sin_red,sin_servicio,1,electr_gas,0,1,0,1,4,1,0.25,4.0,4.0,train
+020667,133,11,211002,3,446.930328369141,0,San Antonio de Putina,1,5045.4080613,1,noble,madera,concreto,2.0,1.0,alquilada,no_aplica,sin_red,sin_servicio,1,electr_gas,0,1,1,1,1,1,1.0,1.0,0.5,train
+019528,016,11,211002,2,991.86279296875,1,San Antonio de Putina,1,4985.45569135,1,otro,tierra,calamina,1.0,0.0,cedida_otra,no_aplica,sin_red,sin_servicio,1,electr_gas,0,1,0,1,4,1,0.25,4.0,4.0,test
+019528,121,11,211002,3,991.86279296875,0,San Antonio de Putina,1,4985.45569135,1,otro,madera,calamina,1.0,1.0,propia,si,sin_red,sin_servicio,1,electr_gas,0,1,0,1,2,1,0.5,2.0,2.0,test
+019471,080,11,211002,3,1072.21057128906,0,San Antonio de Putina,1,4989.53685209,1,otro,madera,calamina,2.0,1.0,alquilada,no_aplica,sin_red,sin_servicio,1,electr_gas,0,1,0,1,2,2,1.0,2.0,1.0,train
+019471,129,11,211002,3,1072.21057128906,0,San Antonio de Putina,1,4989.53685209,0,otro,madera,calamina,1.0,0.0,cedida_otra,no_aplica,sin_red,sin_servicio,1,electr_gas,0,1,0,1,1,1,1.0,1.0,1.0,train
+019598,050,11,211002,3,329.765197753906,0,San Antonio de Putina,0,4693.0,1,noble,tierra,calamina,5.0,2.0,propia,no,sin_red,pozo_ciego,0,carbon_lena,0,1,0,1,3,3,1.0,1.5,0.6,train
+019598,052,11,211002,3,329.765197753906,0,San Antonio de Putina,0,4693.0,1,otro,tierra,calamina,1.0,1.0,cedida_otra,no_aplica,sin_red,pozo_ciego,0,bosta_otro,0,1,0,1,2,2,1.0,2.0,2.0,train
+019598,053,11,211002,3,329.765197753906,0,San Antonio de Putina,0,4693.0,1,otro,cemento,calamina,1.0,0.0,cedida_otra,no_aplica,sin_red,letrina_septico,1,electr_gas,0,1,0,1,1,1,1.0,1.0,1.0,train
+019598,051,11,211002,3,329.765197753906,0,San Antonio de Putina,0,4693.0,1,adobe_tapia,tierra,calamina,1.0,0.0,propia,no,sin_red,pozo_ciego,1,bosta_otro,0,1,0,1,1,1,1.0,1.0,1.0,train
+019598,055,11,211002,3,329.765197753906,0,San Antonio de Putina,0,4693.0,1,otro,tierra,calamina,3.0,1.0,propia,no,sin_red,pozo_ciego,0,electr_gas,0,1,0,1,2,1,0.5,2.0,0.667,train
+019559,036,11,211003,3,329.765197753906,0,San Antonio de Putina,0,3883.0,1,adobe_tapia,tierra,calamina,2.0,2.0,propia,no,red_dentro,letrina_septico,1,bosta_otro,0,1,0,1,4,4,1.0,2.0,2.0,train
+019559,034,11,211003,3,329.765197753906,0,San Antonio de Putina,0,3883.0,1,noble,cemento,calamina,2.0,2.0,propia,si,red_dentro,red,1,bosta_otro,0,1,0,1,2,2,1.0,1.0,1.0,train
+019559,122,11,211003,2,329.765197753906,1,San Antonio de Putina,0,3962.91,1,adobe_tapia,tierra,calamina,3.0,2.0,propia,no,red_dentro,letrina_septico,1,bosta_otro,0,1,0,1,5,3,0.6,2.5,1.667,train
+019559,121,11,211003,3,329.765197753906,0,San Antonio de Putina,0,3962.91,1,adobe_tapia,tierra,calamina,4.0,3.0,propia,no,red_dentro,pozo_ciego,1,bosta_otro,0,1,0,1,4,2,0.5,1.333,1.0,train
+019559,124,11,211003,3,329.765197753906,0,San Antonio de Putina,0,3962.91,1,adobe_tapia,tierra,calamina,3.0,1.0,propia,no,red_dentro,letrina_septico,1,bosta_otro,0,1,0,1,3,1,0.3333,3.0,1.0,train
+019559,125,11,211003,2,329.765197753906,1,San Antonio de Putina,0,3962.91,1,adobe_tapia,tierra,calamina,3.0,1.0,propia,no,red_dentro,letrina_septico,1,bosta_otro,0,1,0,1,6,3,0.5,6.0,2.0,train
+019559,126,11,211003,3,329.765197753906,0,San Antonio de Putina,0,3962.91,1,adobe_tapia,tierra,calamina,4.0,2.0,propia,no,red_dentro,pozo_ciego,1,bosta_otro,0,1,0,1,4,3,0.75,2.0,1.0,train
+019559,127,11,211003,2,329.765197753906,1,San Antonio de Putina,0,3962.91,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,no,red_dentro,sin_servicio,1,electr_gas,0,1,0,1,2,1,0.5,2.0,1.0,train
+019534,042,11,211101,3,974.142639160156,0,San Román,1,3829.19834813,1,noble,cemento,concreto,5.0,2.0,propia,si,sin_red,sin_servicio,1,electr_gas,0,1,0,0,2,1,0.5,1.0,0.4,train
+019524,010,11,211101,2,446.930328369141,1,San Román,1,3829.93798258,1,noble,tierra,concreto,2.0,2.0,propia,si,red_dentro,red,1,carbon_lena,0,1,0,1,6,4,0.6667,3.0,3.0,train
+019524,035,11,211101,3,446.930328369141,0,San Román,1,3829.93798258,1,noble,cemento,concreto,3.0,2.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,2,2,1.0,1.0,0.667,train
+019524,114,11,211101,3,446.930328369141,0,San Román,1,3829.93798258,1,noble,madera,concreto,4.0,3.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,3,3,1.0,1.0,0.75,train
+019518,003,11,211101,3,14.1710605621338,0,San Román,1,3830.92616525,1,noble,cemento,concreto,7.0,2.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,2,2,1.0,1.0,0.286,test
+019530,114,11,211101,3,449.629943847656,0,San Román,1,3833.11792109,1,noble,mejorado,concreto,5.0,4.0,propia,si,red_dentro,red,1,electr_gas,1,1,0,1,5,3,0.6,1.25,1.0,train
+019530,055,11,211101,3,449.629943847656,0,San Román,1,3833.11792109,1,noble,tierra,calamina,2.0,2.0,alquilada,no_aplica,red_dentro,red,1,electr_gas,0,0,0,0,2,2,1.0,1.0,1.0,train
+019524,051,11,211101,3,446.930328369141,0,San Román,1,3829.93798258,1,noble,cemento,concreto,6.0,4.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,3,2,0.6667,0.75,0.5,train
+019533,102,11,211101,3,446.930328369141,0,San Román,1,3826.79819595,1,noble,cemento,concreto,3.0,1.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,1,1,1.0,1.0,0.333,train
+019481,034,11,211101,3,457.385894775391,0,San Román,1,3831.64438557,1,noble,cemento,concreto,3.0,1.0,propia,si,red_dentro,red,1,electr_gas,0,1,1,1,4,2,0.5,4.0,1.333,train
+019481,055,11,211101,3,457.385894775391,0,San Román,1,3831.64438557,1,noble,cemento,concreto,5.0,3.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,5,1,0.2,1.667,1.0,train
+019481,111,11,211101,3,457.385894775391,0,San Román,1,3831.64438557,1,noble,cemento,concreto,3.0,1.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,0,2,2,1.0,2.0,0.667,train
+019481,097,11,211101,3,457.385894775391,0,San Román,1,3831.64438557,0,noble,mejorado,concreto,1.0,1.0,propia,si,red_fuera,red,1,electr_gas,0,1,0,1,1,1,1.0,1.0,1.0,train
+019530,087,11,211101,3,449.629943847656,0,San Román,1,3833.11792109,1,noble,tierra,concreto,4.0,1.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,1,1,1.0,1.0,0.25,train
+019518,062,11,211101,3,14.1710605621338,0,San Román,1,3830.92616525,0,noble,mejorado,concreto,7.0,3.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,3,1,0.3333,1.0,0.429,test
+019474,080,11,211101,3,156.012939453125,0,San Román,1,3832.47172453,0,noble,cemento,concreto,1.0,1.0,alquilada,no_aplica,red_fuera,red,1,electr_gas,0,1,0,1,4,1,0.25,4.0,4.0,train
+019474,137,11,211101,3,156.012939453125,0,San Román,1,3832.47172453,1,adobe_tapia,cemento,calamina,2.0,1.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,1,1,1.0,1.0,0.5,train
+019474,155,11,211101,2,156.012939453125,1,San Román,1,3832.47172453,1,noble,cemento,concreto,5.0,3.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,6,3,0.5,2.0,1.2,train
+019482,082,11,211101,3,1072.21057128906,0,San Román,1,3830.08331332,1,noble,cemento,concreto,3.0,1.0,propia,no,red_dentro,red,1,electr_gas,0,0,0,0,1,1,1.0,1.0,0.333,test
+019491,058,11,211101,3,1135.78857421875,0,San Román,1,3827.40914106,0,noble,cemento,concreto,1.0,1.0,propia,si,sin_red,red,1,electr_gas,0,1,0,1,1,1,1.0,1.0,1.0,train
+019494,125,11,211101,3,457.385894775391,0,San Román,1,3833.27388333,1,noble,cemento,concreto,3.0,3.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,4,3,0.75,1.333,1.333,test
+019497,045,11,211101,2,974.142639160156,1,San Román,1,3828.0,1,noble,cemento,calamina,2.0,2.0,cedida_otra,no_aplica,sin_red,letrina_septico,1,electr_gas,0,1,0,1,4,1,0.25,2.0,2.0,test
+019497,061,11,211101,3,974.142639160156,0,San Román,1,3828.0,1,noble,tierra,concreto,1.0,1.0,propia,no,sin_red,letrina_septico,1,electr_gas,0,1,0,1,3,3,1.0,3.0,3.0,test
+019497,079,11,211101,3,974.142639160156,0,San Román,1,3828.0,1,adobe_tapia,tierra,calamina,1.0,1.0,cedida_otra,no_aplica,sin_red,pozo_ciego,1,electr_gas,0,1,0,1,2,2,1.0,2.0,2.0,test
+019497,097,11,211101,3,974.142639160156,0,San Román,1,3828.0,1,noble,cemento,calamina,2.0,1.0,propia,no,sin_red,pozo_ciego,1,electr_gas,0,1,0,1,5,1,0.2,5.0,2.5,test
+019497,115,11,211101,2,974.142639160156,1,San Román,1,3828.0,1,adobe_tapia,tierra,calamina,1.0,1.0,propia,no,sin_red,letrina_septico,1,electr_gas,0,1,0,1,3,3,1.0,3.0,3.0,test
+019530,014,11,211101,3,449.629943847656,0,San Román,1,3833.11792109,0,noble,cemento,madera_teja,3.0,3.0,cedida_otra,no_aplica,red_fuera,red,1,electr_gas,0,1,0,1,4,2,0.5,1.333,1.333,train
+019530,043,11,211101,3,449.629943847656,0,San Román,1,3833.11792109,1,noble,tierra,concreto,5.0,2.0,propia,si,red_dentro,red,1,electr_gas,0,1,1,1,5,4,0.8,2.5,1.0,train
+019496,057,11,211101,3,991.86279296875,0,San Román,1,3826.66416046,1,noble,mejorado,concreto,4.0,3.0,propia,si,sin_red,letrina_septico,1,carbon_lena,0,1,0,1,3,2,0.6667,1.0,0.75,train
+019496,013,11,211101,2,991.86279296875,1,San Román,1,3826.66416046,1,adobe_tapia,tierra,calamina,2.0,1.0,alquilada,no_aplica,sin_red,pozo_ciego,1,electr_gas,0,1,0,1,5,1,0.2,5.0,2.5,train
+019496,042,11,211101,3,991.86279296875,0,San Román,1,3826.66416046,1,noble,cemento,calamina,3.0,1.0,alquilada,no_aplica,sin_red,pozo_ciego,1,bosta_otro,0,1,0,1,4,1,0.25,4.0,1.333,train
+019496,072,11,211101,2,991.86279296875,1,San Román,1,3826.66416046,1,noble,tierra,calamina,2.0,1.0,propia,si,sin_red,letrina_septico,1,carbon_lena,0,1,0,1,2,2,1.0,2.0,1.0,train
+019491,035,11,211101,3,1135.78857421875,0,San Román,1,3827.40914106,0,noble,cemento,concreto,1.0,0.0,alquilada,no_aplica,sin_red,sin_servicio,1,carbon_lena,0,1,0,1,3,1,0.3333,3.0,3.0,train
+019501,013,11,211101,3,446.930328369141,0,San Román,1,3829.94920127,1,noble,mejorado,concreto,5.0,3.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,4,2,0.5,1.333,0.8,train
+019501,057,11,211101,3,446.930328369141,0,San Román,1,3829.94920127,1,noble,cemento,concreto,3.0,2.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,3,1,0.3333,1.5,1.0,train
+019501,121,11,211101,3,446.930328369141,0,San Román,1,3829.94920127,1,noble,cemento,calamina,2.0,2.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,5,1,0.2,2.5,2.5,train
+019491,026,11,211101,2,1135.78857421875,1,San Román,1,3827.40914106,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,si,sin_red,letrina_septico,1,bosta_otro,0,1,0,0,5,4,0.8,5.0,2.5,train
+019525,001,11,211101,3,1135.78857421875,0,San Román,1,3832.78224186,1,noble,cemento,concreto,3.0,2.0,cedida_otra,no_aplica,red_dentro,red,1,carbon_lena,0,1,0,1,4,2,0.5,2.0,1.333,test
+019525,014,11,211101,3,1135.78857421875,0,San Román,1,3832.78224186,0,adobe_tapia,madera,calamina,4.0,3.0,propia,si,red_fuera,red,1,electr_gas,0,1,0,1,3,2,0.6667,1.0,0.75,test
+019525,027,11,211101,3,1135.78857421875,0,San Román,1,3832.78224186,0,noble,cemento,concreto,4.0,3.0,propia,si,red_fuera,red,1,electr_gas,0,1,0,1,5,4,0.8,1.667,1.25,test
+019525,041,11,211101,2,1135.78857421875,1,San Román,1,3832.78224186,0,noble,cemento,concreto,5.0,4.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,5,4,0.8,1.25,1.0,test
+019525,080,11,211101,3,1135.78857421875,0,San Román,1,3832.78224186,0,noble,tierra,concreto,1.0,1.0,propia,si,red_fuera,red,1,electr_gas,0,1,0,1,4,2,0.5,4.0,4.0,test
+019491,043,11,211101,3,1135.78857421875,0,San Román,1,3827.40914106,0,noble,cemento,concreto,1.0,1.0,cedida_otra,no_aplica,sin_red,sin_servicio,1,electr_gas,0,1,0,1,4,2,0.5,4.0,4.0,train
+019491,066,11,211101,3,1135.78857421875,0,San Román,1,3827.40914106,1,noble,cemento,concreto,4.0,3.0,propia,si,sin_red,letrina_septico,1,electr_gas,0,1,0,1,4,2,0.5,1.333,1.0,train
+019499,017,11,211101,3,418.405090332031,0,San Román,1,3892.61301371,1,noble,cemento,concreto,3.0,1.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,1,1,1.0,1.0,0.333,train
+019499,063,11,211101,3,418.405090332031,0,San Román,1,3892.61301371,1,noble,mejorado,concreto,4.0,3.0,propia,no,red_dentro,red,1,electr_gas,0,1,0,1,5,3,0.6,1.667,1.25,train
+019499,075,11,211101,3,418.405090332031,0,San Román,1,3892.61301371,0,noble,mejorado,concreto,3.0,2.0,cedida_otra,no_aplica,red_dentro,red,1,electr_gas,0,1,0,1,4,2,0.5,2.0,1.333,train
+019499,088,11,211101,3,418.405090332031,0,San Román,1,3892.61301371,1,noble,mejorado,concreto,7.0,3.0,propia,si,red_dentro,red,1,electr_gas,0,1,1,1,3,3,1.0,1.0,0.429,train
+019482,097,11,211101,3,1072.21057128906,0,San Román,1,3830.08331332,0,noble,cemento,calamina,1.0,1.0,cedida_otra,no_aplica,red_fuera,red,1,electr_gas,0,1,0,1,5,2,0.4,5.0,5.0,test
+019496,086,11,211101,3,991.86279296875,0,San Román,1,3826.66416046,1,noble,cemento,concreto,2.0,1.0,propia,si,sin_red,pozo_ciego,1,electr_gas,0,1,0,1,3,1,0.3333,3.0,1.5,train
+019506,059,11,211101,3,168.651077270508,0,San Román,1,3832.98776713,0,noble,cemento,concreto,1.0,1.0,cedida_otra,no_aplica,red_dentro,red,1,electr_gas,0,0,0,1,2,1,0.5,2.0,2.0,train
+019506,083,11,211101,2,168.651077270508,1,San Román,1,3832.98776713,1,noble,cemento,concreto,2.0,1.0,alquilada,no_aplica,red_dentro,red,1,electr_gas,0,1,0,1,3,2,0.6667,3.0,1.5,train
+019506,096,11,211101,3,168.651077270508,0,San Román,1,3832.98776713,1,noble,cemento,concreto,2.0,1.0,alquilada,no_aplica,red_dentro,red,1,electr_gas,0,1,0,1,2,1,0.5,2.0,1.0,train
+019466,045,11,211101,3,1072.21057128906,0,San Román,1,3828.03928648,0,noble,mejorado,concreto,1.0,0.0,alquilada,no_aplica,red_fuera,sin_servicio,1,electr_gas,0,1,0,1,5,1,0.2,5.0,5.0,train
+019466,060,11,211101,3,1072.21057128906,0,San Román,1,3828.03928648,1,noble,cemento,concreto,1.0,0.0,propia,si,sin_red,pozo_ciego,1,electr_gas,0,1,0,1,2,1,0.5,2.0,2.0,train
+019485,044,11,211101,3,974.142639160156,0,San Román,1,3832.53923479,1,noble,cemento,concreto,4.0,3.0,propia,si,sin_red,red,1,electr_gas,0,1,0,1,7,6,0.8571,2.333,1.75,train
+019485,018,11,211101,3,974.142639160156,0,San Román,1,3832.53923479,1,noble,cemento,concreto,5.0,2.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,6,4,0.6667,3.0,1.2,train
+019485,030,11,211101,3,974.142639160156,0,San Román,1,3832.53923479,0,adobe_tapia,cemento,calamina,4.0,4.0,propia,si,red_fuera,red,1,electr_gas,0,1,1,1,5,4,0.8,1.25,1.25,train
+019485,056,11,211101,2,974.142639160156,1,San Román,1,3832.53923479,1,adobe_tapia,tierra,calamina,2.0,2.0,propia,no,sin_red,pozo_ciego,1,carbon_lena,0,1,0,1,2,1,0.5,1.0,1.0,train
+019485,068,11,211101,3,974.142639160156,0,San Román,1,3832.53923479,1,noble,cemento,calamina,7.0,5.0,propia,si,sin_red,red,1,bosta_otro,0,1,0,1,3,3,1.0,0.6,0.429,train
+019485,081,11,211101,3,974.142639160156,0,San Román,1,3832.53923479,1,noble,mejorado,concreto,3.0,1.0,cedida_otra,no_aplica,red_dentro,red,1,electr_gas,0,1,0,1,2,1,0.5,2.0,0.667,train
+019463,073,11,211101,3,147.960037231445,0,San Román,1,3865.04926869,1,noble,cemento,concreto,4.0,3.0,propia,no,red_dentro,red,1,electr_gas,0,1,0,1,5,2,0.4,1.667,1.25,train
+019463,083,11,211101,3,147.960037231445,0,San Román,1,3865.04926869,1,noble,cemento,concreto,3.0,1.0,propia,si,red_dentro,red,1,electr_gas,0,1,1,1,2,2,1.0,2.0,0.667,train
+019499,099,11,211101,3,418.405090332031,0,San Román,1,3892.61301371,0,noble,mejorado,concreto,2.0,1.0,cedida_otra,no_aplica,red_fuera,red,1,electr_gas,1,1,0,1,3,2,0.6667,3.0,1.5,train
+019501,142,11,211101,3,446.930328369141,0,San Román,1,3829.94920127,1,noble,mejorado,concreto,3.0,2.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,2,2,1.0,1.0,0.667,train
+019466,014,11,211101,3,1072.21057128906,0,San Román,1,3828.03928648,1,noble,cemento,calamina,5.0,4.0,propia,si,red_dentro,sin_servicio,1,carbon_lena,0,1,0,1,5,3,0.6,1.25,1.0,train
+019466,029,11,211101,3,1072.21057128906,0,San Román,1,3828.03928648,1,adobe_tapia,cemento,calamina,4.0,3.0,propia,si,red_dentro,sin_servicio,1,carbon_lena,0,1,0,1,3,3,1.0,1.0,0.75,train
+019466,075,11,211101,3,1072.21057128906,0,San Román,1,3828.03928648,1,noble,cemento,concreto,2.0,2.0,propia,si,sin_red,letrina_septico,1,electr_gas,0,1,0,1,3,2,0.6667,1.5,1.5,train
+019468,008,11,211101,3,168.651077270508,0,San Román,1,3831.98005458,1,noble,cemento,concreto,4.0,1.0,propia,si,sin_red,red,1,electr_gas,0,1,0,1,4,2,0.5,4.0,1.0,train
+019468,048,11,211101,3,168.651077270508,0,San Román,1,3831.98005458,1,noble,cemento,calamina,1.0,0.0,alquilada,no_aplica,red_dentro,red,1,electr_gas,0,1,0,1,2,2,1.0,2.0,2.0,train
+019468,059,11,211101,3,168.651077270508,0,San Román,1,3831.98005458,1,noble,cemento,calamina,1.0,1.0,cedida_otra,no_aplica,red_dentro,red,1,electr_gas,0,1,0,1,1,1,1.0,1.0,1.0,train
+019468,106,11,211101,3,168.651077270508,0,San Román,1,3831.98005458,1,noble,mejorado,concreto,3.0,3.0,propia,si,red_dentro,sin_servicio,1,electr_gas,0,1,1,1,1,1,1.0,0.333,0.333,train
+019463,061,11,211101,3,147.960037231445,0,San Román,1,3865.04926869,1,noble,mejorado,concreto,2.0,1.0,cedida_otra,no_aplica,red_dentro,red,1,electr_gas,0,1,0,1,1,1,1.0,1.0,0.5,train
+019463,008,11,211101,3,147.960037231445,0,San Román,1,3865.04926869,1,noble,mejorado,concreto,10.0,6.0,propia,si,red_dentro,red,1,electr_gas,1,1,1,1,2,2,1.0,0.333,0.2,train
+019496,101,11,211101,3,991.86279296875,0,San Román,1,3826.66416046,1,noble,mejorado,concreto,6.0,4.0,propia,si,sin_red,letrina_septico,1,electr_gas,0,1,1,1,4,1,0.25,1.0,0.667,train
+019488,105,11,211101,3,449.629943847656,0,San Román,1,3830.65966555,0,noble,cemento,concreto,5.0,3.0,cedida_otra,no_aplica,red_fuera,red,1,electr_gas,0,1,0,1,3,2,0.6667,1.0,0.6,train
+019488,069,11,211101,3,449.629943847656,0,San Román,1,3830.65966555,0,noble,mejorado,concreto,4.0,1.0,propia,no,red_fuera,red,1,electr_gas,0,1,0,1,1,1,1.0,1.0,0.25,train
+019497,133,11,211101,3,974.142639160156,0,San Román,1,3828.0,1,adobe_tapia,cemento,calamina,2.0,2.0,propia,no_aplica,sin_red,letrina_septico,1,electr_gas,0,1,0,1,4,2,0.5,2.0,2.0,test
+019501,185,11,211101,3,446.930328369141,0,San Román,1,3829.94920127,0,adobe_tapia,cemento,calamina,1.0,1.0,propia,si,red_fuera,red,1,electr_gas,0,0,1,0,1,1,1.0,1.0,1.0,train
+019531,018,11,211101,3,168.651077270508,0,San Román,1,3829.08800896,1,noble,cemento,concreto,3.0,1.0,cedida_otra,no_aplica,red_dentro,red,1,electr_gas,0,1,0,1,1,1,1.0,1.0,0.333,train
+019500,094,11,211101,3,449.629943847656,0,San Román,1,3830.19897284,0,noble,cemento,concreto,1.0,1.0,propia,si,red_fuera,red,1,carbon_lena,0,1,0,0,2,2,1.0,2.0,2.0,train
+019500,114,11,211101,3,449.629943847656,0,San Román,1,3830.19897284,0,noble,cemento,concreto,1.0,0.0,alquilada,no_aplica,red_fuera,red,1,electr_gas,0,1,0,1,4,2,0.5,4.0,4.0,train
+019500,051,11,211101,3,449.629943847656,0,San Román,1,3830.19897284,1,noble,cemento,concreto,6.0,3.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,1,1,1.0,0.333,0.167,train
+019504,025,11,211101,3,1135.78857421875,0,San Román,1,3830.7741759,1,adobe_tapia,cemento,calamina,1.0,1.0,alquilada,no_aplica,sin_red,pozo_ciego,1,electr_gas,0,1,0,1,1,1,1.0,1.0,1.0,train
+019500,176,11,211101,2,449.629943847656,1,San Román,1,3830.19897284,0,noble,cemento,concreto,4.0,0.0,propia,si,red_fuera,red,1,carbon_lena,0,1,0,1,4,2,0.5,4.0,1.0,train
+019534,092,11,211101,3,974.142639160156,0,San Román,1,3829.19834813,1,noble,cemento,calamina,3.0,3.0,propia,si,sin_red,red,1,electr_gas,0,1,0,1,2,1,0.5,0.667,0.667,train
+019533,032,11,211101,3,446.930328369141,0,San Román,1,3826.79819595,0,adobe_tapia,cemento,calamina,2.0,2.0,propia,si,red_fuera,red,1,electr_gas,0,1,0,1,2,1,0.5,1.0,1.0,train
+019533,045,11,211101,2,446.930328369141,1,San Román,1,3826.79819595,1,noble,cemento,concreto,1.0,1.0,propia,no,red_dentro,red,1,electr_gas,0,1,0,1,3,2,0.6667,3.0,3.0,train
+019533,071,11,211101,3,446.930328369141,0,San Román,1,3826.79819595,1,noble,mejorado,concreto,4.0,2.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,3,2,0.6667,1.5,0.75,train
+019533,086,11,211101,3,446.930328369141,0,San Román,1,3826.79819595,1,noble,cemento,concreto,5.0,4.0,propia,no,sin_red,red,1,electr_gas,0,1,0,1,5,3,0.6,1.25,1.0,train
+019474,008,11,211101,3,156.012939453125,0,San Román,1,3832.47172453,1,noble,cemento,concreto,5.0,4.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,4,2,0.5,1.0,0.8,train
+019474,050,11,211101,3,156.012939453125,0,San Román,1,3832.47172453,1,noble,cemento,concreto,5.0,3.0,propia,si,red_dentro,red,1,electr_gas,0,1,1,1,7,5,0.7143,2.333,1.4,train
+019494,025,11,211101,3,457.385894775391,0,San Román,1,3833.27388333,1,noble,cemento,concreto,8.0,4.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,5,3,0.6,1.25,0.625,test
+019500,158,11,211101,3,449.629943847656,0,San Román,1,3830.19897284,1,noble,cemento,calamina,4.0,3.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,4,3,0.75,1.333,1.0,train
+019494,039,11,211101,3,457.385894775391,0,San Román,1,3833.27388333,0,noble,cemento,concreto,1.0,0.0,cedida_otra,no_aplica,red_fuera,red,1,electr_gas,0,1,0,1,4,3,0.75,4.0,4.0,test
+019466,103,11,211101,3,1072.21057128906,0,San Román,1,3828.03928648,1,adobe_tapia,cemento,otro,2.0,1.0,propia,si,sin_red,sin_servicio,1,electr_gas,0,1,0,1,4,2,0.5,4.0,2.0,train
+019534,018,11,211101,3,974.142639160156,0,San Román,1,3829.19834813,0,adobe_tapia,tierra,calamina,1.0,1.0,propia,no,sin_red,red,1,electr_gas,0,1,0,1,4,2,0.5,4.0,4.0,train
+019534,067,11,211101,2,974.142639160156,1,San Román,1,3829.19834813,1,adobe_tapia,tierra,calamina,2.0,1.0,alquilada,no_aplica,sin_red,red,1,electr_gas,0,1,0,1,2,1,0.5,2.0,1.0,train
+019534,029,11,211101,3,974.142639160156,0,San Román,1,3829.19834813,1,noble,cemento,calamina,4.0,3.0,propia,si,sin_red,red,1,electr_gas,0,1,0,1,4,3,0.75,1.333,1.0,train
+019533,004,11,211101,3,446.930328369141,0,San Román,1,3826.79819595,1,noble,cemento,concreto,2.0,2.0,cedida_otra,no_aplica,red_dentro,red,1,electr_gas,0,1,0,1,4,2,0.5,2.0,2.0,train
+019462,044,11,211101,3,4.82752466201782,0,San Román,1,3828.98903355,1,noble,cemento,concreto,5.0,4.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,6,3,0.5,1.5,1.2,train
+019462,084,11,211101,3,4.82752466201782,0,San Román,1,3828.98903355,1,noble,cemento,concreto,4.0,2.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,4,0,0.0,2.0,1.0,train
+019462,104,11,211101,3,4.82752466201782,0,San Román,1,3828.98903355,1,noble,cemento,concreto,6.0,3.0,propia,no,red_dentro,red,1,electr_gas,0,1,0,1,3,2,0.6667,1.0,0.5,train
+019462,141,11,211101,3,4.82752466201782,0,San Román,1,3828.98903355,0,adobe_tapia,cemento,calamina,1.0,1.0,propia,si,red_fuera,red,1,bosta_otro,0,1,0,1,2,2,1.0,2.0,2.0,train
+019462,163,11,211101,3,4.82752466201782,0,San Román,1,3828.98903355,1,noble,cemento,concreto,4.0,2.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,4,4,1.0,2.0,1.0,train
+019512,009,11,211101,3,167.970611572266,0,San Román,1,3829.30755267,0,noble,cemento,concreto,3.0,2.0,propia,si,red_fuera,red,1,electr_gas,0,1,0,1,2,2,1.0,1.0,0.667,train
+019512,022,11,211101,2,167.970611572266,1,San Román,1,3829.30755267,1,noble,cemento,concreto,3.0,2.0,propia,si,red_dentro,red,1,carbon_lena,0,1,0,1,2,2,1.0,1.0,0.667,train
+019512,069,11,211101,3,167.970611572266,0,San Román,1,3829.30755267,1,noble,madera,concreto,5.0,3.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,4,3,0.75,1.333,0.8,train
+019462,063,11,211101,3,4.82752466201782,0,San Román,1,3828.98903355,1,noble,mejorado,concreto,6.0,4.0,propia,si,red_dentro,red,1,electr_gas,1,1,1,1,4,2,0.5,1.0,0.667,train
+019488,034,11,211101,3,449.629943847656,0,San Román,1,3830.65966555,1,noble,mejorado,concreto,2.0,2.0,alquilada,no_aplica,red_dentro,red,1,electr_gas,0,1,0,1,5,3,0.6,2.5,2.5,train
+019488,123,11,211101,2,449.629943847656,1,San Román,1,3830.65966555,0,noble,cemento,concreto,5.0,3.0,propia,si,red_fuera,red,1,electr_gas,0,1,0,1,4,3,0.75,1.333,0.8,train
+019488,051,11,211101,3,449.629943847656,0,San Román,1,3830.65966555,0,noble,cemento,concreto,1.0,0.0,propia,si,red_fuera,red,1,electr_gas,0,1,0,1,3,2,0.6667,3.0,3.0,train
+019488,087,11,211101,2,449.629943847656,1,San Román,1,3830.65966555,0,noble,cemento,calamina,2.0,2.0,cedida_otra,no_aplica,red_fuera,red,1,electr_gas,0,1,0,1,4,2,0.5,2.0,2.0,train
+019510,058,11,211101,2,449.629943847656,1,San Román,1,3826.82582437,1,noble,cemento,concreto,5.0,2.0,propia,si,sin_red,letrina_septico,1,electr_gas,0,1,0,1,5,2,0.4,2.5,1.0,train
+019510,063,11,211101,3,449.629943847656,0,San Román,1,3826.82582437,1,noble,mejorado,concreto,4.0,3.0,propia,si,sin_red,letrina_septico,1,electr_gas,0,1,0,1,4,3,0.75,1.333,1.0,train
+019510,078,11,211101,3,449.629943847656,0,San Román,1,3826.82582437,1,noble,cemento,concreto,6.0,2.0,propia,si,sin_red,letrina_septico,1,electr_gas,0,1,0,1,2,2,1.0,1.0,0.333,train
+019504,034,11,211101,3,1135.78857421875,0,San Román,1,3830.7741759,0,noble,cemento,concreto,1.0,1.0,cedida_otra,no_aplica,sin_red,sin_servicio,1,electr_gas,0,1,0,1,2,1,0.5,2.0,2.0,train
+019504,053,11,211101,2,1135.78857421875,1,San Román,1,3830.7741759,1,adobe_tapia,cemento,calamina,3.0,3.0,propia,si,sin_red,letrina_septico,1,bosta_otro,0,1,0,1,6,2,0.3333,2.0,2.0,train
+019504,080,11,211101,3,1135.78857421875,0,San Román,1,3830.7741759,1,noble,cemento,calamina,1.0,1.0,alquilada,no_aplica,sin_red,letrina_septico,1,bosta_otro,0,1,0,1,2,2,1.0,2.0,2.0,train
+019494,079,11,211101,3,457.385894775391,0,San Román,1,3833.27388333,0,noble,cemento,concreto,1.0,0.0,alquilada,no_aplica,red_fuera,red,1,electr_gas,0,1,0,1,1,1,1.0,1.0,1.0,test
+019494,068,11,211101,3,457.385894775391,0,San Román,1,3833.27388333,0,noble,cemento,concreto,3.0,2.0,cedida_otra,no_aplica,red_fuera,red,1,electr_gas,0,1,0,1,2,2,1.0,1.0,0.667,test
+019531,024,11,211101,3,168.651077270508,0,San Román,1,3829.08800896,1,noble,cemento,concreto,1.0,0.0,cedida_otra,no_aplica,red_dentro,red,1,electr_gas,0,1,0,1,3,2,0.6667,3.0,3.0,train
+019531,034,11,211101,3,168.651077270508,0,San Román,1,3829.08800896,1,noble,cemento,concreto,2.0,1.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,3,3,1.0,3.0,1.5,train
+019531,047,11,211101,2,168.651077270508,1,San Román,1,3829.08800896,1,noble,cemento,concreto,2.0,0.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,4,2,0.5,4.0,2.0,train
+019482,070,11,211101,3,1072.21057128906,0,San Román,1,3830.08331332,1,adobe_tapia,tierra,calamina,4.0,4.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,7,5,0.7143,1.75,1.75,test
+019463,037,11,211101,2,147.960037231445,1,San Román,1,3865.04926869,1,noble,cemento,calamina,1.0,0.0,cedida_otra,no_aplica,red_dentro,sin_servicio,1,electr_gas,0,0,0,0,1,1,1.0,1.0,1.0,train
+019608,147,11,211101,3,319.367858886719,0,San Román,0,3869.0,1,noble,cemento,calamina,3.0,1.0,propia,no,sin_red,letrina_septico,1,electr_gas,0,1,0,1,2,2,1.0,2.0,0.667,train
+019608,149,11,211101,3,319.367858886719,0,San Román,0,3869.0,1,adobe_tapia,cemento,calamina,2.0,1.0,propia,no,sin_red,pozo_ciego,1,bosta_otro,0,1,0,1,1,1,1.0,1.0,0.5,train
+019608,150,11,211101,2,319.367858886719,1,San Román,0,3869.0,1,adobe_tapia,tierra,calamina,4.0,2.0,propia,no,sin_red,letrina_septico,1,bosta_otro,0,1,0,1,1,1,1.0,0.5,0.25,train
+019608,151,11,211101,2,319.367858886719,1,San Román,0,3869.0,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,no,sin_red,letrina_septico,1,bosta_otro,0,1,0,1,2,2,1.0,2.0,1.0,train
+019608,152,11,211101,3,319.367858886719,0,San Román,0,3869.0,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,no,sin_red,pozo_ciego,1,bosta_otro,0,1,0,1,1,1,1.0,1.0,0.5,train
+019608,153,11,211101,1,319.367858886719,1,San Román,0,3869.0,1,adobe_tapia,tierra,calamina,3.0,2.0,propia,no,sin_red,letrina_septico,1,bosta_otro,0,1,0,1,5,3,0.6,2.5,1.667,train
+019608,157,11,211101,3,319.367858886719,0,San Román,0,3869.0,1,adobe_tapia,tierra,calamina,1.0,1.0,propia,no,sin_red,pozo_ciego,1,electr_gas,0,0,0,0,1,1,1.0,1.0,1.0,train
+019608,156,11,211101,3,319.367858886719,0,San Román,0,3869.0,1,adobe_tapia,tierra,otro,2.0,1.0,cedida_otra,no_aplica,sin_red,pozo_ciego,0,bosta_otro,0,0,0,0,1,1,1.0,1.0,0.5,train
+019470,015,11,211103,3,991.86279296875,0,San Román,1,3886.71311203,1,noble,mejorado,concreto,5.0,3.0,alquilada,no_aplica,red_dentro,red,1,electr_gas,0,1,0,1,5,1,0.2,1.667,1.0,test
+019470,090,11,211103,1,991.86279296875,1,San Román,1,3886.71311203,1,adobe_tapia,madera,calamina,3.0,2.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,3,1,0.3333,1.5,1.0,test
+019470,128,11,211103,3,991.86279296875,0,San Román,1,3886.71311203,1,noble,madera,concreto,2.0,1.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,2,2,1.0,2.0,1.0,test
+019470,071,11,211103,2,991.86279296875,1,San Román,1,3886.71311203,1,noble,cemento,concreto,5.0,4.0,propia,no,red_dentro,red,1,electr_gas,0,1,0,1,5,2,0.4,1.25,1.0,test
+019546,057,11,211104,3,351.317138671875,0,San Román,0,3839.0,1,noble,tierra,calamina,1.0,0.0,propia,si,sin_red,pozo_ciego,1,bosta_otro,0,1,0,1,1,1,1.0,1.0,1.0,train
+019546,058,11,211104,3,351.317138671875,0,San Román,0,3839.0,1,noble,cemento,calamina,2.0,1.0,propia,no,sin_red,pozo_ciego,1,bosta_otro,0,1,0,1,1,1,1.0,1.0,0.5,train
+019546,060,11,211104,3,351.317138671875,0,San Román,0,3839.0,1,adobe_tapia,cemento,calamina,3.0,1.0,propia,si,sin_red,letrina_septico,1,bosta_otro,0,1,0,1,2,2,1.0,2.0,0.667,train
+019546,113,11,211104,3,351.317138671875,0,San Román,0,3839.0,1,adobe_tapia,tierra,calamina,2.0,2.0,propia,si,sin_red,letrina_septico,1,bosta_otro,0,1,0,1,4,3,0.75,2.0,2.0,train
+019546,135,11,211104,2,351.317138671875,1,San Román,0,3841.0,1,adobe_tapia,tierra,calamina,5.0,3.0,propia,si,sin_red,pozo_ciego,1,bosta_otro,0,1,0,1,7,4,0.5714,2.333,1.4,train
+019546,153,11,211104,3,351.317138671875,0,San Román,0,3841.0,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,no,sin_red,sin_servicio,1,bosta_otro,0,0,0,0,1,1,1.0,1.0,0.5,train
+019546,134,11,211104,2,351.317138671875,1,San Román,0,3841.0,1,noble,cemento,calamina,1.0,1.0,propia,no,sin_red,pozo_ciego,1,electr_gas,0,1,0,1,4,2,0.5,4.0,4.0,train
+019475,065,11,211105,3,167.970611572266,0,San Román,1,3830.0,0,noble,cemento,concreto,2.0,2.0,cedida_otra,no_aplica,red_fuera,red,1,electr_gas,0,1,0,1,2,2,1.0,1.0,1.0,train
+019469,101,11,211105,3,457.385894775391,0,San Román,1,3830.06006173,1,noble,cemento,concreto,6.0,2.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,0,1,1,1.0,0.5,0.167,train
+019475,001,11,211105,3,167.970611572266,0,San Román,1,3830.0,1,noble,cemento,concreto,1.0,0.0,alquilada,no_aplica,red_dentro,red,1,electr_gas,0,1,0,1,3,2,0.6667,3.0,3.0,train
+019479,018,11,211105,2,418.405090332031,1,San Román,1,3832.17536115,1,noble,cemento,concreto,3.0,1.0,propia,si,sin_red,pozo_ciego,1,electr_gas,0,1,0,1,4,2,0.5,4.0,1.333,test
+019479,076,11,211105,3,418.405090332031,0,San Román,1,3832.17536115,1,noble,cemento,concreto,2.0,2.0,propia,si,sin_red,letrina_septico,1,carbon_lena,0,1,0,1,4,4,1.0,2.0,2.0,test
+019479,105,11,211105,2,418.405090332031,1,San Román,1,3832.17536115,1,noble,tierra,concreto,1.0,0.0,propia,si,sin_red,pozo_ciego,1,electr_gas,0,1,0,1,3,2,0.6667,3.0,3.0,test
+019535,110,11,211105,3,1135.78857421875,0,San Román,1,3831.29467728,1,adobe_tapia,cemento,calamina,4.0,2.0,propia,si,sin_red,pozo_ciego,1,electr_gas,0,1,0,1,4,3,0.75,2.0,1.0,test
+019469,153,11,211105,3,457.385894775391,0,San Román,1,3830.06006173,1,noble,cemento,calamina,2.0,1.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,4,2,0.5,4.0,2.0,train
+019475,078,11,211105,2,167.970611572266,1,San Román,1,3830.0,1,noble,tierra,calamina,1.0,0.0,alquilada,no_aplica,red_dentro,red,1,electr_gas,0,1,0,1,3,1,0.3333,3.0,3.0,train
+019469,120,11,211105,3,457.385894775391,0,San Román,1,3830.06006173,1,noble,madera,concreto,7.0,6.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,5,4,0.8,0.833,0.714,train
+019475,039,11,211105,2,167.970611572266,1,San Román,1,3830.0,0,noble,cemento,calamina,1.0,1.0,cedida_otra,no_aplica,red_fuera,red,1,electr_gas,0,1,0,1,1,1,1.0,1.0,1.0,train
+019469,137,11,211105,2,457.385894775391,1,San Román,1,3830.06006173,1,noble,cemento,concreto,5.0,2.0,propia,si,red_dentro,red,1,carbon_lena,0,1,0,1,4,3,0.75,2.0,0.8,train
+019535,060,11,211105,3,1135.78857421875,0,San Román,1,3831.29467728,1,noble,cemento,concreto,3.0,2.0,propia,no,sin_red,letrina_septico,1,bosta_otro,0,1,0,1,3,3,1.0,1.5,1.0,test
+019472,017,11,211105,3,1135.78857421875,0,San Román,1,3829.9713444,1,noble,tierra,concreto,3.0,1.0,propia,si,sin_red,pozo_ciego,1,electr_gas,0,1,0,1,3,3,1.0,3.0,1.0,train
+019472,028,11,211105,3,1135.78857421875,0,San Román,1,3829.9713444,1,adobe_tapia,tierra,calamina,1.0,1.0,propia,si,sin_red,sin_servicio,0,bosta_otro,0,1,0,1,1,1,1.0,1.0,1.0,train
+019472,050,11,211105,2,1135.78857421875,1,San Román,1,3829.9713444,1,adobe_tapia,cemento,calamina,2.0,2.0,propia,si,sin_red,pozo_ciego,1,electr_gas,0,1,0,1,5,2,0.4,2.5,2.5,train
+019535,085,11,211105,3,1135.78857421875,0,San Román,1,3831.29467728,1,noble,madera,calamina,1.0,1.0,cedida_otra,no_aplica,sin_red,sin_servicio,1,electr_gas,0,1,0,1,2,2,1.0,2.0,2.0,test
+019516,008,11,211105,2,449.629943847656,1,San Román,1,3828.90628387,1,noble,cemento,calamina,4.0,2.0,propia,no,sin_red,pozo_ciego,1,electr_gas,0,1,0,1,4,2,0.5,2.0,1.0,train
+019475,091,11,211105,2,167.970611572266,1,San Román,1,3830.0,0,noble,cemento,concreto,1.0,1.0,propia,no_aplica,sin_red,red,1,bosta_otro,0,1,0,1,3,2,0.6667,3.0,3.0,train
+019516,066,11,211105,3,449.629943847656,0,San Román,1,3828.90628387,1,noble,cemento,concreto,2.0,2.0,cedida_otra,no_aplica,sin_red,letrina_septico,1,electr_gas,0,1,0,1,1,1,1.0,0.5,0.5,train
+019479,061,11,211105,2,418.405090332031,1,San Román,1,3832.17536115,1,noble,tierra,concreto,2.0,2.0,propia,si,sin_red,pozo_ciego,1,electr_gas,0,1,0,1,6,3,0.5,3.0,3.0,test
+019507,041,11,211105,3,418.405090332031,0,San Román,1,3833.3392192,1,noble,cemento,concreto,8.0,4.0,propia,no,red_dentro,red,1,electr_gas,0,1,0,1,4,2,0.5,1.0,0.5,train
+019472,039,11,211105,2,1135.78857421875,1,San Román,1,3829.9713444,1,noble,cemento,calamina,2.0,1.0,propia,si,sin_red,pozo_ciego,1,electr_gas,0,1,0,1,4,1,0.25,4.0,2.0,train
+019472,070,11,211105,3,1135.78857421875,0,San Román,1,3829.9713444,1,noble,cemento,calamina,1.0,1.0,cedida_otra,no_aplica,sin_red,letrina_septico,1,electr_gas,0,1,0,1,4,1,0.25,4.0,4.0,train
+019472,082,11,211105,3,1135.78857421875,0,San Román,1,3829.9713444,1,noble,cemento,concreto,6.0,4.0,propia,si,sin_red,letrina_septico,1,electr_gas,0,1,0,1,2,2,1.0,0.5,0.333,train
+019507,021,11,211105,3,418.405090332031,0,San Román,1,3833.3392192,1,adobe_tapia,cemento,calamina,6.0,5.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,8,4,0.5,1.6,1.333,train
+019507,065,11,211105,3,418.405090332031,0,San Román,1,3833.3392192,0,noble,cemento,concreto,1.0,1.0,propia,si,red_fuera,red,1,electr_gas,0,1,0,1,1,1,1.0,1.0,1.0,train
+019507,138,11,211105,2,418.405090332031,1,San Román,1,3833.3392192,1,adobe_tapia,cemento,calamina,2.0,1.0,cedida_otra,no_aplica,sin_red,letrina_septico,1,carbon_lena,0,1,0,1,3,1,0.3333,3.0,1.5,train
+019507,148,11,211105,2,418.405090332031,1,San Román,1,3833.3392192,1,noble,cemento,calamina,2.0,1.0,propia,si,sin_red,sin_servicio,1,electr_gas,0,1,0,1,3,1,0.3333,3.0,1.5,train
+020545,133,11,211105,2,457.385894775391,1,San Román,1,3830.79851807,0,noble,cemento,calamina,1.0,0.0,cedida_otra,no_aplica,red_fuera,red,1,carbon_lena,0,1,0,1,4,2,0.5,4.0,4.0,train
+020545,015,11,211105,2,457.385894775391,1,San Román,1,3830.79851807,1,noble,cemento,concreto,3.0,2.0,propia,si,red_dentro,red,1,bosta_otro,0,1,0,1,4,3,0.75,2.0,1.333,train
+020545,039,11,211105,2,457.385894775391,1,San Román,1,3830.79851807,0,adobe_tapia,cemento,calamina,1.0,0.0,cedida_otra,no_aplica,red_fuera,red,1,electr_gas,0,1,0,1,5,3,0.6,5.0,5.0,train
+020545,109,11,211105,3,457.385894775391,0,San Román,1,3830.79851807,1,noble,cemento,concreto,3.0,1.0,cedida_otra,no_aplica,red_dentro,red,1,electr_gas,0,1,0,1,1,0,0.0,1.0,0.333,train
+020545,157,11,211105,3,457.385894775391,0,San Román,1,3830.79851807,1,noble,cemento,concreto,5.0,2.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,3,1,0.3333,1.5,0.6,train
+019535,072,11,211105,2,1135.78857421875,1,San Román,1,3831.29467728,1,noble,cemento,calamina,6.0,4.0,propia,si,sin_red,sin_servicio,1,carbon_lena,0,1,0,1,10,5,0.5,2.5,1.667,test
+019479,033,11,211105,3,418.405090332031,0,San Román,1,3832.17536115,1,noble,cemento,concreto,1.0,1.0,propia,si,sin_red,pozo_ciego,1,electr_gas,0,1,0,1,1,1,1.0,1.0,1.0,test
+019469,033,11,211105,3,457.385894775391,0,San Román,1,3830.06006173,1,noble,cemento,calamina,5.0,3.0,propia,si,red_dentro,red,1,carbon_lena,0,1,0,1,8,5,0.625,2.667,1.6,train
+019469,048,11,211105,2,457.385894775391,1,San Román,1,3830.06006173,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,si,sin_red,red,1,carbon_lena,0,1,0,1,3,2,0.6667,3.0,1.5,train
+019516,108,11,211105,3,449.629943847656,0,San Román,1,3828.90628387,1,noble,cemento,concreto,5.0,4.0,propia,no,sin_red,letrina_septico,1,electr_gas,0,1,0,1,4,3,0.75,1.0,0.8,train
+019516,122,11,211105,3,449.629943847656,0,San Román,1,3828.90628387,1,noble,tierra,calamina,4.0,3.0,propia,si,sin_red,sin_servicio,1,electr_gas,0,1,0,1,4,3,0.75,1.333,1.0,train
+019595,006,11,211105,3,339.290557861328,0,San Román,0,3874.0,1,noble,cemento,calamina,1.0,1.0,cedida_otra,no_aplica,sin_red,pozo_ciego,1,bosta_otro,0,1,0,0,1,1,1.0,1.0,1.0,train
+019595,005,11,211105,3,339.290557861328,0,San Román,0,3874.0,1,adobe_tapia,tierra,calamina,1.0,1.0,propia,no,sin_red,pozo_ciego,1,electr_gas,0,1,0,1,3,1,0.3333,3.0,3.0,train
+019595,196,11,211105,3,339.290557861328,0,San Román,0,3866.0,1,noble,cemento,calamina,3.0,1.0,propia,si,sin_red,letrina_septico,1,electr_gas,0,0,0,0,1,1,1.0,1.0,0.333,train
+019595,189,11,211105,1,339.290557861328,1,San Román,0,3866.0,1,adobe_tapia,tierra,calamina,1.0,1.0,cedida_otra,no_aplica,sin_red,pozo_ciego,0,bosta_otro,0,1,0,0,1,1,1.0,1.0,1.0,train
+019573,155,11,211201,3,319.367858886719,0,Sandia,0,2535.0,1,noble,cemento,concreto,2.0,1.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,2,1,0.5,2.0,1.0,test
+019573,081,11,211201,2,319.367858886719,1,Sandia,0,2535.0,1,otro,madera,calamina,2.0,0.0,propia,no,sin_red,sin_servicio,1,bosta_otro,0,0,0,0,2,2,1.0,2.0,1.0,test
+019573,082,11,211201,3,319.367858886719,0,Sandia,0,2535.0,1,otro,tierra,calamina,3.0,2.0,propia,no,red_dentro,pozo_ciego,1,carbon_lena,0,1,0,1,5,2,0.4,2.5,1.667,test
+019573,149,11,211201,2,319.367858886719,1,Sandia,0,2535.0,1,otro,tierra,calamina,2.0,1.0,propia,no,sin_red,sin_servicio,0,carbon_lena,0,1,0,1,2,2,1.0,2.0,1.0,test
+019573,152,11,211201,2,319.367858886719,1,Sandia,0,2535.0,1,otro,cemento,calamina,2.0,1.0,propia,no,red_dentro,sin_servicio,1,bosta_otro,0,1,0,0,2,2,1.0,2.0,1.0,test
+019573,153,11,211201,3,319.367858886719,0,Sandia,0,2535.0,1,noble,cemento,concreto,2.0,2.0,propia,si,red_dentro,red,1,carbon_lena,0,1,0,1,3,1,0.3333,1.5,1.5,test
+019573,154,11,211201,2,319.367858886719,1,Sandia,0,2535.0,1,otro,madera,calamina,2.0,1.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,3,2,0.6667,3.0,1.5,test
+019573,083,11,211201,2,319.367858886719,1,Sandia,0,2535.0,1,otro,tierra,calamina,3.0,0.0,propia,no,red_dentro,pozo_ciego,1,carbon_lena,0,1,0,1,3,1,0.3333,3.0,1.0,test
+019593,424,11,211203,2,351.317138671875,1,Sandia,0,3868.0,1,noble,cemento,calamina,5.0,3.0,propia,no,red_dentro,red,1,electr_gas,0,1,0,1,3,3,1.0,1.0,0.6,train
+019593,428,11,211203,3,351.317138671875,0,Sandia,0,3868.0,1,noble,cemento,calamina,3.0,0.0,propia,no,red_dentro,red,1,carbon_lena,0,1,0,1,2,2,1.0,2.0,0.667,train
+019593,429,11,211203,1,351.317138671875,1,Sandia,0,3868.0,1,noble,madera,calamina,1.0,1.0,propia,no,red_dentro,red,1,carbon_lena,0,1,0,1,5,4,0.8,5.0,5.0,train
+019593,430,11,211203,3,351.317138671875,0,Sandia,0,3868.0,1,noble,tierra,calamina,3.0,3.0,propia,si,red_dentro,pozo_ciego,1,electr_gas,0,1,0,1,5,3,0.6,1.667,1.667,train
+019593,432,11,211203,3,351.317138671875,0,Sandia,0,3868.0,1,adobe_tapia,madera,calamina,1.0,1.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,1,1,1.0,1.0,1.0,train
+019593,436,11,211203,3,351.317138671875,0,Sandia,0,3868.0,1,noble,tierra,calamina,2.0,2.0,propia,si,red_dentro,red,1,bosta_otro,0,1,0,1,6,3,0.5,3.0,3.0,train
+019593,439,11,211203,1,351.317138671875,1,Sandia,0,3868.0,1,otro,madera,calamina,1.0,1.0,propia,no,red_dentro,red,1,carbon_lena,0,0,0,0,2,2,1.0,2.0,2.0,train
+019593,441,11,211203,3,351.317138671875,0,Sandia,0,3868.0,1,noble,cemento,calamina,5.0,2.0,propia,no,red_dentro,red,1,electr_gas,0,1,0,1,4,2,0.5,2.0,0.8,train
+019587,127,11,211204,1,329.765197753906,1,Sandia,0,3018.0,1,noble,madera,calamina,3.0,1.0,propia,no,red_dentro,letrina_septico,1,carbon_lena,0,1,0,0,4,2,0.5,4.0,1.333,train
+019587,121,11,211204,3,329.765197753906,0,Sandia,0,3018.0,1,otro,tierra,calamina,2.0,0.0,propia,si,red_dentro,letrina_septico,1,carbon_lena,0,1,0,1,4,3,0.75,4.0,2.0,train
+019587,122,11,211204,1,329.765197753906,1,Sandia,0,3018.0,1,otro,tierra,calamina,2.0,0.0,propia,no,red_dentro,letrina_septico,1,carbon_lena,0,1,0,1,2,2,1.0,2.0,1.0,train
+019587,124,11,211204,3,329.765197753906,0,Sandia,0,3018.0,1,otro,tierra,calamina,3.0,2.0,propia,no,sin_red,pozo_ciego,0,carbon_lena,0,1,0,0,2,2,1.0,1.0,0.667,train
+019587,129,11,211204,2,329.765197753906,1,Sandia,0,3018.0,1,otro,tierra,calamina,2.0,1.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,0,5,4,0.8,5.0,2.5,train
+019621,017,11,211208,3,400.245025634766,0,Sandia,0,1403.86931037,1,adobe_tapia,tierra,calamina,1.0,1.0,propia,no,red_dentro,red,1,electr_gas,0,1,0,1,3,2,0.6667,3.0,3.0,train
+019621,043,11,211208,2,400.245025634766,1,Sandia,0,1403.86931037,1,adobe_tapia,madera,calamina,1.0,1.0,propia,no,red_dentro,red,1,electr_gas,0,1,1,1,4,1,0.25,4.0,4.0,train
+019621,056,11,211208,3,400.245025634766,0,Sandia,0,1403.86931037,1,adobe_tapia,madera,calamina,1.0,1.0,propia,no,red_dentro,red,1,electr_gas,0,1,0,1,2,1,0.5,2.0,2.0,train
+019621,063,11,211208,3,400.245025634766,0,Sandia,0,1403.86931037,1,adobe_tapia,cemento,calamina,1.0,1.0,propia,no,red_dentro,red,1,carbon_lena,0,1,0,1,2,1,0.5,2.0,2.0,train
+019621,071,11,211208,3,400.245025634766,0,Sandia,0,1403.86931037,1,noble,cemento,concreto,1.0,1.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,1,1,1.0,1.0,1.0,train
+019621,076,11,211208,3,400.245025634766,0,Sandia,0,1403.86931037,1,noble,cemento,concreto,3.0,3.0,propia,no,red_dentro,red,1,carbon_lena,0,1,0,0,2,1,0.5,0.667,0.667,train
+019621,088,11,211208,3,400.245025634766,0,Sandia,0,1403.86931037,1,adobe_tapia,tierra,calamina,1.0,1.0,cedida_otra,no_aplica,red_dentro,red,1,electr_gas,0,1,0,1,1,1,1.0,1.0,1.0,train
+019621,097,11,211208,1,400.245025634766,1,Sandia,0,1403.86931037,1,adobe_tapia,tierra,madera_teja,1.0,1.0,cedida_otra,no_aplica,red_dentro,sin_servicio,1,electr_gas,0,0,0,0,1,1,1.0,1.0,1.0,train
+019620,005,11,211209,1,389.287414550781,1,Sandia,0,1584.0,1,otro,cemento,calamina,1.0,0.0,propia,no,red_dentro,sin_servicio,1,carbon_lena,0,1,0,1,5,3,0.6,5.0,5.0,train
+019620,006,11,211209,1,389.287414550781,1,Sandia,0,1584.0,1,otro,tierra,calamina,1.0,1.0,propia,no,red_dentro,sin_servicio,1,carbon_lena,0,1,0,1,2,2,1.0,2.0,2.0,train
+019620,082,11,211209,3,389.287414550781,0,Sandia,0,1584.0,1,otro,madera,calamina,2.0,1.0,propia,no,red_dentro,sin_servicio,1,carbon_lena,0,1,0,1,4,2,0.5,4.0,2.0,train
+019620,084,11,211209,2,389.287414550781,1,Sandia,0,1584.0,1,noble,cemento,concreto,2.0,1.0,propia,no,red_dentro,red,1,electr_gas,0,1,0,1,4,2,0.5,4.0,2.0,train
+019620,097,11,211209,3,389.287414550781,0,Sandia,0,1584.0,1,otro,tierra,calamina,3.0,2.0,propia,no,red_dentro,red,1,carbon_lena,0,1,0,1,4,2,0.5,2.0,1.333,train
+019620,098,11,211209,3,389.287414550781,0,Sandia,0,1584.0,1,otro,tierra,calamina,3.0,1.0,propia,no,red_dentro,red,1,carbon_lena,0,1,0,1,2,2,1.0,2.0,0.667,train
+019620,099,11,211209,3,389.287414550781,0,Sandia,0,1584.0,1,otro,madera,calamina,1.0,0.0,propia,no,red_dentro,sin_servicio,1,carbon_lena,0,1,0,1,1,1,1.0,1.0,1.0,train
+019620,100,11,211209,2,389.287414550781,1,Sandia,0,1584.0,1,noble,tierra,concreto,2.0,1.0,propia,no,red_dentro,sin_servicio,1,carbon_lena,0,1,0,1,2,2,1.0,2.0,1.0,train
+019622,061,11,211210,3,452.752777099609,0,Sandia,0,1124.0,1,otro,tierra,calamina,4.0,2.0,propia,no,red_dentro,letrina_septico,1,carbon_lena,0,1,0,1,4,3,0.75,2.0,1.0,train
+019622,150,11,211210,3,452.752777099609,0,Sandia,0,987.0,1,noble,madera,calamina,3.0,2.0,propia,no,red_dentro,letrina_septico,1,carbon_lena,0,1,0,1,3,1,0.3333,1.5,1.0,train
+019622,149,11,211210,3,452.752777099609,0,Sandia,0,987.0,1,noble,cemento,calamina,2.0,0.0,propia,no,red_dentro,sin_servicio,1,electr_gas,0,1,0,1,1,1,1.0,1.0,0.5,train
+019622,152,11,211210,3,452.752777099609,0,Sandia,0,987.0,1,noble,tierra,calamina,3.0,2.0,propia,no,red_dentro,sin_servicio,1,carbon_lena,0,1,0,1,2,1,0.5,1.0,0.667,train
+019622,154,11,211210,3,452.752777099609,0,Sandia,0,987.0,1,noble,madera,calamina,2.0,1.0,propia,no,red_dentro,sin_servicio,1,carbon_lena,0,1,0,1,2,2,1.0,2.0,1.0,train
+019622,155,11,211210,1,452.752777099609,1,Sandia,0,987.0,1,noble,madera,calamina,2.0,1.0,propia,no,red_dentro,sin_servicio,1,carbon_lena,0,1,0,1,4,2,0.5,4.0,2.0,train
+019509,119,11,211301,3,1072.21057128906,0,Yunguyo,1,3853.35927758,0,adobe_tapia,cemento,calamina,2.0,1.0,cedida_otra,no_aplica,red_fuera,red,1,electr_gas,0,1,0,1,3,2,0.6667,3.0,1.5,train
+019509,141,11,211301,2,1072.21057128906,1,Yunguyo,1,3853.35927758,1,adobe_tapia,madera,calamina,2.0,1.0,cedida_otra,no_aplica,red_dentro,letrina_septico,1,bosta_otro,0,1,0,1,2,2,1.0,2.0,1.0,train
+019519,066,11,211301,3,156.012939453125,0,Yunguyo,1,3840.83618316,1,adobe_tapia,tierra,calamina,1.0,1.0,cedida_otra,no_aplica,red_dentro,red,1,electr_gas,0,1,0,1,5,3,0.6,5.0,5.0,train
+019519,022,11,211301,2,156.012939453125,1,Yunguyo,1,3840.83618316,1,adobe_tapia,madera,calamina,2.0,1.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,2,1,0.5,2.0,1.0,train
+019519,036,11,211301,3,156.012939453125,0,Yunguyo,1,3840.83618316,1,noble,mejorado,concreto,7.0,3.0,propia,no_aplica,red_dentro,red,1,electr_gas,0,1,0,1,3,3,1.0,1.0,0.429,train
+019519,083,11,211301,3,156.012939453125,0,Yunguyo,1,3840.83618316,1,noble,madera,concreto,10.0,3.0,propia,si,red_dentro,red,1,electr_gas,0,1,0,1,2,1,0.5,0.667,0.2,train
+019543,020,11,211301,3,329.765197753906,0,Yunguyo,0,3844.0,1,adobe_tapia,madera,calamina,2.0,1.0,propia,no,red_dentro,pozo_ciego,1,bosta_otro,0,1,0,0,1,1,1.0,1.0,0.5,train
+019543,022,11,211301,2,329.765197753906,1,Yunguyo,0,3844.0,1,adobe_tapia,cemento,calamina,2.0,1.0,propia,no,red_dentro,pozo_ciego,1,electr_gas,0,1,0,0,1,1,1.0,1.0,0.5,train
+019543,039,11,211301,2,329.765197753906,1,Yunguyo,0,3844.0,1,adobe_tapia,cemento,calamina,2.0,2.0,propia,no,red_dentro,letrina_septico,1,bosta_otro,0,1,0,0,4,1,0.25,2.0,2.0,train
+019584,002,11,211301,3,319.367858886719,0,Yunguyo,0,3854.0,1,noble,tierra,concreto,3.0,1.0,propia,no,red_dentro,pozo_ciego,1,bosta_otro,0,1,0,1,2,2,1.0,2.0,0.667,train
+019584,003,11,211301,2,319.367858886719,1,Yunguyo,0,3854.0,1,noble,tierra,concreto,1.0,1.0,propia,no,red_dentro,letrina_septico,1,electr_gas,0,1,0,0,2,1,0.5,2.0,2.0,train
+019584,001,11,211301,3,319.367858886719,0,Yunguyo,0,3854.0,1,adobe_tapia,cemento,calamina,2.0,2.0,propia,no,red_dentro,pozo_ciego,1,electr_gas,0,1,0,1,2,2,1.0,1.0,1.0,train
+019584,004,11,211301,1,319.367858886719,1,Yunguyo,0,3854.0,1,adobe_tapia,tierra,calamina,1.0,1.0,propia,no,red_dentro,pozo_ciego,1,carbon_lena,0,1,0,0,2,2,1.0,2.0,2.0,train
+019543,083,11,211301,1,329.765197753906,1,Yunguyo,0,3848.0,1,adobe_tapia,madera,calamina,3.0,3.0,propia,no,red_dentro,pozo_ciego,1,bosta_otro,0,1,0,1,9,5,0.5556,3.0,3.0,train
+019543,079,11,211301,3,329.765197753906,0,Yunguyo,0,3848.0,1,noble,mejorado,concreto,3.0,2.0,propia,no,red_dentro,letrina_septico,1,electr_gas,0,1,0,1,3,2,0.6667,1.5,1.0,train
+019543,084,11,211301,3,329.765197753906,0,Yunguyo,0,3848.0,1,adobe_tapia,cemento,calamina,1.0,1.0,propia,no,red_dentro,pozo_ciego,1,bosta_otro,0,0,0,0,1,1,1.0,1.0,1.0,train
+019543,041,11,211301,3,329.765197753906,0,Yunguyo,0,3848.0,1,adobe_tapia,cemento,calamina,5.0,2.0,propia,no,red_dentro,sin_servicio,1,electr_gas,0,1,0,0,1,1,1.0,0.5,0.2,train
+019584,059,11,211301,1,319.367858886719,1,Yunguyo,0,3842.0,1,noble,tierra,calamina,2.0,1.0,propia,no,red_dentro,letrina_septico,1,bosta_otro,0,1,0,1,3,2,0.6667,3.0,1.5,train
+019584,060,11,211301,3,319.367858886719,0,Yunguyo,0,3842.0,1,adobe_tapia,cemento,calamina,2.0,1.0,propia,no,red_dentro,pozo_ciego,1,electr_gas,0,1,0,1,2,1,0.5,2.0,1.0,train
+019584,058,11,211301,3,319.367858886719,0,Yunguyo,0,3842.0,1,noble,cemento,calamina,3.0,2.0,propia,no,red_dentro,pozo_ciego,1,electr_gas,0,1,0,1,5,2,0.4,2.5,1.667,train
+019584,057,11,211301,3,319.367858886719,0,Yunguyo,0,3842.0,1,noble,tierra,calamina,1.0,0.0,propia,no,red_dentro,pozo_ciego,1,electr_gas,0,1,0,0,1,1,1.0,1.0,1.0,train
+019611,025,11,211303,1,351.317138671875,1,Yunguyo,0,3831.0,1,adobe_tapia,tierra,calamina,1.0,1.0,propia,no,red_dentro,pozo_ciego,1,bosta_otro,0,0,0,0,2,2,1.0,2.0,2.0,train
+019611,026,11,211303,2,351.317138671875,1,Yunguyo,0,3831.0,1,adobe_tapia,tierra,calamina,3.0,1.0,propia,no,red_dentro,pozo_ciego,1,carbon_lena,0,1,0,1,4,2,0.5,4.0,1.333,train
+019611,027,11,211303,2,351.317138671875,1,Yunguyo,0,3831.0,1,adobe_tapia,tierra,calamina,3.0,2.0,propia,no,red_dentro,pozo_ciego,1,bosta_otro,0,0,0,0,3,2,0.6667,1.5,1.0,train
+019611,134,11,211303,1,351.317138671875,1,Yunguyo,0,3860.0,1,adobe_tapia,tierra,calamina,1.0,0.0,cedida_otra,no_aplica,red_dentro,letrina_septico,1,bosta_otro,0,1,0,1,5,4,0.8,5.0,5.0,train
+019611,135,11,211303,2,351.317138671875,1,Yunguyo,0,3860.0,1,adobe_tapia,cemento,calamina,3.0,2.0,propia,si,red_dentro,pozo_ciego,1,bosta_otro,0,1,0,1,3,2,0.6667,1.5,1.0,train
+019611,137,11,211303,1,351.317138671875,1,Yunguyo,0,3860.0,1,adobe_tapia,tierra,calamina,1.0,1.0,propia,no,red_dentro,sin_servicio,1,carbon_lena,0,1,0,1,7,3,0.4286,7.0,7.0,train
+019611,138,11,211303,1,351.317138671875,1,Yunguyo,0,3860.0,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,no,red_dentro,sin_servicio,1,electr_gas,0,1,0,1,2,2,1.0,2.0,1.0,train
+019611,140,11,211303,2,351.317138671875,1,Yunguyo,0,3860.0,1,adobe_tapia,cemento,calamina,1.0,0.0,propia,no,red_dentro,pozo_ciego,1,bosta_otro,0,1,0,1,2,2,1.0,2.0,2.0,train
+019618,137,11,211307,3,351.317138671875,0,Yunguyo,0,3838.0,1,adobe_tapia,madera,calamina,1.0,0.0,propia,no,sin_red,letrina_septico,1,electr_gas,0,1,0,1,2,1,0.5,2.0,2.0,train
+019618,129,11,211307,3,351.317138671875,0,Yunguyo,0,3838.0,1,adobe_tapia,tierra,calamina,3.0,1.0,propia,no,red_dentro,pozo_ciego,1,electr_gas,0,1,0,1,3,2,0.6667,3.0,1.0,train
+019618,132,11,211307,2,351.317138671875,1,Yunguyo,0,3838.0,1,adobe_tapia,tierra,calamina,2.0,1.0,propia,no,red_dentro,pozo_ciego,1,bosta_otro,0,1,0,0,2,2,1.0,2.0,1.0,train
+019618,133,11,211307,2,351.317138671875,1,Yunguyo,0,3838.0,1,adobe_tapia,tierra,calamina,1.0,1.0,propia,no,sin_red,sin_servicio,1,electr_gas,0,0,0,0,1,1,1.0,1.0,1.0,train
+019618,135,11,211307,3,351.317138671875,0,Yunguyo,0,3838.0,1,adobe_tapia,tierra,calamina,2.0,0.0,propia,no,red_dentro,sin_servicio,1,carbon_lena,0,1,0,1,1,0,0.0,1.0,0.5,train
+019618,136,11,211307,3,351.317138671875,0,Yunguyo,0,3838.0,1,adobe_tapia,cemento,calamina,1.0,1.0,cedida_otra,no_aplica,sin_red,sin_servicio,1,bosta_otro,0,1,0,1,1,1,1.0,1.0,1.0,train
+019618,138,11,211307,3,351.317138671875,0,Yunguyo,0,3838.0,1,adobe_tapia,madera,calamina,1.0,0.0,propia,no,sin_red,sin_servicio,1,carbon_lena,0,1,0,1,1,1,1.0,1.0,1.0,train

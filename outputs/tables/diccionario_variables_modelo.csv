@@ -1,0 +1,26 @@
+variable,grupo,descripción,origen ENAHO
+pobre,Objetivo,"1 = pobre (extremo o no extremo), 0 = no pobre",Sumaria: POBREZA
+provincia,Geografía,Provincia (13 categorías),UBIGEO
+area_urbana,Geografía,1 = estrato geográfico 1-5 (≥ 2 000 hab.),ESTRATO
+altitud_msnm,Geografía,Altitud del conglomerado (m s. n. m.),ALTITUD
+vivienda_casa_indep,Vivienda,1 = casa independiente,P101
+pared,Vivienda,Material de paredes: noble / adobe_tapia / otro,P102
+piso,Vivienda,Material de pisos: mejorado / madera / cemento / tierra / otro,P103
+techo,Vivienda,Material de techos: concreto / madera_teja / calamina / otro,P103A
+habitaciones,Vivienda,N.º de habitaciones,P104
+dormitorios,Vivienda,N.º de dormitorios,P104A
+tenencia,Vivienda,alquilada / propia / cedida_otra,P105A
+titulo_propiedad,Vivienda,si / no / no_aplica,P106A
+agua,Servicios,red_dentro / red_fuera / pilon / sin_red,P110
+saneamiento,Servicios,red / letrina_septico / pozo_ciego / sin_servicio,P111A
+electricidad,Servicios,1 = alumbrado eléctrico,P1121
+cocina,Servicios,Combustible principal: electr_gas / carbon_lena / bosta_otro,P113A
+telefono_fijo,Conectividad,1 = tiene teléfono fijo,P1141
+celular,Conectividad,1 = tiene celular,P1142
+tv_cable,Conectividad,1 = TV por cable/satelital,P1143
+internet,Conectividad,1 = internet fijo o móvil,P1144
+miembros,Hogar,N.º de miembros del hogar,Sumaria: MIEPERHO
+perceptores,Hogar,N.º de perceptores de ingresos,Sumaria: PERCEPHO
+ratio_perceptores,Hogar (derivada),perceptores / miembros,PERCEPHO / MIEPERHO
+personas_por_dormitorio,Hogar (derivada),miembros / dormitorios (hacinamiento),"MIEPERHO / max(P104A, 1)"
+personas_por_habitacion,Hogar (derivada),miembros / habitaciones,"MIEPERHO / max(P104, 1)"
