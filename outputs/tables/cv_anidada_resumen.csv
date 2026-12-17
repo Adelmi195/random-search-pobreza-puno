@@ -1,0 +1,5 @@
+metodo,auc_media,auc_sd,ap_media,brier_media,cv_interno_media,tiempo_busqueda_s,rango_medio
+HGB (defecto),0.6851,0.0214,0.5179,0.2327,,,4.0
+Regresión logística,0.7234,0.0072,0.5685,0.1989,,,2.6
+Grid Search,0.7302,0.013,0.5612,0.1953,0.7226,40.2185,2.0
+Random Search,0.7337,0.0094,0.5727,0.2014,0.7268,47.7556,1.4

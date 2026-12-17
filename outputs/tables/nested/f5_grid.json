@@ -1,0 +1,22 @@
+{
+ "metodo": "Grid Search",
+ "pliegue": 5,
+ "best_params": {
+  "l2_regularization": 0.1,
+  "learning_rate": 0.02,
+  "max_leaf_nodes": 8,
+  "min_samples_leaf": 10,
+  "max_iter": 150,
+  "max_depth": null,
+  "max_features": 1.0,
+  "class_weight": null
+ },
+ "cv_interno_auc": 0.7247983896670089,
+ "tiempo_s": 40.83071041107178,
+ "n_eval": 54,
+ "externo_auc": 0.7251819126819127,
+ "externo_avg_precision": 0.5560798294397714,
+ "externo_brier": 0.19419208855511763,
+ "externo_logloss": 0.5634738398321705,
+ "externo_n_test": 226
+}

@@ -1,0 +1,22 @@
+{
+ "metodo": "Random Search",
+ "pliegue": 1,
+ "best_params": {
+  "class_weight": null,
+  "l2_regularization": 0.09976831751186305,
+  "learning_rate": 0.031936934741103075,
+  "max_depth": 2,
+  "max_features": 0.6118977148333166,
+  "max_iter": 190,
+  "max_leaf_nodes": 4,
+  "min_samples_leaf": 27
+ },
+ "cv_interno_auc": 0.7235563379493934,
+ "tiempo_s": 39.00010085105896,
+ "n_eval": 54,
+ "externo_auc": 0.740428521250439,
+ "externo_avg_precision": 0.5512594236355283,
+ "externo_brier": 0.1934055234443892,
+ "externo_logloss": 0.5632596316998633,
+ "externo_n_test": 224
+}
