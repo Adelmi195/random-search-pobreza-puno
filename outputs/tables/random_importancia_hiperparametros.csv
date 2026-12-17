@@ -1,0 +1,9 @@
+,spearman_con_cv_auc,importancia_rf
+learning_rate,-0.6795,1.1558
+max_iter,-0.395,0.2557
+max_depth,-0.4819,0.1344
+min_samples_leaf,-0.1658,0.0186
+l2_regularization,0.235,0.0164
+max_leaf_nodes,-0.142,0.0139
+max_features,-0.1239,0.0114
+balanced,-0.0374,0.0017

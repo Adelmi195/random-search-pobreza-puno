@@ -1,0 +1,9 @@
+hiperparametro,mediana_top10,p25_top10,p75_top10,mediana_resto,rango_muestreado
+learning_rate,0.0357,0.0257,0.0585,0.0556,0.0108 – 0.3
+max_iter,159.5,114.25,199.0,183.0,54 – 298
+max_leaf_nodes,15.5,9.75,19.5,17.0,4 – 31
+max_depth,3.0,2.0,3.0,5.0,2 – 8
+min_samples_leaf,25.0,20.5,37.75,45.0,5 – 79
+l2_regularization,0.0573,0.0089,0.2794,0.0724,0.00101 – 9.81
+max_features,0.6551,0.5431,0.7981,0.6521,0.304 – 0.992
+class_weight='balanced' (proporción),0.625,,,0.4783,
