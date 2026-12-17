@@ -1,0 +1,13 @@
+# Microdatos originales del INEI y extractos crudos: NO se redistribuyen (descargar de la fuente; ver NOTICE_DATOS.md)
+data/inei_original/*
+!data/inei_original/.gitkeep
+data/raw/*.csv
+data/interim/
+docs/fuentes_inei/
+# Entornos y caches
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.positron/
+.DS_Store
