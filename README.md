@@ -84,3 +84,6 @@ Los microdatos originales del INEI **no se redistribuyen** (ver `NOTICE_DATOS.md
 Microdatos: INEI, *Encuesta Nacional de Hogares 2024*. Se publica únicamente un **dataset derivado** (variables
 recodificadas, sin identificadores personales) y se cita al INEI como fuente; los resultados no son estadísticas
 oficiales. Código bajo licencia MIT.
+
+## Video de la exposición
+https://youtu.be/_FRjCryGugw
